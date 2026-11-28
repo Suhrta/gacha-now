@@ -165,7 +165,7 @@
     "price": 400,
     "releaseWeek": "2026年10月 第1週",
     "brand": "Lil ala mode",
-    "types": null
+    "types": 5
   },
   {
     "title": "キン肉マン ドットフィギュアチャーム2",
@@ -5288,7 +5288,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "サンリオ",
-    "types": null
+    "types": 5
   },
   {
     "title": "よこみぞゆりのなんでもいきもの ふわふわめじるしアクセサリー",
@@ -7064,7 +7064,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "mofusand",
-    "types": null
+    "types": 6
   },
   {
     "title": "機動戦士ガンダム CAPSULE INDEX 04",
@@ -7448,7 +7448,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "サンリオ",
-    "types": null
+    "types": 12
   },
   {
     "title": "サンリオキャラクターズ 星座スイングマスコットPART2",
@@ -7712,7 +7712,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "妖怪ウォッチ フェイスぬいぐるみ",
