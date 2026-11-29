@@ -895,13 +895,15 @@
     "collectedAt": "2026-10-30T00:08:56.258Z",
     "price": 158,
     "priceTaxIn": 171,
-    "enrichedAt": 1793318939354,
+    "enrichedAt": 1795911161900,
     "description": "バンダイのキャンディ事業部から、ちいかわをモチーフにしたスナック菓子の食玩「ちいかわ プリズンポテト 濃厚サワクリ味」が登場します。酸味と甘みを効かせた濃厚なサワークリーム味に仕上げられており、一度食べ始めると止まらなくなるクセになる味わいが特徴です。価格は158円で、店頭にて販売されます。発売は2026年11月2日を予定しています。",
     "cleanImageCheckedAt": "2026-11-27",
     "cleanImageCands": [
       "ae1edaa3"
     ],
-    "cleanImageMisses": 1
+    "cleanImageMisses": 1,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/techin01/cabinet/goq004/6259_1.jpg?_ex=400x400",
+    "rakutenCount": 1
   },
   {
     "id": "shokugan-4549660885931000",
@@ -1097,7 +1099,7 @@
     "collectedAt": "2026-10-30T00:08:56.258Z",
     "price": 198,
     "priceTaxIn": 214,
-    "enrichedAt": 1793318941967,
+    "enrichedAt": 1795911163184,
     "description": "Netflixシリーズ「ストレンジャー・シングス 未知の世界」とコラボした食玩が登場します。ブラックペッパー味のポテトスティック菓子に、作品のキャラクターやモチーフをデザインしたステッカーが付属する一品です。価格は198円で、2026年11月5日からバンダイ（キャンディ事業部）より店頭で販売されます。",
     "cleanImageCheckedAt": "2026-11-27",
     "cleanImageCands": []
@@ -2420,7 +2422,7 @@
     "rakutenCount": 1,
     "enrichedAt": 1793491763628,
     "description": "サンリオの仲間たちが見る人をほんわかと応援してくれる、立体感のあるマットなステッカーが付いた食玩です。バンダーのキャンディ事業部から、ポテトスティックのお菓子とともに届けられます。価格は168円で、2026年12月に発売予定です。店頭での販売となりますので、お菓子売り場などで見かけた際にはパッケージを手に取ってみると、応援メッセージとともに癒やしをもらえそうです。",
-    "cleanImageCheckedAt": "2026-11-22",
+    "cleanImageCheckedAt": "2026-11-29",
     "cleanImageCands": [
       "b6478102"
     ],
@@ -2918,12 +2920,15 @@
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005436/imgrc0114966714.jpg?_ex=400x400",
     "rakutenCount": 1,
     "enrichedAt": 1793497835751,
-    "cleanImageCheckedAt": "2026-11-22",
+    "cleanImageCheckedAt": "2026-11-29",
     "cleanImageCands": [
       "1bbbdadc",
-      "b23e3d4e"
+      "29a3d377",
+      "41a13fb9",
+      "b23e3d4e",
+      "e05a868c"
     ],
-    "cleanImageMisses": 2,
+    "cleanImageMisses": 3,
     "description": "丸くとろけるチョコのような見た目がかわいい「サンリオキャラクターズ もちマロチョコチャーム&チョコマシュマロ」が登場します。チョコマシュマロのぽってりした質感を再現したチャームは、キャラクターごとに色味が異なり、バッグやポーチに付けて楽しめます。お菓子とチャームがセットになった食玩で、価格は360円。発売はバンダイ キャンディ事業部より2026年12月、店頭での取り扱いが予定されています。"
   },
   {
