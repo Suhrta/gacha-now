@@ -23,7 +23,8 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const PROPERTY_ID = "526489553"; // GA4「ガチャなう」
-const WINDOW_DAYS = 28;
+// 既定28日。Popularity Check から短い期間（直近の伸び）を見るときだけ POPULARITY_DAYS で変える
+const WINDOW_DAYS = Number(process.env.POPULARITY_DAYS) || 28;
 const OUT = path.join(__dirname, "..", "data", "popularity.json");
 
 function b64url(buf) {

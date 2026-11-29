@@ -4,6 +4,13 @@ name: Popularity Check
 
 on:
   workflow_dispatch:
+    inputs:
+      days:
+        description: 集計日数（既定28）
+        default: "28"
+      grep:
+        description: 名前にこの語を含む商品を全件表示（空なら表示しない）
+        default: ""
 
 jobs:
   check:
@@ -16,8 +23,11 @@ jobs:
       - name: Fetch popularity from GA4
         env:
           GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+          POPULARITY_DAYS: ${{ inputs.days }}
         run: node scripts/fetch-popularity.js
       - name: Summarize
+        env:
+          GREP: ${{ inputs.grep }}
         run: |
           node -e "
           const d=require('./data/popularity.json');const p=require('./data/products.json');
@@ -32,4 +42,7 @@ jobs:
           listed.sort((a,b)=>b[1][0]-a[1][0]).slice(0,30).forEach(([id,[vw,c]],i)=>{
             const x=byId[id];console.log('RANK',i+1,vw,c,x.brand,'|',x.releaseWeek,'|',x.name);
           });
+          if (process.env.GREP) listed.forEach(([id,[vw,c]])=>{const x=byId[id];
+            const r=listed.findIndex(([j])=>j===id)+1;
+            if(x.name.includes(process.env.GREP)) console.log('HIT','rank',r,vw,c,'|',x.releaseWeek,'|',x.name);});
           "
