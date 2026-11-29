@@ -28,4 +28,8 @@ jobs:
           console.log('items',e.length,'listed',listed.length);
           console.log('views>=5',v.filter(x=>x>=5).length,'views>=20',v.filter(x=>x>=20).length);
           console.log('top views',v.slice(0,10).join(','),'30th',v[29]);
+          const byId=Object.fromEntries(p.map(x=>[x.id,x]));
+          listed.sort((a,b)=>b[1][0]-a[1][0]).slice(0,30).forEach(([id,[vw,c]],i)=>{
+            const x=byId[id];console.log('RANK',i+1,vw,c,x.brand,'|',x.releaseWeek,'|',x.name);
+          });
           "
