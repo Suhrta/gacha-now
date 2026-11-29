@@ -12,7 +12,12 @@
  * 鍵が無い・API が失敗した場合は既存の popularity.json を残して exit 0
  * （並び替えが1日古くなるだけで、パイプラインを止める理由にならない）。
  *
- * 出力: { updatedAt, windowDays, totals: {views, clicks}, items: { [id]: [views, clicks] } }
+ * 数えるのは回数（eventCount）ではなく人数（totalUsers）。回数だと1人の連打で順位が動く
+ * （2026-11-29、ウマ娘のキーホルダーが閲覧3回・クリック7回で13位に入った）。
+ * views = その商品のレシートを開いた人数、clicks = 通販へ飛んだ人数。
+ * totals は行の人数の単純合計（同じ人が複数商品を見ると重複する）で、全体平均のクリック率にだけ使う。
+ *
+ * 出力: { updatedAt, windowDays, metric: "users", totals: {views, clicks}, items: { [id]: [views, clicks] } }
  * スコアの計算は lib/popularity.js 側で行う（ここは生の数字だけを持つ）。
  */
 import fs from "node:fs";
@@ -69,7 +74,7 @@ async function runReport(token) {
         // 当日分は集計途中なので含めない
         dateRanges: [{ startDate: `${WINDOW_DAYS}daysAgo`, endDate: "yesterday" }],
         dimensions: [{ name: "eventName" }, { name: "customEvent:item_id" }],
-        metrics: [{ name: "eventCount" }],
+        metrics: [{ name: "totalUsers" }],
         dimensionFilter: {
           filter: { fieldName: "eventName", inListFilter: { values: ["receipt_view", "affiliate_click"] } },
         },
@@ -120,10 +125,10 @@ async function main() {
       }
     }
 
-    const out = { updatedAt: new Date().toISOString(), windowDays: WINDOW_DAYS, totals, items };
+    const out = { updatedAt: new Date().toISOString(), windowDays: WINDOW_DAYS, metric: "users", totals, items };
     fs.writeFileSync(OUT, JSON.stringify(out) + "\n");
     console.log(
-      `popularity.json: ${Object.keys(items).length}商品 / 閲覧${totals.views} / クリック${totals.clicks}（直近${WINDOW_DAYS}日）`
+      `popularity.json: ${Object.keys(items).length}商品 / 閲覧${totals.views}人 / クリック${totals.clicks}人（直近${WINDOW_DAYS}日・商品ごとの人数の合計）`
     );
   } catch (e) {
     console.log(`GA4取得に失敗したのでスキップ: ${e.message}`);
