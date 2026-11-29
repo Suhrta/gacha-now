@@ -970,7 +970,7 @@
  "shinchan": {
   "name": "クレヨンしんちゃん",
   "query": "クレヨンしんちゃん",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-29",
   "items": [
    {
     "jan": "4582770094718000",
@@ -1018,15 +1018,6 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769995118000",
-    "name": "クレヨンしんちゃん ぶりぶりざえもん着ぐるみ めじるしアクセサリー",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258625_1.jpg",
-    "release": "2026年10月 第2週",
-    "ym": "2026-10",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582770027242000",
     "name": "クレヨンしんちゃん おべんとうマスコット",
     "price": 400,
@@ -1036,12 +1027,12 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770055030000",
-    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
+    "jan": "4582769995118000",
+    "name": "クレヨンしんちゃん ぶりぶりざえもん着ぐるみ めじるしアクセサリー",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
-    "release": "2026年9月 第3週",
-    "ym": "2026-09",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258625_1.jpg",
+    "release": "2026年10月 第2週",
+    "ym": "2026-10",
     "releaseChecked": true
    },
    {
@@ -1049,6 +1040,15 @@
     "name": "クレヨンしんちゃん ゆらゆらマスコット",
     "price": 400,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256808_1.jpg",
+    "release": "2026年9月 第3週",
+    "ym": "2026-09",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770055030000",
+    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
     "releaseChecked": true
@@ -1072,20 +1072,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769917301000",
-    "name": "クレヨンしんちゃん ゆらゆらフェイスミニチャーム",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255298_1.jpg",
-    "release": "2026年8月 第5週",
-    "ym": "2026-08",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582770027235000",
     "name": "クレヨンしんちゃん なつやすみマスコット",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255230_1.jpg",
     "release": "2026年8月 第4週",
+    "ym": "2026-08",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769917301000",
+    "name": "クレヨンしんちゃん ゆらゆらフェイスミニチャーム",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255298_1.jpg",
+    "release": "2026年8月 第5週",
     "ym": "2026-08",
     "releaseChecked": true
    },
