@@ -23,8 +23,10 @@ import { fileURLToPath } from "node:url";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const PROPERTY_ID = "526489553"; // GA4「ガチャなう」
-// 既定28日。Popularity Check から短い期間（直近の伸び）を見るときだけ POPULARITY_DAYS で変える
-const WINDOW_DAYS = Number(process.env.POPULARITY_DAYS) || 28;
+// 既定14日。28日だと今週の伸びが先月分に薄まり（2026-11-29、HUNTER×HUNTERは28日のクリック39件の
+// 半分以上が直近7日だった）、7日だと件数が少なく順位がぶれる。間を取っている。
+// Popularity Check から別の期間を見るときだけ POPULARITY_DAYS で変える
+const WINDOW_DAYS = Number(process.env.POPULARITY_DAYS) || 14;
 const OUT = path.join(__dirname, "..", "data", "popularity.json");
 
 function b64url(buf) {

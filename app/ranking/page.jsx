@@ -9,13 +9,13 @@ import NewArrivalsSection from "../../components/NewArrivalsSection";
 import AdUnit, { useInFeedGrid } from "../../components/AdUnit";
 import products from "../../data/products.json";
 import { getStatus } from "../../lib/product-status";
-import { rankByViews, POPULARITY_UPDATED_AT, POPULARITY_WINDOW_DAYS } from "../../lib/popularity";
+import { rankByClicks, rankByViews, POPULARITY_UPDATED_AT, POPULARITY_WINDOW_DAYS } from "../../lib/popularity";
 import { getPopularBrands } from "../../lib/browse";
 import { RANKING_LIMIT, RANKING_MIN_ITEMS } from "./config";
 
-// 指標は閲覧数（receipt_view。トップ等のモーダル + 商品ページ）。理由は lib/popularity.js。
-const RANKED = rankByViews(products, { limit: RANKING_LIMIT });
-// 発売前の商品は総合だと少数しか入らないので別枠で見せる（「来月なにが来る？」需要）
+// 指標は通販サイトへのクリック数（affiliate_click）。理由は lib/popularity.js。
+const RANKED = rankByClicks(products, { limit: RANKING_LIMIT });
+// 発売前の商品はまだクリックが付かないので、閲覧数で別枠に見せる（「来月なにが来る？」需要）
 const UPCOMING = rankByViews(
   products.filter((p) => getStatus(p) === "upcoming"),
   { limit: 8 }
@@ -69,7 +69,7 @@ export default function RankingPage() {
         {READY ? (
           <>
             <p className="text-xs text-brand-sub leading-relaxed mb-3 px-1 relative z-[1]">
-              ガチャなうで直近{POPULARITY_WINDOW_DAYS}日によく見られているガチャガチャの上位{RANKED.length}件です。
+              直近{POPULARITY_WINDOW_DAYS}日に、ガチャなうから楽天・Amazonでよくチェックされたガチャガチャの上位{RANKED.length}件です。
               {updated && `${updated}更新。`}毎日自動で入れ替わります。
             </p>
 

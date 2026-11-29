@@ -11,7 +11,7 @@ import shokugan from "../data/shokugan.json";
 import { isPublishable as isPublishableShokugan, releaseMonths } from "../lib/shokugan";
 
 import { AREAS, VERIFIED_AT as AREA_VERIFIED_AT } from "../data/areas";
-import { rankByViews, hasPopularity } from "../lib/popularity";
+import { rankByClicks, hasPopularity } from "../lib/popularity";
 import { RANKING_LIMIT, RANKING_MIN_ITEMS } from "./ranking/config";
 
 const BASE_URL = "https://gacha-now.net";
@@ -150,7 +150,7 @@ export default function sitemap() {
     { url: `${BASE_URL}/brand`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
     { url: `${BASE_URL}/release`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
     // 人気ランキング。GA4実測が揃うまでは noindex なので載せない（app/ranking/layout.jsx と同じ条件）
-    ...(hasPopularity() && rankByViews(products, { limit: RANKING_LIMIT }).length >= RANKING_MIN_ITEMS
+    ...(hasPopularity() && rankByClicks(products, { limit: RANKING_LIMIT }).length >= RANKING_MIN_ITEMS
       ? [{ url: `${BASE_URL}/ranking`, lastModified: new Date(), changeFrequency: "daily", priority: 0.7 }]
       : []),
     // エリア別の専門店（店舗情報は手で確認した日付を lastModified にする）

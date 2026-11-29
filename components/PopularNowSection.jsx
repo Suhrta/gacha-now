@@ -1,10 +1,10 @@
 import products from "../data/products.json";
 import ProductLinkCard from "./ProductLinkCard";
 import { getStatus } from "../lib/product-status";
-import { isPopular, hasPopularity, viewsOf } from "../lib/popularity";
+import { isPopular, hasPopularity, viewsOf, clicksOf } from "../lib/popularity";
 
 // 「いま買える人気ガチャ」＝ 人気フラグ（lib/popularity.js。GA4実測、無ければ hot）が付いていて、
-// かつ発売済み（available）の商品。実測があるときは閲覧数の多い順、無いときは新しい順。
+// かつ発売済み（available）の商品。実測があるときは通販クリックの多い順、無いときは新しい順。
 //
 // 【なぜ必要か】
 // 発売月ページ（/release/YYYY-MM）は releaseWeek に「○月」を含む商品しか出さない。
@@ -34,7 +34,7 @@ export default function PopularNowSection({
     )
     .sort((a, b) =>
       hasPopularity()
-        ? viewsOf(b.id) - viewsOf(a.id)
+        ? clicksOf(b.id) - clicksOf(a.id) || viewsOf(b.id) - viewsOf(a.id)
         : new Date(b.collectedAt) - new Date(a.collectedAt)
     )
     .slice(0, limit);

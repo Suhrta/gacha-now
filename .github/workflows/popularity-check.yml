@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       days:
-        description: 集計日数（既定28）
-        default: "28"
+        description: 集計日数（既定14）
+        default: "14"
       grep:
         description: 名前にこの語を含む商品を全件表示（空なら表示しない）
         default: ""
@@ -36,10 +36,10 @@ jobs:
           const v=listed.map(([,x])=>x[0]).sort((a,b)=>b-a);
           console.log('updatedAt',d.updatedAt,'totals',JSON.stringify(d.totals));
           console.log('items',e.length,'listed',listed.length);
-          console.log('views>=5',v.filter(x=>x>=5).length,'views>=20',v.filter(x=>x>=20).length);
+          console.log('views>=5',v.filter(x=>x>=5).length,'views>=20',v.filter(x=>x>=20).length,'clicks>=2',listed.filter(([,x])=>x[1]>=2).length);
           console.log('top views',v.slice(0,10).join(','),'30th',v[29]);
           const byId=Object.fromEntries(p.map(x=>[x.id,x]));
-          listed.sort((a,b)=>b[1][0]-a[1][0]).slice(0,30).forEach(([id,[vw,c]],i)=>{
+          listed.sort((a,b)=>b[1][1]-a[1][1]||b[1][0]-a[1][0]).slice(0,30).forEach(([id,[vw,c]],i)=>{
             const x=byId[id];console.log('RANK',i+1,vw,c,x.brand,'|',x.releaseWeek,'|',x.name);
           });
           if (process.env.GREP) listed.forEach(([id,[vw,c]])=>{const x=byId[id];
