@@ -302,6 +302,14 @@ jobs:
         continue-on-error: true
         run: node scripts/collect-ip-archive.js
 
+      # 商品ごとの閲覧数・購入導線クリック数（GA4）。トップのHOT・/ranking に使う。
+      # 失敗しても前回の data/popularity.json が残るだけなので全体は止めない。
+      - name: Fetch popularity from GA4
+        continue-on-error: true
+        env:
+          GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+        run: node scripts/fetch-popularity.js
+
       - name: Commit and push if changed
         id: push_data
         run: |
@@ -309,6 +317,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/products.json data/new-today.json data/collected.json data/rakuten-links.json
           git add data/ip-archive.json 2>/dev/null || true
+          git add data/popularity.json 2>/dev/null || true
           # 食玩。存在しない時期（収集が一度も成功していない等）があるので保護する。
           git add data/shokugan.json 2>/dev/null || true
           # 画像判定の月次コスト記録。これをコミットしないと毎ラン0から数え直しになり、

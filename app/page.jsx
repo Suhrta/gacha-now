@@ -12,6 +12,7 @@ import products from "../data/products.json";
 import { CHARACTERS } from "../data/characters";
 import { SERIES } from "../data/series";
 import { getAllReleaseMonths, formatYearMonth, getReleaseYearMonth } from "../lib/release";
+import { comparePopularity } from "../lib/popularity";
 
 // 1ページの表示件数。グリッドは 2/3/4/6 列に変化するので、
 // どの段でも行が埋まるよう 12 の倍数に揃えている（5列のときだけ端数が出る）。
@@ -147,22 +148,21 @@ function sortProducts(list, tab) {
   }
   if (tab === "new" || tab === "upcoming") {
     return [...list].sort((a, b) => {
-      const aHot = a.hot ? 0 : 1;
-      const bHot = b.hot ? 0 : 1;
-      if (aHot !== bHot) return aHot - bHot;
+      const pop = comparePopularity(a, b);
+      if (pop !== 0) return pop;
       return releaseWeekToNum(a.releaseWeek) - releaseWeekToNum(b.releaseWeek);
     });
   }
   // すべて: 新しさ最優先（当月新作 → 発売予定 → 未定 → 先月=1か月以内 → それ以前）。
-  // HOT（人気ブランド）は同じ鮮度グループ内でのみ優先。以前はHOTが最優先だったため、
+  // 人気は同じ鮮度グループ内でのみ効かせる。以前はHOTが最優先だったため、
   // 人気ブランドの数か月前の商品が他ブランドの新作を押し下げていた。
+  // 人気の中身は GA4 実測のクリック率（lib/popularity.js）。データが無い間は従来の hot 判定。
   return [...list].sort((a, b) => {
     const aT = freshnessTier(a);
     const bT = freshnessTier(b);
     if (aT !== bT) return aT - bT;
-    const aHot = a.hot ? 0 : 1;
-    const bHot = b.hot ? 0 : 1;
-    if (aHot !== bHot) return aHot - bHot;
+    const pop = comparePopularity(a, b);
+    if (pop !== 0) return pop;
     // 発売予定は発売が近い順、発売済みは新しい順
     const aK = releaseSortKey(a);
     const bK = releaseSortKey(b);

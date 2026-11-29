@@ -1,0 +1,31 @@
+# GA4 人気データの取得だけを手動で試す（コミットしない）。
+# 鍵（secrets.GA4_SA_KEY）の差し替え時や、日次で取れていないときの切り分け用。
+name: Popularity Check
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch popularity from GA4
+        env:
+          GA4_SA_KEY: ${{ secrets.GA4_SA_KEY }}
+        run: node scripts/fetch-popularity.js
+      - name: Summarize
+        run: |
+          node -e "
+          const d=require('./data/popularity.json');const p=require('./data/products.json');
+          const ids=new Set(p.map(x=>x.id));const e=Object.entries(d.items);
+          const listed=e.filter(([id])=>ids.has(id));
+          const v=listed.map(([,x])=>x[0]).sort((a,b)=>b-a);
+          console.log('updatedAt',d.updatedAt,'totals',JSON.stringify(d.totals));
+          console.log('items',e.length,'listed',listed.length);
+          console.log('views>=5',v.filter(x=>x>=5).length,'views>=20',v.filter(x=>x>=20).length);
+          console.log('top views',v.slice(0,10).join(','),'30th',v[29]);
+          "

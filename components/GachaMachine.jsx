@@ -3,8 +3,11 @@ import { useState, useEffect } from "react";
 import NoImage from "./NoImage";
 import ProductName from "./ProductName";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
+import { isPopular } from "../lib/popularity";
 
 export default function GachaMachine({ product, index, onClick, isFavorite = false }) {
+  // HOT は GA4 実測の人気フラグ（データが無い間は従来の決め打ちブランド）
+  const hot = isPopular(product);
   const [vis, setVis] = useState(false);
   const [pressed, setPressed] = useState(false);
   // 表示元は「自前生成の縮小版 → 仕入れ元CDNの元画像」の順。
@@ -55,7 +58,7 @@ export default function GachaMachine({ product, index, onClick, isFavorite = fal
         {/* 筐体トップライン（HOT時は太く＋パルス・ツヤ入り） */}
         <div style={{
           background: `linear-gradient(180deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0) 55%), linear-gradient(135deg, ${color}, ${color}CC)`,
-          height: product.hot ? 7 : 5,
+          height: hot ? 7 : 5,
           borderRadius: "11px 11px 0 0",
           boxShadow: `inset 0 -1px 2px ${color}55`,
         }} />
@@ -95,9 +98,9 @@ export default function GachaMachine({ product, index, onClick, isFavorite = fal
         </div>
 
         {/* バッジ行（画像の外に配置） */}
-        {(product.hot || product.releaseWeek) && (
+        {(hot || product.releaseWeek) && (
           <div className="flex items-center gap-1 px-2 mt-1.5 pointer-events-none flex-wrap">
-            {product.hot && (
+            {hot && (
               <span className="font-sans text-[10px] px-1.5 py-0.5 rounded-md animate-hot"
                 style={{ background: "#E8756D", color: "#fff", letterSpacing: 0.5 }}>
                 🔥HOT
