@@ -3176,7 +3176,7 @@
     "price": 300,
     "releaseWeek": "2026年10月 第5週",
     "brand": "その他",
-    "types": 4
+    "types": null
   },
   {
     "title": "めじるしアクセサリー サンリオキャラクターズオールスターズ Part.3",
@@ -4328,7 +4328,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第2週",
     "brand": "aespa",
-    "types": 4
+    "types": null
   },
   {
     "title": "ジュエルペット キラキラミラー風コレクション",
@@ -5864,7 +5864,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "【CAP'in GALLERY】SANRIO CHARACTERS Sugar & Spice",
