@@ -15,9 +15,12 @@
  * 出力: { updatedAt, windowDays, totals: {views, clicks}, items: { [id]: [views, clicks] } }
  * スコアの計算は lib/popularity.js 側で行う（ここは生の数字だけを持つ）。
  */
-const fs = require("fs");
-const path = require("path");
-const crypto = require("crypto");
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const PROPERTY_ID = "526489553"; // GA4「ガチャなう」
 const WINDOW_DAYS = 28;
