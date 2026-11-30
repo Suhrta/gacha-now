@@ -1158,7 +1158,7 @@
     "priceTaxIn": 257,
     "enrichedAt": 1793585810756,
     "description": "バンダイのキャンディ事業部から登場する食玩「ちいかわ キャラパキ charapaki my rich～あまおう苺～」は、あまおう苺の甘酸っぱさを生かしたパフ入りチョコレートとホワイトチョコレートを組み合わせた一品です。ちいかわたちの表情を活かした顔デザインに加え、全身を描いたデザインも用意されており、見た目の違いも楽しめます。価格は238円で、2026年11月9日に発売予定です。",
-    "cleanImageCheckedAt": "2026-11-23",
+    "cleanImageCheckedAt": "2026-11-30",
     "cleanImageCands": [],
     "cleanImageMisses": 1
   },
@@ -1173,10 +1173,10 @@
     "collectedAt": "2026-10-30T02:23:59.794Z",
     "price": 138,
     "priceTaxIn": 149,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/matsukiyo/cabinet/d0109/4570117926846_1.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/okagesama-market/cabinet/07167076/imgrc0123890570.jpg?_ex=400x400",
     "rakutenCount": 6,
     "catalogImage": "https://r.r10s.jp/g/gran_img/ho/PFU/OFE/Q1A/O1V/2399425b1a6d2bc61e15a3411277ccca.jpg?_ex=400x400",
-    "enrichedAt": 1793327045493,
+    "enrichedAt": 1795997320447,
     "description": "人気の「サンリオキャラクターズ キャラパキ チョコレート」に、期間限定のイチゴ仕様が登場する食玩です。イチゴミルク味と濃いイチゴ味の2種類が楽しめ、食べくらべができる点も魅力です。パッケージはイチゴをイメージしたピンクを基調としたデザインに仕上げられており、サンリオの人気キャラクターたちの表情豊かな姿を見ることができます。バンダイ キャンディ事業部から発売されるこの商品は、2026年11月9日より店頭にて販売される予定で、価格は138円です。"
   },
   {
@@ -1556,7 +1556,7 @@
     "priceTaxIn": 76,
     "enrichedAt": 1793585817983,
     "description": "バンダイのキャンディ事業部が手がける人気シリーズ「魚ギョッと釣りグミ」から、難易度MAXシリーズの第3弾となる食玩「魚ギョッと釣りグミ レベルMAX 絶氷領域ver.」が登場します。ドクロマークで示された激ムズポイントに挑み、見事釣り上げられるかを試す遊び心ある内容で、集中力や運試しを楽しめる一品です。価格は70円で、2026年11月23日より店頭で販売が始まります。",
-    "cleanImageCheckedAt": "2026-11-23",
+    "cleanImageCheckedAt": "2026-11-30",
     "cleanImageCands": []
   },
   {
@@ -1772,8 +1772,11 @@
     "priceTaxIn": 227,
     "enrichedAt": 1793585820294,
     "description": "サンリオのキャラクターたちが小粒のグミになった食玩が、バンダイのキャンディ事業部から登場します。「サンリオキャラクターズ ぷぎゅみ」は25種類のキャラクターがラインナップされ、りんご味、グレープ味、ソーダ味、マスカット味の4種のグミを楽しめます。シークレットキャラクターが含まれていることもあり、開けるまで何が出るか分からない楽しみも用意されています。価格は210円で、2026年11月30日に店頭で発売される予定です。",
-    "cleanImageCheckedAt": "2026-11-23",
-    "cleanImageCands": []
+    "cleanImageCheckedAt": "2026-11-30",
+    "cleanImageCands": [
+      "99eae5a5"
+    ],
+    "cleanImageMisses": 1
   },
   {
     "id": "shokugan-4570117935671000",
