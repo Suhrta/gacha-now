@@ -344,7 +344,7 @@
     "price": 300,
     "releaseWeek": "2026年10月 第2週",
     "brand": "サンリオ",
-    "types": null
+    "types": 5
   },
   {
     "title": "コジコジ BIGカプキャラ",
@@ -7907,820 +7907,250 @@
     "types": 6
   },
   {
-    "title": "肩ズンFig. ペルソナ５ ザ・ロイヤル vol.1",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y088759",
+    "title": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096457",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y088759_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096457_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y088759_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y096457_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "ペルソナ",
-    "types": 5
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "パワーパフガールズ",
+    "types": 4
   },
   {
-    "title": "スーパーマリオ ボトルキャップコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096952",
+    "title": "ドラえもん つながリングチャーム",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099687",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096952_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099687_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y096952_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y099687_b.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "スーパーマリオ",
-    "types": 7
-  },
-  {
-    "title": "つながリングチャーム ガチャピン・ムックと仲間たち",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y097263",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y097263_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y097263_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "その他",
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "ドラえもん",
     "types": 4
   },
   {
-    "title": "Hide&Seek かくれんぼフィギュア ズートピア2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903373",
+    "title": "トムとジェリー タフィーいっぱいコレクション2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y900129",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903373_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y900129_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y903373_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y900129_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "ディズニー",
-    "types": 3
-  },
-  {
-    "title": "つながリングチャーム ピクミン",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904219",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904219_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904219_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "おねがいアイプリ めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904363",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904363_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904363_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "アイプリ",
-    "types": 5
-  },
-  {
-    "title": "プレイバックムービー ナイトメア・ビフォア・クリスマス",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906251",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906251_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906251_b.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "その他",
-    "types": 3
-  },
-  {
-    "title": "リロ＆スティッチ ファッションリング",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906824",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906824_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906824_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "ディズニー",
-    "types": 7
-  },
-  {
-    "title": "むぎゅっと! ゴジラ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907623",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907623_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907623_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "ゴジラ",
-    "types": 4
-  },
-  {
-    "title": "くるまりスタイル ディズニーキャラクター　ふわふわ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908491",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908491_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908491_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "ディズニー",
-    "types": 4
-  },
-  {
-    "title": "KIYATA 木工アートミニチュアコレクション2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908736",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908736_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908736_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "KIYATA",
-    "types": 4
-  },
-  {
-    "title": "おさるのジョージ もふもふフェイスポーチ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909016",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909016_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909016_b.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "おさるのジョージ",
-    "types": 4
-  },
-  {
-    "title": "パウ・パトロール クリアめじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911613",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911613_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911613_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 9日週",
-    "brand": "その他",
-    "types": 4
-  },
-  {
-    "title": "でふぉフィグ！ 薬屋のひとりごとキーホルダー",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y086861",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y086861_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y086861_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年3月 16日週",
-    "brand": "その他",
-    "types": 4
-  },
-  {
-    "title": "ホビーガチャ ワイルド・スピード/ジェットブレイク",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y091582",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y091582_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y091582_b.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "ワイルド・スピード",
-    "types": 4
-  },
-  {
-    "title": "アナと雪の女王 アイテムコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y094743",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y094743_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y094743_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "その他",
-    "types": 4
-  },
-  {
-    "title": "トイ・ストーリー Charmy Roomettes",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099380",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099380_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y099380_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "ディズニー",
-    "types": 4
-  },
-  {
-    "title": "ディズニーキャラクター なかないモン そのさん",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904165",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904165_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904165_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "ディズニー",
-    "types": 4
-  },
-  {
-    "title": "つながリングチャーム　トムとジェリー Sweetsになったトムとジェリー",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904776",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904776_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904776_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 16日週",
+    "releaseWeek": "2026年12月 7日週",
     "brand": "トムとジェリー",
     "types": 4
   },
   {
-    "title": "ポケモン 30周年 メタルチャームマスコット イーブイフレンズ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905575",
+    "title": "コスチュームエイリアン ゆらゆらつながるマスコット Part1",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906275",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905575_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906275_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905575_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "ポケモン",
-    "types": 9
-  },
-  {
-    "title": "肩ズンFig. 忍たま乱太郎 五年生の段",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907098",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907098_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907098_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906275_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "その他",
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "コスチュームエイリアン",
     "types": 5
   },
   {
-    "title": "Spookiz めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907760",
+    "title": "プレイバック・ムービー リロ＆スティッチ",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906626",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907760_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906626_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907760_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "オトメン（乙男） アクリルめじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909795",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909795_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909795_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "その他",
-    "types": 12
-  },
-  {
-    "title": "miffy きらきら星空の めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912016",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912016_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912016_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "ミッフィー",
-    "types": 5
-  },
-  {
-    "title": "BRANDALISED ナップサックコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912030",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912030_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912030_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906626_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "その他",
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "ディズニー",
+    "types": 3
+  },
+  {
+    "title": "夏目友人帳 フェイス型シリコンケース",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909078",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909078_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909078_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "夏目友人帳",
     "types": 5
   },
   {
-    "title": "サンリオキャラクターズ なかよしチャーム　オーロラMIX",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912337",
+    "title": "〈BEAMS BOY〉ミニチュアコレクション  -リカちゃんコラボレーション-",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909436",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912337_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909436_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912337_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909436_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年11月 16日週",
-    "brand": "サンリオ",
-    "types": 8
-  },
-  {
-    "title": "CHUCKY レトロテイストソフビ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y073328",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": null,
-    "images": [],
-    "price": null,
-    "releaseWeek": "2026年11月 23日週",
+    "releaseWeek": "2026年12月 7日週",
     "brand": "その他",
     "types": null
   },
   {
-    "title": "肩ズンFig. ペルソナ５ ザ・ロイヤル vol.2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y088766",
+    "title": "MOOMIN もふもふポーシェット2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910975",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y088766_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910975_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y088766_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ペルソナ",
-    "types": 5
-  },
-  {
-    "title": "肩ズンFig. 鬼滅の刃 第肆弾",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y094453",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y094453_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y094453_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910975_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "鬼滅の刃",
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "ムーミン",
+    "types": 5
+  },
+  {
+    "title": "KPOPガールズ!デーモン・ハンターズ シャイニーポーシェット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911699",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911699_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911699_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "その他",
     "types": 4
   },
   {
-    "title": "野菜チェス",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099403",
+    "title": "スター・ウォーズ ライトセーバー -ダイキャストセレクション/シス-",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906510",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099403_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906510_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y099403_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 12
-  },
-  {
-    "title": "がんこちゃん＆がんぺーちゃんいっぱい まんまるリングコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901393",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901393_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901393_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906510_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "ポケモン Texture Selection ～CLEAR～",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905636",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905636_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905636_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ポケモン",
-    "types": 4
-  },
-  {
-    "title": "ひつじのショーン フロッキーめじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905902",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905902_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905902_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ひつじのショーン",
-    "types": 4
-  },
-  {
-    "title": "ディズニーキャラクター ぴたぷりっマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906022",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906022_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906022_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ディズニー",
-    "types": 4
-  },
-  {
-    "title": "バーバパパ いっぱいコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906787",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906787_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906787_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "ズートピア -ムービーアイテムコレクション-",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907715",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907715_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907715_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ディズニー",
-    "types": 6
-  },
-  {
-    "title": "おりぼんにゃんこ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908538",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908538_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908538_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 4
-  },
-  {
-    "title": "LOVE像",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908675",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908675_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908675_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 4
-  },
-  {
-    "title": "RODY×サンリオキャラクターズ マスコットチャーム",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908835",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908835_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908835_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "サンリオ",
-    "types": 5
-  },
-  {
-    "title": "サンリオキャラクターズ つながるおでんチャーム",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908842",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908842_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908842_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "サンリオ",
-    "types": 5
-  },
-  {
-    "title": "サンリオキャラクターズ チャイルドシートチャーム",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908859",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908859_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908859_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "サンリオ",
-    "types": 5
-  },
-  {
-    "title": "ポケモン じゃらじゃらキーホルダー",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909047",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909047_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909047_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ポケモン",
-    "types": 5
-  },
-  {
-    "title": "ハリー・ポッター ホグワーツクレストピンズ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909207",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909207_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909207_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ハリー・ポッター",
-    "types": 5
-  },
-  {
-    "title": "劇場版『チェンソーマン レゼ篇』 ポチタいっぱいコレクション ～Dnacing Edition～",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909474",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909474_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909474_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "チェンソーマン",
-    "types": 4
-  },
-  {
-    "title": "まんまるどうぶつ まんまるねこ めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909597",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909597_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909597_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "UCC上島珈琲 めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909658",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909658_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909658_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "でふぉラバ! とんでもスキルで異世界放浪メシ2 キーホルダーvol.2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909726",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909726_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909726_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "でふぉラバ! アニメ「グロウアップショウ ～ひまわりのサーカス団～」キーホルダー",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909788",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909788_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909788_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "星のカービィ ぷくっとラバーカンバッジ",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910319",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910319_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910319_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "カービィ",
-    "types": 6
-  },
-  {
-    "title": "STRANGER THINGS メタルチャームマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910555",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910555_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910555_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "でふぉラバ! ウマ娘 プリティーダービー キーホルダー",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911125",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911125_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911125_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ウマ娘",
-    "types": 7
-  },
-  {
-    "title": "ピクサーキャラクター ファッションリング オーロラクリア",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911767",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911767_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911767_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ディズニー",
-    "types": 9
-  },
-  {
-    "title": "プラレールキーホルダーSP クリアver.",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911965",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911965_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911965_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "トミカ",
-    "types": 5
-  },
-  {
-    "title": "Disney ツイステッドワンダーランド 寮章リングコレクション",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912375",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912375_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912375_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "ディズニー",
-    "types": 7
-  },
-  {
-    "title": "カプセルプラレール きかんしゃトーマス ヘリコプターのハロルドがやってきた！編",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912771",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912771_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912771_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 23日週",
-    "brand": "トミカ",
-    "types": 11
-  },
-  {
-    "title": "サンリオキャラクターズ ふわわフロッキーマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901614",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901614_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901614_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "サンリオ",
-    "types": 5
-  },
-  {
-    "title": "トイ・ストーリー5 ゆらゆらつながるマスコット Part2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903618",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903618_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y903618_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "ディズニー",
-    "types": 6
-  },
-  {
-    "title": "お部屋ぐまルーミー ほのぼのマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905001",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905001_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905001_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "ポケットトミカ はたらく現場!建設編",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905711",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905711_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905711_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "トミカ",
-    "types": 7
-  },
-  {
-    "title": "バレバレ化け狐〈ばけぎつね〉",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906503",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906503_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906503_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "スター・ウォーズ グローグーいっぱいコレクション3",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906527",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906527_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906527_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年11月 30日週",
+    "releaseWeek": "2026年12月",
     "brand": "スター・ウォーズ",
-    "types": 4
-  },
-  {
-    "title": "パンダの穴 ミニチュアねこ SPECIAL COLOR Ver.",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911248",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911248_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911248_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "パンダの穴",
     "types": 5
   },
   {
-    "title": "パンダの穴 アニべこ めじるしガチャマスコット",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912238",
+    "title": "カードキャプターさくら ファッションリング",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907371",
     "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912238_b.jpg",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907371_b.jpg",
     "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912238_b.jpg"
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907371_b.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2026年11月 30日週",
-    "brand": "パンダの穴",
+    "releaseWeek": "2026年12月",
+    "brand": "カードキャプターさくら",
+    "types": 4
+  },
+  {
+    "title": "BRUNCH BROTHER つながリングチャーム Part2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908545",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908545_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908545_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "きかんしゃトーマス クリッカーマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909313",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909313_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909313_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月",
+    "brand": "きかんしゃトーマス",
+    "types": 6
+  },
+  {
+    "title": "肩ズンFig. ズートピア　ガラパーティ編",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909344",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月",
+    "brand": "ディズニー",
+    "types": 4
+  },
+  {
+    "title": "もちにまる　そのよん",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911279",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911279_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911279_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "グレムリン2 キョロ目アクリルキーチェーン",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911958",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911958_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911958_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月",
+    "brand": "グレムリン",
+    "types": 5
+  },
+  {
+    "title": "ポケピース もふもふポーシェット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912153",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912153_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912153_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月",
+    "brand": "ポケモン",
+    "types": 5
+  },
+  {
+    "title": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912917",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912917_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912917_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "ハリー・ポッター 魔法の杖コレクション　～ハリー・ポッターと賢者の石～",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912993",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "ハリー・ポッター",
     "types": 6
   },
   {
