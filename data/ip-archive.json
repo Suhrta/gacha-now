@@ -2,7 +2,7 @@
  "chiikawa": {
   "name": "ちいかわ",
   "query": "ちいかわ",
-  "checkedAt": "2026-11-21",
+  "checkedAt": "2026-12-01",
   "items": [
    {
     "jan": "4582770137750000",
@@ -14,19 +14,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118206206000",
-    "name": "ちいかわ ふわふわフロッキードール",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_1.jpg",
+    "jan": "4570118187321000",
+    "name": "ちいかわ カプセルステッキ",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_1.jpg",
     "release": "2026年10月 第5週",
     "ym": "2026-10",
     "releaseChecked": true
    },
    {
-    "jan": "4570118187321000",
-    "name": "ちいかわ カプセルステッキ",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_1.jpg",
+    "jan": "4570118206206000",
+    "name": "ちいかわ ふわふわフロッキードール",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_1.jpg",
     "release": "2026年10月 第5週",
     "ym": "2026-10",
     "releaseChecked": true
@@ -414,7 +414,7 @@
  "hololive": {
   "name": "ホロライブ",
   "query": "ホロライブ",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-01",
   "items": [
    {
     "jan": "4582770121773000",
@@ -423,15 +423,6 @@
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259523_1.jpg",
     "release": "2026年11月 第3週",
     "ym": "2026-11",
-    "releaseChecked": true
-   },
-   {
-    "jan": "4570118184139000",
-    "name": "ホロライブ おなまえぷっくりラバーマスコット2",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256842_1.jpg",
-    "release": "2026年9月 第2週",
-    "ym": "2026-09",
     "releaseChecked": true
    },
    {
@@ -444,12 +435,12 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118203366000",
-    "name": "ホロライブ ガシャポンパレット フェアリースイング1",
-    "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255289_1.jpg",
-    "release": "2026年8月 第4週",
-    "ym": "2026-08",
+    "jan": "4570118184139000",
+    "name": "ホロライブ おなまえぷっくりラバーマスコット2",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256842_1.jpg",
+    "release": "2026年9月 第2週",
+    "ym": "2026-09",
     "releaseChecked": true
    },
    {
@@ -458,6 +449,15 @@
     "price": 500,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255360_1.jpg",
     "release": "2026年8月 第5週",
+    "ym": "2026-08",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4570118203366000",
+    "name": "ホロライブ ガシャポンパレット フェアリースイング1",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255289_1.jpg",
+    "release": "2026年8月 第4週",
     "ym": "2026-08",
     "releaseChecked": true
    },
@@ -970,15 +970,51 @@
  "shinchan": {
   "name": "クレヨンしんちゃん",
   "query": "クレヨンしんちゃん",
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "items": [
    {
-    "jan": "4582770140125000",
-    "name": "ちびまる子ちゃん＆クレヨンしんちゃん ラバーマスコット",
+    "jan": "4582770140132000",
+    "name": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259514_1.jpg",
-    "release": "2026年11月 第3週",
-    "ym": "2026-11",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262010_2.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769995125000",
+    "name": "クレヨンしんちゃん くるくるおかおマスコット",
+    "price": 600,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262129_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770027259000",
+    "name": "クレヨンしんちゃん おもちゃスイング",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770071009000",
+    "name": "クレヨンしんちゃん つまんでつなげてますこっと『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262067_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770068597000",
+    "name": "クレヨンしんちゃん キーチャーム",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262079_1.jpg",
+    "release": "2026年12月 第3週",
+    "ym": "2026-12",
     "releaseChecked": true
    },
    {
@@ -995,6 +1031,15 @@
     "name": "クレヨンしんちゃん まちぼうけ8 『映画クレヨンしんちゃん 暗黒タマタマ大追跡』",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259530_1.jpg",
+    "release": "2026年11月 第3週",
+    "ym": "2026-11",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770140125000",
+    "name": "ちびまる子ちゃん＆クレヨンしんちゃん ラバーマスコット",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259514_1.jpg",
     "release": "2026年11月 第3週",
     "ym": "2026-11",
     "releaseChecked": true
@@ -1018,19 +1063,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769995118000",
-    "name": "クレヨンしんちゃん ぶりぶりざえもん着ぐるみ めじるしアクセサリー",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258625_1.jpg",
+    "jan": "4582770027242000",
+    "name": "クレヨンしんちゃん おべんとうマスコット",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258575_1.jpg",
     "release": "2026年10月 第2週",
     "ym": "2026-10",
     "releaseChecked": true
    },
    {
-    "jan": "4582770027242000",
-    "name": "クレヨンしんちゃん おべんとうマスコット",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258575_1.jpg",
+    "jan": "4582769995118000",
+    "name": "クレヨンしんちゃん ぶりぶりざえもん着ぐるみ めじるしアクセサリー",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258625_1.jpg",
     "release": "2026年10月 第2週",
     "ym": "2026-10",
     "releaseChecked": true
@@ -1045,19 +1090,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770055030000",
-    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
+    "jan": "4582770055047000",
+    "name": "クレヨンしんちゃん コインケース",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256809_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
     "releaseChecked": true
    },
    {
-    "jan": "4582770055047000",
-    "name": "クレヨンしんちゃん コインケース",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256809_1.jpg",
+    "jan": "4582770055030000",
+    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
     "releaseChecked": true
@@ -1072,20 +1117,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770027235000",
-    "name": "クレヨンしんちゃん なつやすみマスコット",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255230_1.jpg",
-    "release": "2026年8月 第4週",
-    "ym": "2026-08",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769917301000",
     "name": "クレヨンしんちゃん ゆらゆらフェイスミニチャーム",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255298_1.jpg",
     "release": "2026年8月 第5週",
+    "ym": "2026-08",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770027235000",
+    "name": "クレヨンしんちゃん なつやすみマスコット",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255230_1.jpg",
+    "release": "2026年8月 第4週",
     "ym": "2026-08",
     "releaseChecked": true
    },
@@ -1108,20 +1153,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770070989000",
-    "name": "【フラットガシャポン】クレヨンしんちゃん マウスシートコレクション『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
-    "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253618_1.jpg",
-    "release": "2026年7月 第2週",
-    "ym": "2026-07",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769979132000",
     "name": "クレヨンしんちゃん だがしんちゃんミニチュアチャーム",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253568_1.jpg",
     "release": "2026年7月 第3週",
+    "ym": "2026-07",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770070989000",
+    "name": "【フラットガシャポン】クレヨンしんちゃん マウスシートコレクション『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253618_1.jpg",
+    "release": "2026年7月 第2週",
     "ym": "2026-07",
     "releaseChecked": true
    },
@@ -1252,21 +1297,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769832253000",
-    "name": "クレヨンしんちゃん めじるしアクセサリー みんなでくまパジャマ",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243172_1.jpg",
-    "release": "2026年1月 第5週",
-    "ym": "2026-01",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769837333000",
     "name": "クレヨンしんちゃん まちぼうけ7 『映画クレヨンしんちゃん 嵐を呼ぶ 栄光のヤキニクロード』",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243171_1.jpg",
     "release": "2026年7月 第3週",
     "ym": "2026-07",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769832253000",
+    "name": "クレヨンしんちゃん めじるしアクセサリー みんなでくまパジャマ",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243172_1.jpg",
+    "release": "2026年1月 第5週",
+    "ym": "2026-01",
     "releaseChecked": true
    },
    {
@@ -1351,21 +1396,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769842337000",
-    "name": "クレヨンしんちゃん×仮面ライダー コラボレーションフィギュアコレクション",
-    "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235706_1.jpg",
-    "release": "2026年5月 第4週",
-    "ym": "2026-05",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769889691000",
     "name": "クレヨンしんちゃん ぬいぐるみクリップ",
     "price": 400,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235930_1.jpg",
     "release": "2025年9月 第4週",
     "ym": "2025-09",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769842337000",
+    "name": "クレヨンしんちゃん×仮面ライダー コラボレーションフィギュアコレクション",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235706_1.jpg",
+    "release": "2026年5月 第4週",
+    "ym": "2026-05",
     "releaseChecked": true
    },
    {
@@ -1414,21 +1459,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769898464000",
-    "name": "クレヨンしんちゃん ボーちゃん あそーとコレクション",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234090_1.jpg",
-    "release": "2026年4月 第4週",
-    "ym": "2026-04",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769832628000",
     "name": "クレヨンしんちゃん アクリルロゴチャーム",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234174_1.jpg",
     "release": "2025年8月 第2週",
     "ym": "2025-08",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769898464000",
+    "name": "クレヨンしんちゃん ボーちゃん あそーとコレクション",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000234090_1.jpg",
+    "release": "2026年4月 第4週",
+    "ym": "2026-04",
     "releaseChecked": true
    },
    {
@@ -1441,20 +1486,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769860539000",
-    "name": "クレヨンしんちゃん ふにゅふにゅマスコット",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000232538_1.jpg",
-    "release": "2025年7月 第4週",
-    "ym": "2025-07",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769808883000",
     "name": "クレヨンしんちゃん ケーススタンド",
     "price": 800,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000232461_1.jpg",
     "release": "2025年7月 第5週",
+    "ym": "2025-07",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769860539000",
+    "name": "クレヨンしんちゃん ふにゅふにゅマスコット",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000232538_1.jpg",
+    "release": "2025年7月 第4週",
     "ym": "2025-07",
     "releaseChecked": true
    },
@@ -1495,15 +1540,6 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769822445000",
-    "name": "クレヨンしんちゃん めじるしアクセサリー３",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000230574_1.jpg",
-    "release": "2025年6月 第2週",
-    "ym": "2025-06",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769808869000",
     "name": "クレヨンしんちゃんbaby よちよちおさんぽ",
     "price": 300,
@@ -1513,12 +1549,12 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769769504000",
-    "name": "クレヨンしんちゃん まちぼうけ6 『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+    "jan": "4582769822445000",
+    "name": "クレヨンしんちゃん めじるしアクセサリー３",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000229234_1.jpg",
-    "release": "2025年10月 第4週",
-    "ym": "2025-10",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000230574_1.jpg",
+    "release": "2025年6月 第2週",
+    "ym": "2025-06",
     "releaseChecked": true
    },
    {
@@ -1528,6 +1564,15 @@
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000229295_1.jpg",
     "release": "2025年5月 第3週",
     "ym": "2025-05",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769769504000",
+    "name": "クレヨンしんちゃん まちぼうけ6 『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000229234_1.jpg",
+    "release": "2025年10月 第4週",
+    "ym": "2025-10",
     "releaseChecked": true
    },
    {
@@ -1603,19 +1648,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769739538000",
-    "name": "クレヨンしんちゃん ライトマスコットbaby",
+    "jan": "4582769753022000",
+    "name": "【フラットガシャポン】マルチプレートコレクション クレヨンしんちゃん",
     "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000224835_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000224895_1.jpg",
     "release": "2025年2月 第4週",
     "ym": "2025-02",
     "releaseChecked": true
    },
    {
-    "jan": "4582769753022000",
-    "name": "【フラットガシャポン】マルチプレートコレクション クレヨンしんちゃん",
+    "jan": "4582769739538000",
+    "name": "クレヨンしんちゃん ライトマスコットbaby",
     "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000224895_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000224835_1.jpg",
     "release": "2025年2月 第4週",
     "ym": "2025-02",
     "releaseChecked": true
@@ -1702,10 +1747,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769711954000",
-    "name": "クレヨンしんちゃん おバカスタムビークル 第2弾 カスカベ防衛隊シリーズ",
+    "jan": "4582769738166000",
+    "name": "ポンデクルール クレヨンしんちゃん マルチカラーパウダー",
     "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000219671_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000219670_1.jpg",
     "release": "2024年11月 第5週",
     "ym": "2024-11",
     "releaseChecked": true
@@ -1720,10 +1765,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769738166000",
-    "name": "ポンデクルール クレヨンしんちゃん マルチカラーパウダー",
+    "jan": "4582769711954000",
+    "name": "クレヨンしんちゃん おバカスタムビークル 第2弾 カスカベ防衛隊シリーズ",
     "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000219670_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000219671_1.jpg",
     "release": "2024年11月 第5週",
     "ym": "2024-11",
     "releaseChecked": true
@@ -1792,15 +1837,6 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769708404000",
-    "name": "【フラットガシャポン】クレヨンしんちゃん クリアラバーコースター２",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000215081_1.jpg",
-    "release": "2024年8月 第2週",
-    "ym": "2024-08",
-    "releaseChecked": true
-   },
-   {
     "jan": "4570118198266000",
     "name": "映画クレヨンしんちゃん オラたちの恐竜日記 シャカシャカカプセルクリップチャーム",
     "price": 400,
@@ -1819,12 +1855,12 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118144539000",
-    "name": "映画クレヨンしんちゃん オラたちの恐竜日記 ならぶんです。",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213919_1.jpg",
-    "release": "2024年7月 第4週",
-    "ym": "2024-07",
+    "jan": "4582769708404000",
+    "name": "【フラットガシャポン】クレヨンしんちゃん クリアラバーコースター２",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000215081_1.jpg",
+    "release": "2024年8月 第2週",
+    "ym": "2024-08",
     "releaseChecked": true
    },
    {
@@ -1833,6 +1869,15 @@
     "price": 500,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213938_1.jpg",
     "release": "2024年7月 第5週",
+    "ym": "2024-07",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4570118144539000",
+    "name": "映画クレヨンしんちゃん オラたちの恐竜日記 ならぶんです。",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213919_1.jpg",
+    "release": "2024年7月 第4週",
     "ym": "2024-07",
     "releaseChecked": true
    },
@@ -1981,20 +2026,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118108838000",
-    "name": "クレヨンしんちゃん カプセルヘアクリップ2",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000205532_1.jpg",
-    "release": "2024年1月 第2週",
-    "ym": "2024-01",
-    "releaseChecked": true
-   },
-   {
     "jan": "4570118184009000",
     "name": "【フラットガシャポン】クレヨンしんちゃん クリアラバーコースター",
     "price": 400,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000205465_1.jpg",
     "release": "2024年1月 第3週",
+    "ym": "2024-01",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4570118108838000",
+    "name": "クレヨンしんちゃん カプセルヘアクリップ2",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000205532_1.jpg",
+    "release": "2024年1月 第2週",
     "ym": "2024-01",
     "releaseChecked": true
    },
@@ -2269,20 +2314,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660763239000",
-    "name": "【フラットガシャポン】クレヨンしんちゃん クリアファイル",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000172926_1.jpg",
-    "release": "2022年4月 第4週",
-    "ym": "2022-04",
-    "releaseChecked": true
-   },
-   {
     "jan": "4549660753957000",
     "name": "「映画クレヨンしんちゃん もののけニンジャ珍風伝」 ならぶんです。",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000172909_1.jpg",
     "release": "2022年4月 第5週",
+    "ym": "2022-04",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4549660763239000",
+    "name": "【フラットガシャポン】クレヨンしんちゃん クリアファイル",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000172926_1.jpg",
+    "release": "2022年4月 第4週",
     "ym": "2022-04",
     "releaseChecked": true
    },
@@ -2305,19 +2350,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660716778000",
-    "name": "クレヨンしんちゃん つまんでつなげてますこっと２",
+    "jan": "4549660721499000",
+    "name": "カプキャラ クレヨンしんちゃん8",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000168846_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000168868_1.jpg",
     "release": "2022年1月 第5週",
     "ym": "2022-01",
     "releaseChecked": true
    },
    {
-    "jan": "4549660721499000",
-    "name": "カプキャラ クレヨンしんちゃん8",
+    "jan": "4549660716778000",
+    "name": "クレヨンしんちゃん つまんでつなげてますこっと２",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000168868_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000168846_1.jpg",
     "release": "2022年1月 第5週",
     "ym": "2022-01",
     "releaseChecked": true
@@ -2485,20 +2530,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660534396000",
-    "name": "クレヨンしんちゃん ラクガキコレクションSP",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000158346_1.jpg",
-    "release": "2020年6月 第3週",
-    "ym": "2020-06",
-    "releaseChecked": true
-   },
-   {
     "jan": "4549660478997000",
     "name": "クレヨンしんちゃん おやすみ隊",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000145585_1.jpg",
     "release": "2020年6月 第1週",
+    "ym": "2020-06",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4549660534396000",
+    "name": "クレヨンしんちゃん ラクガキコレクションSP",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000158346_1.jpg",
+    "release": "2020年6月 第3週",
     "ym": "2020-06",
     "releaseChecked": true
    },
@@ -2512,19 +2557,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660473435000",
-    "name": "クレヨンしんちゃん ポーチコレクション",
+    "jan": "4549660473411000",
+    "name": "コレキャラ！ クレヨンしんちゃん4",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000145860_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000145858_1.jpg",
     "release": "2020年5月 第3週",
     "ym": "2020-05",
     "releaseChecked": true
    },
    {
-    "jan": "4549660473411000",
-    "name": "コレキャラ！ クレヨンしんちゃん4",
+    "jan": "4549660473435000",
+    "name": "クレヨンしんちゃん ポーチコレクション",
     "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000145858_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000145860_1.jpg",
     "release": "2020年5月 第3週",
     "ym": "2020-05",
     "releaseChecked": true
@@ -2548,21 +2593,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660454816000",
-    "name": "カプキャラ クレヨンしんちゃん6",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000142994_1.jpg",
-    "release": "2020年2月 第3週",
-    "ym": "2020-02",
-    "releaseChecked": true
-   },
-   {
     "jan": "4549660454793000",
     "name": "クレヨンしんちゃん ケツだけ歩き隊",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000143007_1.jpg",
     "release": "2025年2月 第3週",
     "ym": "2025-02",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4549660454816000",
+    "name": "カプキャラ クレヨンしんちゃん6",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000142994_1.jpg",
+    "release": "2020年2月 第3週",
+    "ym": "2020-02",
     "releaseChecked": true
    },
    {
@@ -2575,21 +2620,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4549660419778000",
-    "name": "カプキャラ クレヨンしんちゃん5",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000141227_1.jpg",
-    "release": "2023年7月 第5週",
-    "ym": "2023-07",
-    "releaseChecked": true
-   },
-   {
     "jan": "4549660419754000",
     "name": "クレヨンしんちゃん コスプレラバーコレクション2",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000141226_1.jpg",
     "release": "2019年12月 第1週",
     "ym": "2019-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4549660419778000",
+    "name": "カプキャラ クレヨンしんちゃん5",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000141227_1.jpg",
+    "release": "2023年7月 第5週",
+    "ym": "2023-07",
     "releaseChecked": true
    },
    {
@@ -2732,8 +2777,26 @@
  "jojo": {
   "name": "ジョジョの奇妙な冒険",
   "query": "ジョジョ",
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-12-01",
   "items": [
+   {
+    "jan": "4582770172355000",
+    "name": "豆ガシャ本 「ジョジョの奇妙な冒険」第１部～第９部",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262003_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770071320000",
+    "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262062_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
    {
     "jan": "4582770068917000",
     "name": "ジョジョの奇妙な冒険 カプセルフィギュアコレクション08",
@@ -2789,19 +2852,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118208583000",
-    "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ03",
+    "jan": "4582769858871000",
+    "name": "ジョジョの奇妙な冒険 カプセルフィギュアコレクション RE-Collect06",
     "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251593_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251574_1.jpg",
     "release": "2026年6月 第3週",
     "ym": "2026-06",
     "releaseChecked": true
    },
    {
-    "jan": "4582769858871000",
-    "name": "ジョジョの奇妙な冒険 カプセルフィギュアコレクション RE-Collect06",
+    "jan": "4570118208583000",
+    "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ03",
     "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251574_1.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251593_1.jpg",
     "release": "2026年6月 第3週",
     "ym": "2026-06",
     "releaseChecked": true
@@ -2924,21 +2987,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769809712000",
-    "name": "【バンダイナムコアミューズメント限定】ジョジョの奇妙な冒険 カプセルフィギュアコレクション～JOJO WORLD 3 EDITION～",
-    "price": 700,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227113_1.jpg",
-    "release": "2026年9月 第3週",
-    "ym": "2026-09",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769809651000",
     "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション04",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227907_1.jpg",
     "release": "2025年4月 第2週",
     "ym": "2025-04",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769809712000",
+    "name": "【バンダイナムコアミューズメント限定】ジョジョの奇妙な冒険 カプセルフィギュアコレクション～JOJO WORLD 3 EDITION～",
+    "price": 700,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227113_1.jpg",
+    "release": "2026年9月 第3週",
+    "ym": "2026-09",
     "releaseChecked": true
    },
    {
@@ -3041,20 +3104,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118232885000",
-    "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション02",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000209722_1.jpg",
-    "release": "2024年4月 第4週",
-    "ym": "2024-04",
-    "releaseChecked": true
-   },
-   {
     "jan": "4570118238535000",
     "name": "バンダイナムコアミューズメント限定 ジョジョの奇妙な冒険 カプセルフィギュアコレクション～Flag EDITION～",
     "price": 700,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000207444_1.jpg",
     "release": "2024年4月 第5週",
+    "ym": "2024-04",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4570118232885000",
+    "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション02",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000209722_1.jpg",
+    "release": "2024年4月 第4週",
     "ym": "2024-04",
     "releaseChecked": true
    },
@@ -3270,8 +3333,17 @@
  "snoopy": {
   "name": "スヌーピー",
   "query": "スヌーピー",
-  "checkedAt": "2026-11-21",
+  "checkedAt": "2026-12-01",
   "items": [
+   {
+    "jan": "4582770070866000",
+    "name": "PEANUTS ミニチュアパッケージチャーム",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262068_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
    {
     "jan": "4582770027129000",
     "name": "PEANUTS Classical Mode",
@@ -3309,19 +3381,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769928277000",
-    "name": "PEANUTS パッケージミニチュアコレクション クラシックver.",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243195_1.jpg",
+    "jan": "4582769928284000",
+    "name": "PEANUTS ビスケットミニチュアチャーム",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246935_1.jpg",
     "release": "2026年3月 第1週",
     "ym": "2026-03",
     "releaseChecked": true
    },
    {
-    "jan": "4582769928284000",
-    "name": "PEANUTS ビスケットミニチュアチャーム",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246935_1.jpg",
+    "jan": "4582769928277000",
+    "name": "PEANUTS パッケージミニチュアコレクション クラシックver.",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000243195_1.jpg",
     "release": "2026年3月 第1週",
     "ym": "2026-03",
     "releaseChecked": true
