@@ -2301,7 +2301,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "ポケモン",
-    "types": 5
+    "types": null
   },
   {
     "title": "ナルミヤキャラクターズ めじるしアクセサリー2",
@@ -3357,7 +3357,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "サンリオ",
-    "types": null
+    "types": 6
   },
   {
     "title": "カードキャプターさくら 桜マスコットチャーム",
@@ -3381,7 +3381,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "カードキャプターさくら",
-    "types": 4
+    "types": null
   },
   {
     "title": "ドラゴンボール S.H.Figuarts Miniature Collection3",
@@ -3765,7 +3765,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "＃ハッシュタグつける 葬送のフリーレン",
@@ -4245,7 +4245,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第2週",
     "brand": "アンパンマン",
-    "types": 5
+    "types": null
   },
   {
     "title": "Polly Pocket&trade; ミニチュアチャーム3",
@@ -4749,7 +4749,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "たまごっち",
-    "types": null
+    "types": 8
   },
   {
     "title": "ケロロ軍曹☆ ちびケロぷにぷにし隊",
@@ -5133,7 +5133,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "DEATH NOTE",
-    "types": 4
+    "types": null
   },
   {
     "title": "ラブライブ！シリーズ15周年記念企画 ラブライブレード！ミニチュアコレクション",
@@ -5445,7 +5445,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "鬼滅の刃",
-    "types": 5
+    "types": null
   },
   {
     "title": "STAR WARS コレキャラ！めじるしアクセサリー",
@@ -5541,7 +5541,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第3週",
     "brand": "うちの3姉妹",
-    "types": 6
+    "types": null
   },
   {
     "title": "ケロロ軍曹☆ ミニチュアパッケージチャーム NEW EDITION",
@@ -6765,7 +6765,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第4週",
     "brand": "クレヨンしんちゃん",
-    "types": 10
+    "types": null
   },
   {
     "title": "たまごっち シャカシャカチャームコレクション ～アナザーカラーver.～",
@@ -6861,7 +6861,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": 4
+    "types": null
   },
   {
     "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
@@ -7029,7 +7029,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": 4
+    "types": null
   },
   {
     "title": "ナルミヤキャラクターズ カラフルマルチチャーム",
@@ -7149,7 +7149,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "いきもの大図鑑",
-    "types": null
+    "types": 6
   },
   {
     "title": "HG PROJECT R.E.D.",
@@ -7389,7 +7389,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ミッフィー",
-    "types": null
+    "types": 5
   },
   {
     "title": "『From TV animation ONE PIECE ワンピの実ミクロ』 ブリスターチャーム メタリックver.",
@@ -7461,7 +7461,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第4週",
     "brand": "クレヨンしんちゃん",
-    "types": 6
+    "types": null
   },
   {
     "title": "MINECRAFT カラフルキーボードチャーム2",
