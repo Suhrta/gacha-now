@@ -1,5 +1,147 @@
 [
   {
+    "id": "aespa--1f1a4a3b",
+    "name": "aespa ミニチュアパッケージチャーム",
+    "brand": "aespa",
+    "brandSlug": "aespa",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "未定",
+    "color": "#99d6e5",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186522000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-01T00:04:09.076Z",
+    "officialDescription": "aespaの最新楽曲「LEMONADE」をイメージしたミニチュアパッケージチャームが登場！フィギュア＆パッケージは、イラストレーターの田中かえさんによるデザインです！",
+    "ageRating": "15才以上",
+    "description": "パッケージそのものをミニチュア化して集めるバンダイのチャームシリーズに、人気グループaespaが登場するカプセルトイです。1回400円で展開され、全4種がラインナップされます。棚に並べたときの雑貨感が魅力のシリーズで、aespaのファンにも親しみやすい商品となっています。発売時期は現時点で未定です。"
+  },
+  {
+    "id": "gacha-0f89f91b",
+    "name": "ロボット パルタ めじるしアクセサリー",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "未定",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068535000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-01T00:04:09.076Z",
+    "officialDescription": "「ロボット パルタ」のめじるしアクセサリーが新登場！傘やペットボトルなどにめじるしとして付けられる、小さくてかわいいマスコットです。",
+    "ageRating": "15才以上"
+  },
+  {
+    "id": "gacha-1d66deca",
+    "name": "おねがいアイプリ めじるしガチャマスコット2",
+    "brand": "アイプリ",
+    "brandSlug": "aipri",
+    "price": 400,
+    "types": 6,
+    "releaseWeek": "12月 7日週",
+    "color": "#99e5c8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907869_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907869_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907869",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-01T00:04:09.076Z",
+    "officialDescription": "ガチャオリジナルのデフォルメスタイルで再現された、アニメ『おねがいアイプリ』の「めじるしガチャマスコット２」です。シリコンリングとカニカン付きのめじるし仕様で、傘につけたりチャームとしても使えます。本体サイズは約3cm。ラインナップは「いのり」「あおい」「ぐみ」「おりびあ」「ナナ」「エマ」の全6種。",
+    "size": "約3cm",
+    "lineup": [
+      "いのり",
+      "あおい",
+      "ぐみ",
+      "おりびあ",
+      "ナナ",
+      "エマ"
+    ],
+    "description": "タカラトミーアーツから、アイプリをテーマにしたラバーチャームのカプセルトイ「おねがいアイプリ めじるしガチャマスコット2」が登場します。バッグやポーチの持ち手に付けて目印にできるシリーズの一つで、全6種がラインナップされ、価格は1回400円です。発売は12月7日の週を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "4be30a48",
+      "892afdee"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-1d66deca.webp"
+  },
+  {
+    "id": "moomin-part4-3e2a7ead",
+    "name": "MOOMIN ミニチュアランプ　Part4",
+    "brand": "ムーミン",
+    "brandSlug": "moomin",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "12月",
+    "color": "#b899e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906657_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906657_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906657",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-01T00:04:09.076Z",
+    "officialDescription": "スイッチをONにするとLEDでほんわかと光る、ムーミンのミニチュアランプシリーズ第4弾です。「ムーミン」は雲が、「リトルミイ」はお花の中心が、「モラン」は目が光り、「水あび小屋」はご先祖さまのシルエットが浮かびあがります。本体サイズは約5cm。ラインナップは「ムーミン」「リトルミイ」「モラン」「水あび小屋」の全4種。",
+    "size": "約5cm",
+    "lineup": [
+      "ムーミン",
+      "リトルミイ",
+      "モラン",
+      "水あび小屋"
+    ],
+    "description": "世界中で愛され続けているムーミンをモチーフにしたカプセルトイ「MOOMIN ミニチュアランプ Part4」がタカラトミーアーツより登場します。1回500円で全4種が展開され、12月に発売される予定です。ガチャガチャ機から出てくるのはこの4種のうちのどれか、取り出してみるまで分かりません。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "2853e3bb",
+      "4be30a48",
+      "97006638",
+      "ddee4ea9"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/moomin-part4-3e2a7ead.webp"
+  },
+  {
     "id": "gacha-220e285f",
     "name": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
     "brand": "パワーパフガールズ",
@@ -26,7 +168,10 @@
       "バブルス（オクティ）"
     ],
     "description": "海外アニメ作品として人気のパワーパフガールズをモチーフにしたカプセルトイが、タカラトミーアーツより登場します。「パワーパフガールズ ぬいぐるみといっしょフィギュア」は全4種のラインナップで、1回400円で楽しめます。発売は12月7日の週を予定しており、ガチャガチャの新商品として店頭に並びます。",
-    "thumb": "https://gachaimg.com/thumb/gacha-220e285f.webp"
+    "thumb": "https://gachaimg.com/thumb/gacha-220e285f.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": []
   },
   {
     "id": "gacha-4446449e",
@@ -55,7 +200,18 @@
       "スモールライト（ドラミバージョン）"
     ],
     "description": "長く愛されている漫画・アニメ作品「ドラえもん」のカプセルトイとして、つながリングチャームが登場します。リング同士をつなげて並べられるシリーズのひとつで、全4種がラインナップされ、価格は1回300円です。発売は12月7日の週が予定されています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-4446449e.webp"
+    "thumb": "https://gachaimg.com/thumb/gacha-4446449e.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "0eae6168",
+      "731f20ce",
+      "9bf1b81c",
+      "9ca1fc34",
+      "aa45e680",
+      "d23cf886"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/realize-store-2/cabinet/gachapon2/kawano36/dremntunagrg0002.jpg?_ex=400x400"
   },
   {
     "id": "gacha-394c1dab",
@@ -83,8 +239,15 @@
       "カップケーキにキスするタフィー",
       "コーヒーカップをかぶったタフィー"
     ],
-    "description": "タカラトミーアーツより、人気アニメ「トムとジェリー」をモチーフにしたカプセルトイ「トムとジェリー タフィーいっぱいコレクション2」が登場します。価格は1回400円で、全4種がラインナップされます。発売は12月7日週を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-394c1dab.webp"
+    "description": "世界的に人気のアニメ「トムとジェリー」をモチーフにしたカプセルトイ「タフィーいっぱいコレクション2」がタカラトミーアーツから登場します。価格は1回400円で、全4種がラインナップされています。発売は12月7日の週を予定しています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-394c1dab.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "f80f58e5",
+      "fc30131b"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/realize-store-2/cabinet/gachapon2/kawano36/tomjetafyipi20004.jpg?_ex=400x400"
   },
   {
     "id": "-part1-3412bd45",
@@ -113,7 +276,14 @@
       "コスチューム：ロッツォ"
     ],
     "description": "タカラトミーアーツから、コスチュームエイリアンのカプセルトイが登場します。商品名は「コスチュームエイリアン ゆらゆらつながるマスコット Part1」で、全5種がラインナップされています。価格は1回400円で、12月7日週からガチャガチャとして展開される予定です。",
-    "thumb": "https://gachaimg.com/thumb/-part1-3412bd45.webp"
+    "thumb": "https://gachaimg.com/thumb/-part1-3412bd45.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "d419fc9c"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "gacha-10c5b6b8",
@@ -140,8 +310,11 @@
       "ディズニー スティッチ（試作品626号）",
       "ディズニー スティッチ（洗濯物）"
     ],
-    "description": "タカラトミーアーツより、ディズニー作品「リロ＆スティッチ」をテーマにしたカプセルトイ「プレイバック・ムービー リロ＆スティッチ」が登場します。1回500円で全3種がラインナップされ、12月7日週より順次発売予定です。",
-    "thumb": "https://gachaimg.com/thumb/gacha-10c5b6b8.webp"
+    "description": "タカラトミーアーツから、ディズニーの人気作「リロ＆スティッチ」をモチーフにしたカプセルトイ「プレイバック・ムービー リロ＆スティッチ」が登場します。ガチャガチャ1回の価格は500円で、全3種がラインナップされています。発売時期は12月7日週を予定しています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-10c5b6b8.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": []
   },
   {
     "id": "gacha-5d81ce48",
@@ -170,8 +343,14 @@
       "ニャンコ先生つむり目",
       "黒ニャンコ"
     ],
-    "description": "猫のニャンコ先生でも知られる人気作品「夏目友人帳」から、フェイス型シリコンケースがカプセルトイに登場します。タカラトミーアーツより発売されるこのシリーズは全5種で、1回400円で楽しめます。発売時期は12月7日の週を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-5d81ce48.webp"
+    "description": "人気漫画を原作とするアニメ作品「夏目友人帳」のカプセルトイとして、フェイス型シリコンケースが登場します。タカラトミーアーツが手がける本商品は全5種で、価格は1回400円です。発売は12月7日週が予定されています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-5d81ce48.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "d105e2ab"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "beams-boy--43347921",
@@ -193,7 +372,10 @@
     "collectedAt": "2026-11-30T20:51:35.469Z",
     "officialDescription": "リカちゃんサイズになった、〈BEAMS BOY〉のミニチュアコレクションが登場。〈BEAMS BOY〉ロゴやシルエット、素材感の表現も細部までこだわった仕上がり。​通常のリカちゃんや大人向けのスタイリッシュリカ、フォトジェニックリカに、実際に着用することが可能です。「〈BEAMS BOY〉ロゴキャップ 」2種、「〈BEAMS BOY〉ロゴバッグ」と「復刻！〈BEAMS BOY〉ロゴショッパー」にはボールチェーンが付属しており、チャームとしても楽しむことができます。サイズは約32mm～49㎜。ラインナップは、「〈BEAMS BOY〉ロゴバッグ」「〈BEAMS BOY〉ロゴキャップ Black」「〈BEAMS BOY〉ロゴキャップ Pink」「〈BEAMS BOY〉サインロゴスニーカー​」「復刻！〈BEAMS BOY〉ロゴショッパー」の5種類",
     "size": "約32mm",
-    "thumb": "https://gachaimg.com/thumb/beams-boy--43347921.webp"
+    "thumb": "https://gachaimg.com/thumb/beams-boy--43347921.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": []
   },
   {
     "id": "kpop--10466775",
@@ -220,7 +402,10 @@
       "DERPY TIGER",
       "SAJA BOYS"
     ],
-    "thumb": "https://gachaimg.com/thumb/kpop--10466775.webp"
+    "thumb": "https://gachaimg.com/thumb/kpop--10466775.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": []
   },
   {
     "id": "gacha-67029969",
@@ -250,7 +435,14 @@
       "カイロ・レン"
     ],
     "description": "SFとして世界中で親しまれているスター・ウォーズから、「スター・ウォーズ ライトセーバー -ダイキャストセレクション/シス-」がカプセルトイに登場します。タカラトミーアーツが手がける本シリーズは全5種のラインナップで、1回500円で楽しめます。発売は12月を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-67029969.webp"
+    "thumb": "https://gachaimg.com/thumb/gacha-67029969.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "gacha-4360c76c",
@@ -278,8 +470,15 @@
       "夢の鍵",
       "ケロちゃん"
     ],
-    "description": "多くのファンに親しまれてきた少女漫画作品「カードキャプターさくら」から、カプセルトイのファッションリングが登場します。タカラトミーアーツより展開されるこのシリーズは全4種で、1回300円で楽しめます。発売は12月を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-4360c76c.webp"
+    "description": "多くのファンに親しまれている人気少女漫画「カードキャプターさくら」をモチーフにしたカプセルトイが登場します。商品名は「カードキャプターさくら ファッションリング」で、全4種のラインナップとなっています。価格は1回300円で、タカラトミーアーツより12月に発売予定です。",
+    "thumb": "https://gachaimg.com/thumb/gacha-4360c76c.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "2853e3bb",
+      "4be30a48"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "brunch-brother-part2-1c99ec48",
@@ -308,7 +507,14 @@
       "Burnt Toast",
       "Penguin"
     ],
-    "thumb": "https://gachaimg.com/thumb/brunch-brother-part2-1c99ec48.webp"
+    "thumb": "https://gachaimg.com/thumb/brunch-brother-part2-1c99ec48.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "2853e3bb"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "gacha-04bf088a",
@@ -331,7 +537,14 @@
     "officialDescription": "『きかんしゃトーマス』のキャラクターたちが、顔をカチカチと押して楽しめるクリッカーマスコットになりました。嫌がっている顔や困っている顔など、きかんしゃたちのいろいろな表情がそろっています。本体サイズは約3.3cm。ラインナップは「トーマス（疲れ）「トーマス（怒り）」「パーシー（疲れ）」「パーシー（叫び）」「ジェームス（怒り）」「トップハム・ハット卿」の全6種。",
     "size": "約3.3cm",
     "description": "世界中で親しまれている機関車のキャラクターたちが登場する「きかんしゃトーマス」から、クリッカーマスコットがカプセルトイになって登場します。タカラトミーアーツより発売されるこのシリーズは全6種のラインナップで、1回400円で楽しめます。発売時期は12月を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-04bf088a.webp"
+    "thumb": "https://gachaimg.com/thumb/gacha-04bf088a.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "c510317f",
+      "cb5d56fe"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "fig--1164f767",
@@ -360,7 +573,14 @@
       "パウバート"
     ],
     "description": "ディズニーの人気作品を題材にした、肩に寄りかかるキャラクターの姿を立体化した「肩ズンFig.」シリーズに、ズートピアをモチーフとした新作が登場します。「肩ズンFig. ズートピア　ガラパーティ編」は全4種のラインナップで、カプセルトイとして1回400円で販売されます。発売はタカラトミーアーツより12月を予定しています。",
-    "thumb": "https://gachaimg.com/thumb/fig--1164f767.webp"
+    "thumb": "https://gachaimg.com/thumb/fig--1164f767.webp",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "ca3c731b"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "gacha-1b9e1ca3",
@@ -440,7 +660,7 @@
     "source": "タカラトミーアーツ公式",
     "collectedAt": "2026-11-30T20:51:35.469Z",
     "officialDescription": "もこもこ生地と刺繍でキャラクターをデザインしたタカラトミーアーツのオリジナルシリーズ「もふもふポーシェット」に、ポケモンたちの、\"ピース\"なくらしを描く「ポケピース」が仲間入り。裏面にはマイクのアップリケ刺繍が入っており、両側のタグに紐をつけるとポーチからポシェットになる2WAY仕様です。本体サイズは高さ約9.0&times;幅11.5cm。ラインナップはピカチュウポッチャマヒバニーマホミルプリンの全5種。※11/16より実施の「ポケピース POP UP STORE BY FLOWERING」で先行発売予定です。",
-    "description": "世界中で人気のポケモンから、「ポケピース もふもふポーシェット」がカプセルトイに登場します。タカラトミーアーツより展開されるこのシリーズは全5種で、1回500円で楽しめます。発売は12月を予定しています。",
+    "description": "世界中で親しまれているポケモンをテーマにしたカプセルトイとして、タカラトミーアーツより「ポケピース もふもふポーシェット」が登場します。価格は1回500円で、全5種がラインナップされています。発売時期は12月を予定しています。",
     "thumb": "https://gachaimg.com/thumb/gacha-090e9863.webp"
   },
   {
@@ -24744,574 +24964,5 @@
       "dc378483"
     ],
     "rakutenThumbMisses": 1
-  },
-  {
-    "id": "gacha-54c15efd",
-    "name": "カエルの森工房 無事カエルストラップ弐 山野草色",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://kitan.jp/wp-content/uploads/2026/08/bujikaeru_sanyasou_DP.jpg",
-    "images": [
-      "https://kitan.jp/wp-content/uploads/2026/08/bujikaeru_sanyasou_DP.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://kitan.jp/products/forest_buzikaeru4/",
-    "source": "キタンクラブ公式",
-    "collectedAt": "2026-08-31T09:08:36.440Z",
-    "officialDescription": "“カエル＝帰る”という語呂合わせから、「無事に家に帰る」という願いを込めた、大好評『無事カエルストラップ』シリーズに新たなカラーバリエーションが仲間入りします！ 登山靴を履き、どっしりと構えたカエルたち。ストラップ部分には、登山用リュックなどにも使用される「細引き」を採用し、アウトドア感満載の仕上がりとなっています。 ラインナップは山の植物をイメージした鮮やかなカラーの全４種。「ハイマツ」と「エゾウスユキソウ」のリュックにはコンパス（方位磁石）も付いていて、旅をそっとサポートしてくれるかも。フィギュアとあわせて遊びの一部としてお楽しみください♪ お守りのように身に付けるのはもちろん、旅や登山のおともにしたり、大切な人へのプレゼントにもおすすめ。 日々のおでかけから遠出まで、あなたの無事の帰宅を願ってくれるカエルたちを、ぜひお迎えください。 ラインナップは「ハイマツ（コンパス付き）、エゾウスユキソウ（コンパス付き）、ホロムイ苺、千鳥アザミ」の全4種。",
-    "size": "約49mm",
-    "description": "キタンクラブより「カエルの森工房 無事カエルストラップ弐 山野草色」がカプセルトイに登場します。価格は1回400円で、全4種の展開です。発売時期は9月上旬を予定しており、店頭のガチャガチャ機での稼働が予定されています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-54c15efd.webp"
-  },
-  {
-    "id": "gacha-4d980f08",
-    "name": "キャッチ！ティニピン　コスメティックアクセサリーケース",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 500,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/07/14132806/tinipin_CP_POP_OL.jpg",
-    "images": [
-      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/07/14132806/tinipin_CP_POP_OL.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10127/",
-    "source": "ブシロードクリエイティブ公式",
-    "collectedAt": "2026-08-31T09:08:36.441Z",
-    "officialDescription": "海外で大人気の『キャッチ！ティニピン』から、鏡付きのアクセサリーケースが登場！",
-    "thumb": "https://gachaimg.com/thumb/gacha-4d980f08.webp"
-  },
-  {
-    "id": "-vol7-2ed09265",
-    "name": "アイドリッシュセブン カプセル缶バッジコレクション＋♪vol.7",
-    "brand": "アイドリッシュセブン",
-    "brandSlug": "idolish7",
-    "price": 300,
-    "types": 16,
-    "releaseWeek": "発売中",
-    "color": "#e5c499",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000250658_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076707000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T01:05:02.218Z",
-    "officialDescription": "ゲームアプリ600万ダウンロード突破の大人気ゲーム「アイドリッシュセブン」からキラキラホログラム仕様の大きめ缶バッジ第7弾が登場！",
-    "ageRating": "15才以上",
-    "description": "人気アイドルグループ育成作品として知られるアイドリッシュセブンから、缶バッジ形式のカプセルトイが登場しています。「アイドリッシュセブン カプセル缶バッジコレクション＋♪vol.7」は全16種のラインナップで、バンダイより発売中です。価格は1回300円で、カプセルトイの店舗にて購入できます。"
-  },
-  {
-    "id": "skzoo--0fec6da4",
-    "name": "SKZOO ベーカリーチャーム",
-    "brand": "SKZOO",
-    "brandSlug": "skzoo",
-    "price": 400,
-    "types": 8,
-    "releaseWeek": "発売中",
-    "color": "#99abe5",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000246653_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118184290000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T01:05:02.218Z",
-    "officialDescription": "SKZOOが可愛いパンになって登場！ふかふかのスクイーズ仕様のマスコットが袋に入った、大満足のチャームです！",
-    "ageRating": "15才以上",
-    "description": "人気キャラクター群「SKZOO」をモチーフにしたカプセルトイ「SKZOO ベーカリーチャーム」がバンダイより登場しています。1回400円で楽しめるガチャガチャで、ラインナップは全8種です。すでに発売中となっており、店頭やオンラインのガチャガチャコーナーで見つけることができます。"
-  },
-  {
-    "id": "gacha-28fc9416",
-    "name": "カプセリウム ドラゴンクエスト",
-    "brand": "ドラゴンクエスト",
-    "brandSlug": "dragonquest",
-    "price": 600,
-    "types": 3,
-    "releaseWeek": "発売中",
-    "color": "#cbe599",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251647_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769979019000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T01:05:02.219Z",
-    "officialDescription": "カプセルがそのままテラリウムになる商品です。カプセルの中にモンスターがあらわれた！",
-    "ageRating": "15才以上",
-    "description": "人気RPGドラゴンクエストをモチーフにしたバンダイのカプセルトイ「カプセリウム ドラゴンクエスト」が発売中です。透明カプセルがそのままディスプレイケースになるカプセリウムシリーズの一つで、全3種のラインナップが用意されています。価格は1回600円で、ガチャガチャとして展開されています。"
-  },
-  {
-    "id": "aespa-designed-by--656d11c1",
-    "name": "【フラットガシャポン】aespa designed by 田中かえ ミラーコレクション",
-    "brand": "aespa",
-    "brandSlug": "aespa",
-    "price": 500,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#99d6e5",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000251351_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186508000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T01:05:02.220Z",
-    "officialDescription": "人気楽曲「Thirsty」「Supernova」「Whiplash」「Dirty Work」の4曲をイメージした、人気クリエイター田中かえ氏の描きおろしイラストを使用したミラーコレクションが登場！",
-    "ageRating": "15才以上",
-    "description": "カプセルに入らない平たいアイテムを提供するフラットガシャポン形式で登場するのが、aespaをデザインに用いたミラーコレクションです。田中かえによるデザインで展開されるラインナップは全4種で、1回500円で購入できます。バンダイより発売中です。"
-  },
-  {
-    "id": "virusweets-figure-collection--28fa7484",
-    "name": "【CAP'in GALLERY】VIRUSWEETS figure collection ～甘味処～",
-    "brand": "VIRUSWEETS",
-    "brandSlug": "virusweets",
-    "price": 400,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#a4e599",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000230237_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769867071000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "このおかし、なんだかおかしい。とある世界ではひょんなことからスイーツが自我を持ち始めていた。奇妙なことにそれはスイーツからスイーツへ・・・・・ちょっぴりダークで可愛いガシャポンの新フィギュアシリーズに第2弾が登場！今回は和スイーツデザイン！キャラクターデザイン原案：あぼとま※この商品は再販商品です。2025年6月に発売した商品と同じものです。※VIRUSWEETS POPUP-STORE、その他イベント等でも販売予定です。",
-    "ageRating": "15才以上",
-    "description": "バンダイから登場するカプセルトイ「VIRUSWEETS figure collection ～甘味処～」は、VIRUSWEETSをモチーフにしたフィギュアシリーズです。全6種のラインナップで、1回400円で購入できます。発売時期は現時点で未定となっており、詳細が判明次第あらためて情報が公開される見込みです。"
-  },
-  {
-    "id": "gacha-69c78d10",
-    "name": "名探偵プリキュア！ カプセルラバーマスコット２",
-    "brand": "プリキュア",
-    "brandSlug": "precure",
-    "price": 300,
-    "types": 8,
-    "releaseWeek": "発売中",
-    "color": "#F48FB1",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256908_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181848000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "ガシャポンオリジナルデザインが可愛い『名探偵プリキュア！』のラバーマスコット第２弾！",
-    "ageRating": "3才以上",
-    "description": "バンダイのカプセルトイシリーズ「カプセルラバーマスコット」から、プリキュアをモチーフにした「名探偵プリキュア！ カプセルラバーマスコット２」が登場します。やわらかいラバー素材で作られたマスコットで、価格は1回300円、ラインナップは全8種です。発売時期は未定となっています。"
-  },
-  {
-    "id": "gacha-2d810614",
-    "name": "名探偵プリキュア！ サウンドロップ",
-    "brand": "プリキュア",
-    "brandSlug": "precure",
-    "price": 400,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#F48FB1",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256907_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118181862000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "『名探偵プリキュア！』の変身ボイスを収録したサウンドロップが登場！ボタンを押すとプリキュアたちの声がきこえるよ♪自立して飾れるカプセルケース付きです！",
-    "ageRating": "3才以上",
-    "description": "変身や戦いを描く人気アニメシリーズ「プリキュア」から、「名探偵プリキュア！ サウンドロップ」がバンダイよりカプセルトイとして登場します。1回400円で全5種がラインナップされる予定です。発売時期については現時点で未定となっており、続報が待たれるところです。"
-  },
-  {
-    "id": "riize--5b0392b3",
-    "name": "RIIZE ぷくっとリング",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 400,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253293_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186324000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "RIIZE公式キャラクターがかわいいマスコットリングになって登場！グループロゴがプリントされたケース付きです！",
-    "ageRating": "15才以上"
-  },
-  {
-    "id": "gacha-35afae94",
-    "name": "ちいかわ カプセルステッキ",
-    "brand": "ちいかわ",
-    "brandSlug": "chiikawa",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#4FC3F7",
-    "hot": true,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256911_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118187321000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "組み立てると全高約13cmのステッキに！同時発売のフロッキードールと組み合わせて飾ることもできます。",
-    "ageRating": "15才以上",
-    "description": "バンダイから登場するちいかわのカプセルトイで、その名も「カプセルステッキ」というシリーズです。ちいかわは幅広い層に人気の作品として知られており、そのキャラクターたちをモチーフにした商品となっています。価格は1回400円で、全4種がラインナップされる予定です。発売時期については現時点で未定となっています。"
-  },
-  {
-    "id": "gacha-1a587551",
-    "name": "ちいかわ ふわふわフロッキードール",
-    "brand": "ちいかわ",
-    "brandSlug": "chiikawa",
-    "price": 300,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#4FC3F7",
-    "hot": true,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256912_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118206206000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "ちいかわたちのふわふわなフロッキーマスコットが新登場。同時発売のカプセルステッキと組み合わせて飾ることができます。",
-    "ageRating": "15才以上",
-    "description": "人気キャラクター「ちいかわ」をモチーフにしたカプセルトイが登場します。表面に起毛加工をほどこした、さわり心地のよいフロッキードールとして展開されるシリーズで、マットでやわらかな質感が特徴です。バンダイから発売される本商品は全4種、価格は1回300円です。発売時期は未定となっています。"
-  },
-  {
-    "id": "gacha-0e826e11",
-    "name": "サンリオキャラクターズ ときめきフリルマスコット",
-    "brand": "サンリオ",
-    "brandSlug": "sanrio",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#F06292",
-    "hot": true,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256910_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026993000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "サンリオキャラクターズがリボン×フリルの衣装でおめかしした、可愛らしいマスコット♡一部にパール塗装が施されているよ！",
-    "ageRating": "15才以上",
-    "description": "バンダイから登場するサンリオのカプセルトイシリーズ「サンリオキャラクターズ ときめきフリルマスコット」です。サンリオはキティちゃんをはじめ幅広い世代に親しまれているキャラクターブランドで、そのキャラクターたちをモチーフにしたマスコットが全5種のラインナップで展開されます。価格は1回300円で、発売時期は現時点では未定となっています。"
-  },
-  {
-    "id": "gacha-7d38e1fb",
-    "name": "サンリオキャラクターズ 実写版ミニチュアチャーム",
-    "brand": "サンリオ",
-    "brandSlug": "sanrio",
-    "price": 400,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#F06292",
-    "hot": true,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256909_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027006000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "サンリオキャラクターズの実写版ミニチュアチャームが登場！ふわふわフロッキー仕上げでとっても可愛い♡",
-    "ageRating": "15才以上",
-    "description": "世界的に人気のキャラクターブランド、サンリオのキャラクターたちをモチーフにしたカプセルトイが登場します。「サンリオキャラクターズ 実写版ミニチュアチャーム」というタイトルで展開され、全5種のラインナップが1回400円で楽しめます。バンダイが手がける商品で、発売時期については現時点で明らかにされていません。"
-  },
-  {
-    "id": "virusweets-figure-collection-t-138829b4",
-    "name": "【ガシャポンバンダイオフィシャルショップ限定】【CAP'in GALLERY】VIRUSWEETS figure collection ～trick or treat～",
-    "brand": "VIRUSWEETS",
-    "brandSlug": "virusweets",
-    "price": 500,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#a4e599",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256615_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055344000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "このおかし、なんだかおかしい。とある世界ではひょんなことからスイーツが自我を持ち始めていた。奇妙なことにそれはスイーツからスイーツへ・・・・・VIRUSEEETS figure collectionにハロウィンスイーツデザインが登場。キャラクターデザイン原案：あぼとま※全国のガシャポンバンダイオフィシャルショップ、ガシャポンオフィシャルショップ@ASAKUSA限定で入荷予定です。※VIRUSWEETS POPUP-STORE、その他イベント等でも販売予定です。",
-    "ageRating": "15才以上",
-    "description": "ガシャポンバンダイオフィシャルショップ限定として登場する、VIRUSWEETSのカプセルトイです。「trick or treat」と題されたfigure collectionで、全6種のラインナップとなっています。価格は1回500円で、発売時期は現時点で未定となっています。"
-  },
-  {
-    "id": "gacha-70afdb9c",
-    "name": "学園アイドルマスター リバラバ！2",
-    "brand": "学園アイドルマスター",
-    "brandSlug": "gakumas",
-    "price": 400,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#b8e599",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000253292_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094749000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "「学園アイドルマスター」から大好評のラバーマスコットに豪華版が登場！存在感たっぷりの約7mm厚で、アイドルたちを2つの角度から楽しめるデザインです♪",
-    "ageRating": "15才以上",
-    "description": "人気コンテンツ「学園アイドルマスター」から、カプセルトイ「学園アイドルマスター リバラバ！2」が登場します。アイドルを題材にした人気シリーズとして知られており、全6種のラインナップで展開されます。価格は1回400円で、バンダイから発売されます。発売時期は現時点で未定となっており、詳細情報の続報が待たれるところです。"
-  },
-  {
-    "id": "gacha-03d935a8",
-    "name": "アイカツ！ カラフルマルチチャーム",
-    "brand": "アイカツ",
-    "brandSlug": "aikatsu",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#99d2e5",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256906_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095319000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "カラフルマルチチャームにアイカツ！が登場！アイドルがクリアなお星さまを抱えるキュートなデザイン♪ボリューム感たっぷりのマスコットにカラフルなシリコンバンドがついた、汎用性抜群の便利なチャームです。",
-    "ageRating": "15才以上",
-    "description": "アイドルとファッションを軸にした人気アニメ「アイカツ！」から、カプセルトイ「カラフルマルチチャーム」がバンダイより登場します。1回300円で、全5種がラインナップされる予定です。発売時期については現時点で未定となっており、続報が待たれるところです。"
-  },
-  {
-    "id": "gacha-426f38fa",
-    "name": "パンダの穴 猫虫",
-    "brand": "パンダの穴",
-    "brandSlug": "pandanoana",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#90A4AE",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905049_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905049_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905049",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-08-31T00:07:28.857Z",
-    "officialDescription": "ガチャブランド「パンダの穴」シリーズ第109弾！のんびりするために、生まれてきた 猫虫。「猫虫」のラインナップは「しま虫」「むぎ虫」「とら虫」「赤ちゃんぶち虫」「もふ虫」の全5種。",
-    "lineup": [
-      "しま虫",
-      "むぎ虫",
-      "とら虫",
-      "赤ちゃんぶち虫",
-      "もふ虫"
-    ],
-    "description": "タカラトミーアーツから展開されているカプセルトイ「パンダの穴 猫虫」は、人気シリーズ「パンダの穴」から登場する商品です。価格は1回300円で、全5種がラインナップされています。現在発売中で、店頭のガチャガチャコーナーなどで見つけることができます。",
-    "thumb": "https://gachaimg.com/thumb/gacha-426f38fa.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09782991/12443105/imgrc0122963794.jpg?_ex=400x400"
   }
 ]
