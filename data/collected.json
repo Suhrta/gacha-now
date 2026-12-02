@@ -1221,7 +1221,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第3週",
     "brand": "トムとジェリー",
-    "types": null
+    "types": 4
   },
   {
     "title": "“ピクサーキャラクター” 手作りおやつチャーム #しぼりクッキー",
@@ -1269,7 +1269,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "名探偵コナン",
-    "types": null
+    "types": 5
   },
   {
     "title": "capsuleトルソー “ディズニーキャラクター” ミニチュア＆パッケージコレクション",
@@ -2469,7 +2469,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "たまごっち",
-    "types": null
+    "types": 5
   },
   {
     "title": "ピクミン めじるしアクセサリー2",
@@ -5445,7 +5445,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "鬼滅の刃",
-    "types": null
+    "types": 5
   },
   {
     "title": "STAR WARS コレキャラ！めじるしアクセサリー",
@@ -5589,7 +5589,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "その他",
-    "types": null
+    "types": 13
   },
   {
     "title": "デジモン ドットフィギュアチャーム２",
