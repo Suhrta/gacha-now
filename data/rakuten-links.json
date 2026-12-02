@@ -6626,5 +6626,21 @@
       "q": "キャッチ ガチャ コンプ",
       "count": 6
     }
+  },
+  "-teary-eyes-742d9ec7": {
+    "sig": "スポンジ・ボブ teary eyes|4|p",
+    "checkedAt": 1796169999388,
+    "compset": {
+      "q": "スポンジ・ボブ teary eyes コンプ",
+      "count": 3
+    },
+    "preorder": {
+      "q": "スポンジ・ボブ teary eyes 予約",
+      "count": 4
+    }
+  },
+  "-the-best-6e18190b": {
+    "sig": "プルバックハトカー THE BEST！|6|r",
+    "checkedAt": 1796169999388
   }
 }
