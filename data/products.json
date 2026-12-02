@@ -1,5 +1,77 @@
 [
   {
+    "id": "et-et-253041f8",
+    "name": "E.T. 名場面コレクション -ボクたちの大好きなE.T.-",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "12月 7日週",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913075_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913075_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-02T09:10:41.781Z",
+    "officialDescription": "2027年で映画公開45周年を迎える『E.T.』の名場面を、ハイクオリティフィギュアで再現しました。自転車で空を飛ぶシーンや、エリオットの妹・ガーティのコーディネートで女装した姿などがセレクトされています。本体サイズは約5.8〜7.6cm。ラインナップは「E.T.とエリオット」「E.T.と通信機」「女装するE.T.」「E.T.と鉢植え」「絶叫するE.T.」の全5種。",
+    "size": "約5.8〜7.6cm",
+    "lineup": [
+      "E.T.とエリオット",
+      "E.T.と通信機",
+      "女装するE.T.",
+      "E.T.と鉢植え",
+      "絶叫するE.T."
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-02",
+    "rakutenThumbCands": [
+      "44108c8b",
+      "eb0aa829"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/surugaya-a-too/cabinet/4906/601082806m.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/et-et-253041f8.webp"
+  },
+  {
+    "id": "gacha-330e8034",
+    "name": "トミカキーホルダー9",
+    "brand": "トミカ",
+    "brandSlug": "tomica",
+    "price": 300,
+    "types": 4,
+    "releaseWeek": "12月",
+    "color": "#e599a8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908972",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-02T09:10:41.781Z",
+    "officialDescription": "「トミカキーホルダー」の第9弾です。青色ランプが珍しい「トヨタ アクア（交通安全指導車）」が新規車両として登場！　ボールチェーン仕様で、バッグやリュックなどの持ち物につけて楽しめます。トミカロゴの入った赤いプレートが付属。本体サイズは約5.3〜5.7cm。ラインナップは「トヨタ アクア（交通安全指導車）」「マツダ CX-5（パトロールカー）」「トヨタ ハイエース救急車」「モリタ CD-I型 ポンプ消防車」の全4種。",
+    "size": "約5.3〜5.7cm",
+    "lineup": [
+      "トヨタ アクア（交通安全指導車）",
+      "マツダ CX-5（パトロールカー）",
+      "トヨタ ハイエース救急車",
+      "モリタ CD-I型 ポンプ消防車"
+    ],
+    "description": "タカラトミーアーツより、ミニカーで人気のトミカをモチーフにしたカプセルトイ「トミカキーホルダー9」が登場します。全4種のラインナップで、価格は1回300円です。発売時期は12月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-02",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "2853e3bb"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-330e8034.webp"
+  },
+  {
     "id": "-teary-eyes-742d9ec7",
     "name": "スポンジ・ボブ teary eyes",
     "brand": "スポンジ・ボブ",
@@ -2484,7 +2556,7 @@
     "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131482000",
     "source": "バンダイ公式",
     "collectedAt": "2026-12-01T09:20:09.271Z",
-    "description": "格闘漫画として知られる「刃牙」のカプセルトイとして、バンダイから「＃ハッシュタグつける 刃牙」が登場します。全10種がラインナップされ、1回300円で楽しめます。発売は12月第3週を予定しています。",
+    "description": "格闘漫画の金字塔として知られる「刃牙」のカプセルトイとして、バンダイより「＃ハッシュタグつける 刃牙」が登場します。全10種がラインナップされ、1回300円で楽しめます。発売時期は12月第3週を予定しています。",
     "officialDescription": "＃ハッシュタグつけるに刃牙シリーズが登場ッッ!!珠玉の名言たちをラインナップッッ!!裏面デザインとセットであの名シーンが鮮明に蘇るッッ!!",
     "ageRating": "15才以上"
   },
@@ -2945,7 +3017,7 @@
     "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118183835000",
     "source": "バンダイ公式",
     "collectedAt": "2026-12-01T09:20:09.271Z",
-    "description": "バンダイより、世界中で人気のポケモンをテーマにしたカプセルトイ「ポケットモンスター バトルコレクションライト2」が登場します。1回800円で全3種が展開され、発売は12月第4週を予定しています。ガチャガチャとして店頭に並ぶ予定です。",
+    "description": "世界的に人気のゲーム・アニメ作品であるポケモンをモチーフにしたカプセルトイ「ポケットモンスター バトルコレクションライト2」がバンダイより登場します。全3種のラインナップで、1回の価格は800円です。発売時期は12月第4週を予定しています。",
     "officialDescription": "ポケモンのバトルシーンを再現したフィギュアシリーズが新登場！カプセルが光る台座になるよ！ポケモンのフィギュアを乗せて、カッコ良くライトアップしよう！",
     "ageRating": "6才以上"
   },
@@ -3796,7 +3868,7 @@
     "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069358000",
     "source": "バンダイ公式",
     "collectedAt": "2026-12-01T09:20:09.271Z",
-    "description": "TVアニメ「黄泉のツガイ」を題材にしたカプセルトイ「カプセルフィギュアコレクション2」がバンダイより登場します。全4種がラインナップされ、価格は1回500円です。発売時期は12月第4週を予定しています。",
+    "description": "バンダイより、TVアニメ「黄泉のツガイ」を題材にしたカプセルフィギュアコレクションの第2弾がカプセルトイとして登場します。価格は1回500円で、全4種がラインナップされます。発売は12月第4週を予定しています。",
     "officialDescription": "カプセルフィギュアコレクションにTVアニメ「黄泉のツガイ」の2弾が登場！",
     "ageRating": "15才以上"
   },

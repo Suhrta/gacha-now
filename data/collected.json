@@ -1221,7 +1221,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第3週",
     "brand": "トムとジェリー",
-    "types": 4
+    "types": null
   },
   {
     "title": "“ピクサーキャラクター” 手作りおやつチャーム #しぼりクッキー",
@@ -1269,7 +1269,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "名探偵コナン",
-    "types": 5
+    "types": null
   },
   {
     "title": "capsuleトルソー “ディズニーキャラクター” ミニチュア＆パッケージコレクション",
@@ -2469,7 +2469,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "たまごっち",
-    "types": 5
+    "types": null
   },
   {
     "title": "ピクミン めじるしアクセサリー2",
@@ -5445,7 +5445,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "鬼滅の刃",
-    "types": 5
+    "types": null
   },
   {
     "title": "STAR WARS コレキャラ！めじるしアクセサリー",
@@ -5589,7 +5589,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "その他",
-    "types": 13
+    "types": null
   },
   {
     "title": "デジモン ドットフィギュアチャーム２",
@@ -7871,6 +7871,19 @@
     "types": 4
   },
   {
+    "title": "E.T. 名場面コレクション -ボクたちの大好きなE.T.-",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913075",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913075_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913075_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "その他",
+    "types": 5
+  },
+  {
     "title": "スター・ウォーズ ライトセーバー -ダイキャストセレクション/シス-",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906510",
     "source": "タカラトミーアーツ公式",
@@ -7921,6 +7934,19 @@
     "releaseWeek": "2026年12月",
     "brand": "その他",
     "types": 5
+  },
+  {
+    "title": "トミカキーホルダー9",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908972",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "トミカ",
+    "types": 4
   },
   {
     "title": "きかんしゃトーマス クリッカーマスコット",
