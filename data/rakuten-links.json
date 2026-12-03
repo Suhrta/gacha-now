@@ -4872,19 +4872,27 @@
     }
   },
   "gacha-4360c76c": {
-    "sig": "カードキャプターさくら ファッションリング|4|r",
-    "checkedAt": 1796083457092,
+    "sig": "カードキャプターさくら ファッションリング|4|p",
+    "checkedAt": 1796256420577,
     "compset": {
       "q": "カードキャプターさくら ガチャ コンプ",
-      "count": 31
+      "count": 33
+    },
+    "preorder": {
+      "q": "カードキャプターさくら ガチャ 予約",
+      "count": 11
     }
   },
   "brunch-brother-part2-1c99ec48": {
-    "sig": "BRUNCH BROTHER つながリングチャーム Part2|5|r",
-    "checkedAt": 1796083457092,
+    "sig": "BRUNCH BROTHER つながリングチャーム Part2|5|p",
+    "checkedAt": 1796256420577,
     "compset": {
-      "q": "BRUNCH BROTHER つながリングチャーム Part2 セット",
-      "count": 3
+      "q": "つながリングチャーム ガチャ コンプ",
+      "count": 50
+    },
+    "preorder": {
+      "q": "つながリングチャーム ガチャ 予約",
+      "count": 45
     }
   },
   "gacha-04bf088a": {
@@ -4904,27 +4912,35 @@
     }
   },
   "gacha-1b9e1ca3": {
-    "sig": "もちにまる　そのよん|5|r",
-    "checkedAt": 1796083457092,
+    "sig": "もちにまる　そのよん|5|p",
+    "checkedAt": 1796256420577,
     "compset": {
       "q": "もちにまる ガチャ コンプ",
       "count": 5
     }
   },
   "gacha-782b421e": {
-    "sig": "グレムリン2 キョロ目アクリルキーチェーン|5|r",
-    "checkedAt": 1796083457092,
+    "sig": "グレムリン2 キョロ目アクリルキーチェーン|5|p",
+    "checkedAt": 1796256420577,
     "compset": {
       "q": "グレムリン2 キョロ目アクリルキーチェーン セット",
+      "count": 3
+    },
+    "preorder": {
+      "q": "グレムリン2 キョロ目アクリルキーチェーン 予約",
       "count": 3
     }
   },
   "gacha-090e9863": {
-    "sig": "ポケピース もふもふポーシェット|5|r",
-    "checkedAt": 1796083457092,
+    "sig": "ポケピース もふもふポーシェット|5|p",
+    "checkedAt": 1796256420577,
     "compset": {
       "q": "ポケモン ガチャ コンプ",
-      "count": 130
+      "count": 134
+    },
+    "preorder": {
+      "q": "ポケモン ガチャ 予約",
+      "count": 33
     }
   },
   "-movie-item-collection-deluxe-1654830c": {
@@ -6662,5 +6678,45 @@
       "q": "トミカキーホルダー9 セット",
       "count": 3
     }
+  },
+  "disney-series-created-by-mus--3a1667c3": {
+    "sig": "Disney SERIES CREATED by MUS バッグコレクション|8|p",
+    "checkedAt": 1796256420577,
+    "compset": {
+      "q": "ディズニー ガチャ コンプ",
+      "count": 518
+    },
+    "preorder": {
+      "q": "ディズニー ガチャ 予約",
+      "count": 89
+    }
+  },
+  "gacha-67f425f4": {
+    "sig": "うさまる めじるしガチャマスコット|5|p",
+    "checkedAt": 1796256420577,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 768
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 192
+    }
+  },
+  "gacha-5eb13627": {
+    "sig": "夏目友人帳 ニャンコ先生 駄菓子めじるしガチャマスコット|5|p",
+    "checkedAt": 1796256420577,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 768
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 192
+    }
+  },
+  "gacha-7e5f8c73": {
+    "sig": "TVアニメ『しゅごキャラ!』集合!マスコット|4|r",
+    "checkedAt": 1796256420577
   }
 }
