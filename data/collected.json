@@ -741,7 +741,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第2週",
     "brand": "その他",
-    "types": 5
+    "types": null
   },
   {
     "title": "Lil ala mode スイングコレクション ～天使と悪魔～",
@@ -7767,6 +7767,19 @@
     "types": 4
   },
   {
+    "title": "ポケモン Yummy! スイーツマスコット ～みやびなおかし～",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901201",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901201_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901201_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "ポケモン",
+    "types": 4
+  },
+  {
     "title": "スポンジ・ボブ teary eyes",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905438",
     "source": "タカラトミーアーツ公式",
@@ -7949,6 +7962,45 @@
     "types": 5
   },
   {
+    "title": "ノンタン あかんべゆらゆらつながるマスコット1",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908712",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908712_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908712_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ノンタン",
+    "types": 4
+  },
+  {
+    "title": "ミニオンズ もぐもぐFig.３",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908958",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908958_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908958_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ミニオンズ",
+    "types": 4
+  },
+  {
+    "title": "タヌキとキツネ フロッキーめじるしガチャマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910449",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910449_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910449_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "その他",
+    "types": 5
+  },
+  {
     "title": "もちにまる　そのよん",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911279",
     "source": "タカラトミーアーツ公式",
@@ -7999,6 +8051,19 @@
     "releaseWeek": "2026年12月 14日週",
     "brand": "夏目友人帳",
     "types": 5
+  },
+  {
+    "title": "ハリー・ポッター プラプラめじるしガチャマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912788",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912788_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912788_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ハリー・ポッター",
+    "types": 4
   },
   {
     "title": "TVアニメ『しゅごキャラ!』集合!マスコット",
@@ -12835,5 +12900,18 @@
     "releaseWeek": "2026年11月 下旬",
     "brand": "その他",
     "types": 5
+  },
+  {
+    "title": "「ナンジャモンジャ」　フィギュアマーカー クリアver. -ミドリ vol.2-",
+    "url": "https://capsule.bushiroad-creative.com/product/9102/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2025/07/08114348/nanjamonja_fgmaler_midori2_CP_POP_0805_ol.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2025/07/08114348/nanjamonja_fgmaler_midori2_CP_POP_0805_ol.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 上旬",
+    "brand": "その他",
+    "types": 6
   }
 ]
