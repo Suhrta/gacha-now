@@ -3309,7 +3309,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": 10
+    "types": null
   },
   {
     "title": "マクロスF(フロンティア) ミニCDコレクション2",
@@ -3357,7 +3357,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "サンリオ",
-    "types": 6
+    "types": null
   },
   {
     "title": "カードキャプターさくら 桜マスコットチャーム",
@@ -6669,7 +6669,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ディズニー",
-    "types": null
+    "types": 4
   },
   {
     "title": "TVアニメ「黄泉のツガイ」 カプセルフィギュアコレクション2",
@@ -7869,6 +7869,19 @@
     "releaseWeek": "2026年12月 7日週",
     "brand": "その他",
     "types": 4
+  },
+  {
+    "title": "PEANUTS 十二支メタルチャームマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912214",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912214_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912214_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "スヌーピー",
+    "types": 12
   },
   {
     "title": "E.T. 名場面コレクション -ボクたちの大好きなE.T.-",
