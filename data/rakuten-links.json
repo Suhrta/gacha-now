@@ -1897,7 +1897,7 @@
   },
   "hg-vol6-0a2e45bc": {
     "sig": "HG レジェンドライダーvol.6|4|r",
-    "checkedAt": 1795165950537
+    "checkedAt": 1796376344724
   },
   "capsuleverse-01-29e24f77": {
     "sig": "CAPSULEVERSE 機動戦士ガンダム 01|4|r",
@@ -2779,18 +2779,6 @@
       "count": 27
     }
   },
-  "-camera-negafilm-charm-07309daf": {
-    "sig": "パペットスンスン CAMERA NEGAFILM CHARM|4|r",
-    "checkedAt": 1795425723530,
-    "compset": {
-      "q": "パペットスンスン ガチャ コンプ",
-      "count": 17
-    }
-  },
-  "gacha-20daf2a6": {
-    "sig": "東京靴流通センター 靴下＆靴袋コレクション|5|r",
-    "checkedAt": 1795425723530
-  },
   "gacha-5a9d8bbb": {
     "sig": "続・土下座 マーカーチャーム|8|r",
     "checkedAt": 1795511325347,
@@ -3341,7 +3329,7 @@
   },
   "-vol4-252fb944": {
     "sig": "でふぉラバ! 薬屋のひとりごとキーホルダーvol.4|6|r",
-    "checkedAt": 1795165950537,
+    "checkedAt": 1796376344724,
     "compset": {
       "q": "でふぉラバ! 薬屋のひとりごとキーホルダーvol.4 セット",
       "count": 4
@@ -3349,7 +3337,7 @@
   },
   "gacha-7336e648": {
     "sig": "パンダの穴 サメフライ めじるしガチャマスコット|6|r",
-    "checkedAt": 1795165950537,
+    "checkedAt": 1796376344724,
     "compset": {
       "q": "パンダの穴 サメフライ めじるしガチャマスコット コンプ",
       "count": 5
@@ -3357,7 +3345,7 @@
   },
   "gacha-55b5bb3a": {
     "sig": "北海道日本ハムファイターズ 歴代ヘルメットコレクション|6|r",
-    "checkedAt": 1795165950537
+    "checkedAt": 1796376344724
   },
   "needy-girl-overdose-rich-6a32ea8b": {
     "sig": "NEEDY GIRL OVERDOSE　コレクションフィギュアRICH|6|r",
@@ -4233,7 +4221,7 @@
   },
   "gacha-4f354828": {
     "sig": "パンクドランカーズ あいつ民芸|5|r",
-    "checkedAt": 1795165950537,
+    "checkedAt": 1796376344724,
     "compset": {
       "q": "パンクドランカーズ あいつ民芸 コンプ",
       "count": 5
@@ -4557,22 +4545,22 @@
   },
   "gacha-68bcfdd9": {
     "sig": "ムーミン 陶器の一輪挿し|6|r",
-    "checkedAt": 1795165950537,
+    "checkedAt": 1796376344724,
     "compset": {
-      "q": "ムーミン 陶器の一輪挿し コンプ",
-      "count": 4
+      "q": "ムーミン ガチャ コンプ",
+      "count": 98
     }
   },
   "gacha-469e4eb0": {
     "sig": "ハイキュー!!　みあげてすたぁマスコット 稲荷崎高校|4|p",
-    "checkedAt": 1795165950537,
+    "checkedAt": 1796376344724,
     "compset": {
       "q": "ハイキュー!! ガチャ コンプ",
-      "count": 155
+      "count": 167
     },
     "preorder": {
       "q": "ハイキュー!! ガチャ 予約",
-      "count": 35
+      "count": 51
     }
   },
   "capwatch--666d8477": {
