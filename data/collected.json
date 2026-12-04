@@ -2325,7 +2325,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "ナルミヤ",
-    "types": null
+    "types": 8
   },
   {
     "title": "MARVEL コレキャラ！めじるしアクセサリー",
@@ -3261,7 +3261,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 10
   },
   {
     "title": "じょせまる ミニチュアパッケージチャーム",
@@ -3741,7 +3741,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "ニャンちゅう",
-    "types": null
+    "types": 5
   },
   {
     "title": "otome to okaka ファッションカラビナマスコットチャーム",
@@ -5685,7 +5685,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "キングダム",
-    "types": null
+    "types": 6
   },
   {
     "title": "＃ハッシュタグつける 刃牙",
@@ -5997,7 +5997,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ポケモン",
-    "types": null
+    "types": 6
   },
   {
     "title": "お文具といっしょ めじるしアクセサリー～いろんなお文具さんなのです～",
