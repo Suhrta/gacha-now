@@ -1149,7 +1149,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "赤見かるび",
-    "types": 4
+    "types": null
   },
   {
     "title": "勝利の女神：NIKKE まちぼうけ",
@@ -5784,30 +5784,6 @@
     "types": 6
   },
   {
-    "title": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770141344000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_12.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月 第3週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
     "title": "From TV animation ONE PIECE　ワンピの実 第三海戦",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4549660664451000",
     "source": "バンダイ公式",
@@ -5901,7 +5877,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第4週",
     "brand": "サンリオ",
-    "types": null
+    "types": 5
   },
   {
     "title": "クレヨンしんちゃん カラフルマルチチャーム",
@@ -6867,9 +6843,9 @@
     "title": "学園アイドルマスター ねむらせ隊",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071108000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256572_4.jpg",
@@ -7083,9 +7059,9 @@
     "title": "ミニモちゃん 巾着コレクション",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770094794000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_4.jpg",
@@ -7131,9 +7107,9 @@
     "title": "エンジェルブルー クリスタルめじるしアクセサリー",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770094893000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262052_4.jpg",
@@ -7443,9 +7419,9 @@
     "title": "【フラットガシャポン】miffy クリアラバーコースター4",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129748000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262136_4.jpg",
@@ -7584,6 +7560,30 @@
     "types": 9
   },
   {
+    "title": "ふわふわ大根おろしのねこちゃあぁぁん めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770141344000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000261272_12.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 第4週",
+    "brand": "その他",
+    "types": 5
+  },
+  {
     "title": "スーパーマリオ めじるしアクセサリー ～ヨッシーコレクション～",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770157185000",
     "source": "バンダイ公式",
@@ -7676,102 +7676,6 @@
     ],
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
-    "brand": "その他",
-    "types": 6
-  },
-  {
-    "title": "aespa ミニチュアパッケージチャーム",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4570118186522000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_12.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "未定",
-    "brand": "aespa",
-    "types": 4
-  },
-  {
-    "title": "Capsuleトルソー 魔法騎士レイアース",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582769935084000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_12.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "未定",
-    "brand": "その他",
-    "types": 3
-  },
-  {
-    "title": "ロボット パルタ めじるしアクセサリー",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770068535000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_12.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "未定",
-    "brand": "その他",
-    "types": 5
-  },
-  {
-    "title": "豆ガシャ本 「ジャンプSQ.コミックスコレクション」",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071412000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_12.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "未定",
     "brand": "その他",
     "types": 6
   },
