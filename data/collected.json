@@ -117,7 +117,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第1週",
     "brand": "マインクラフト",
-    "types": 5
+    "types": null
   },
   {
     "title": "ZETT（ゼット） 野球グローブコレクション",
@@ -3309,7 +3309,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 10
   },
   {
     "title": "マクロスF(フロンティア) ミニCDコレクション2",
@@ -4725,7 +4725,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "妖怪ウォッチ",
-    "types": 6
+    "types": null
   },
   {
     "title": "【フラットガシャポン】たまごっち マウスシートコレクション",
@@ -5037,7 +5037,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "ミッフィー",
-    "types": 5
+    "types": null
   },
   {
     "title": "ドラゴンボール つまんでつなげてますこっと",
