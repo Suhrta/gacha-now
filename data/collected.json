@@ -69,7 +69,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第1週",
     "brand": "プリキュア",
-    "types": 10
+    "types": null
   },
   {
     "title": "HG レジェンドライダーvol.6",
@@ -6717,7 +6717,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "黄泉のツガイ",
-    "types": null
+    "types": 4
   },
   {
     "title": "名探偵コナン めじるしアクセサリー4",
