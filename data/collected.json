@@ -2685,7 +2685,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "マインクラフト",
-    "types": null
+    "types": 4
   },
   {
     "title": "ぷちきゅあ めじるしアクセサリー ～Heart Collection～",
@@ -6717,7 +6717,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "黄泉のツガイ",
-    "types": 4
+    "types": null
   },
   {
     "title": "名探偵コナン めじるしアクセサリー4",
