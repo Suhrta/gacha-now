@@ -1269,7 +1269,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "名探偵コナン",
-    "types": null
+    "types": 5
   },
   {
     "title": "capsuleトルソー “ディズニーキャラクター” ミニチュア＆パッケージコレクション",
@@ -1317,7 +1317,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第3週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "劇場版『チェンソーマン レゼ篇』 まちぼうけ",
@@ -1581,7 +1581,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第3週",
     "brand": "クレヨンしんちゃん",
-    "types": null
+    "types": 5
   },
   {
     "title": "ホロライブ カラフルカラビナもふしっぽマスコット",
@@ -4509,7 +4509,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第2週",
     "brand": "にしむらゆうじ",
-    "types": null
+    "types": 5
   },
   {
     "title": "呪術廻戦 ねむらせ隊",
@@ -4989,7 +4989,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "サンリオ",
-    "types": null
+    "types": 5
   },
   {
     "title": "UNDERTALE つまんでつなげてマスコット2",
@@ -5133,7 +5133,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "ラブライブ",
-    "types": null
+    "types": 5
   },
   {
     "title": "魔法使いの夜 めじるしアクセサリー",
@@ -5301,7 +5301,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "mofusand",
-    "types": null
+    "types": 5
   },
   {
     "title": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
@@ -6165,7 +6165,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "パンどろぼう",
-    "types": null
+    "types": 4
   },
   {
     "title": "TINY HEADED KINGDOM ファッションカラビナマスコット",
