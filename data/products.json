@@ -1,5 +1,71 @@
 [
   {
+    "id": "gacha-6edf6ff4",
+    "name": "シクフォニ つまんでつなげてますこっと",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 12,
+    "releaseWeek": "12月 第4週",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076530000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-07T03:59:43.531Z",
+    "officialDescription": "シクフォニがつまんでつなげてますこっとで登場！カニカンver.とボールチェーンver.含む全12種のラインナップです！",
+    "ageRating": "15才以上"
+  },
+  {
+    "id": "gacha-675ed248",
+    "name": "ガチャ 黒ひげ危機一発 みんなで勝負!!",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 4,
+    "releaseWeek": "12月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913686_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913686_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913686",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-07T03:59:43.532Z",
+    "officialDescription": "ハラハラドキドキがミニサイズながら味わえる！大人気ゲーム「黒ひげ危機一発」のガチャ版です。付属の剣を樽の穴に刺していき、黒ひげを飛び出させた人が勝ちというルールはそのままです。本体サイズは約5cm。ラインナップは「黒ひげ危機一発 6代目（2011年）」「黒ひげ危機一発ゲーム（初代/1975年）」「黒ひげ危機一発2000 金の剣（2000年）」「黒ひげ危機一発2000 銀の剣（2000年）」の全4種。",
+    "size": "約5cm",
+    "lineup": [
+      "黒ひげ危機一発 6代目（2011年）",
+      "黒ひげ危機一発ゲーム（初代/1975年）",
+      "黒ひげ危機一発2000 金の剣（2000年）",
+      "黒ひげ危機一発2000 銀の剣（2000年）"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-07",
+    "rakutenThumbCands": [
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-675ed248.webp"
+  },
+  {
     "id": "dgrayman-comics-charm-collecti-066d56ea",
     "name": "D.Gray-man Comics Charm Collection01",
     "brand": "その他",
