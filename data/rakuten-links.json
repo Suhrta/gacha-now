@@ -2589,7 +2589,7 @@
   },
   "gacha-4eb0fc79": {
     "sig": "サンリオキャラクターズ つながるキャンディチャーム|5|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "サンリオキャラクターズ つながるキャンディチャーム コンプ",
       "count": 4
@@ -2597,23 +2597,23 @@
   },
   "fig--155cd8e0": {
     "sig": "肩ズンFig. サンリオキャラクターズ 縁側のんびり|5|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "肩ズンFig. サンリオキャラクターズ 縁側のんびり コンプ",
-      "count": 4
+      "count": 5
     }
   },
   "-yummy--4df09054": {
     "sig": "サンリオキャラクターズ Yummy!スイーツマスコット　チルサイダー|4|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "サンリオキャラクターズ Yummy!スイーツマスコット チルサイダー コンプ",
-      "count": 5
+      "count": 7
     }
   },
   "moomin-flowers-for-you--6768599a": {
     "sig": "MOOMIN Flowers for you マスコット|4|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "MOOMIN Flowers for you マスコット コンプ",
       "count": 4
@@ -2621,43 +2621,43 @@
   },
   "-dolly-mix--36f55ba3": {
     "sig": "マイメロディ＆クロミ DOLLY MIX　みずいろ天使|4|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "マイメロディ＆クロミ DOLLY MIX みずいろ天使 コンプ",
-      "count": 6
+      "count": 9
     }
   },
   "gacha-0dfc6a5d": {
     "sig": "ポムポムヒーロー|4|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
-      "q": "ポムポムヒーロー セット",
-      "count": 5
+      "q": "ポムポムヒーロー コンプ",
+      "count": 3
     }
   },
   "gacha-35a13b15": {
     "sig": "イカとワタ マーカーチャーム|5|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "マーカーチャーム ガチャ コンプ",
-      "count": 81
+      "count": 98
     }
   },
   "icchi--417c2454": {
     "sig": "ICCHI フィギュアキーホルダー|5|p",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "フィギュアキーホルダー ガチャ コンプ",
-      "count": 56
+      "count": 62
     },
     "preorder": {
       "q": "フィギュアキーホルダー ガチャ 予約",
-      "count": 11
+      "count": 14
     }
   },
   "hysteric-mini--10ae37d0": {
     "sig": "HYSTERIC MINI めじるしアクセサリー ～アナザーカラー～|5|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "HYSTERIC MINI めじるしアクセサリー ～アナザーカラー～ コンプ",
       "count": 3
@@ -2665,10 +2665,10 @@
   },
   "gacha-39dc5a73": {
     "sig": "お部屋ぐまルーミー もふもふポーシェット|5|r",
-    "checkedAt": 1795425723530,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "お部屋ぐまルーミー もふもふポーシェット コンプ",
-      "count": 4
+      "count": 5
     }
   },
   "new-panty-stocking-with-garter-549c6556": {
@@ -4193,10 +4193,10 @@
   },
   "gacha-439aaf46": {
     "sig": "つながリングチャーム ガチャピン・ムックと仲間たち|4|r",
-    "checkedAt": 1795436253392,
+    "checkedAt": 1796647831360,
     "compset": {
       "q": "つながリングチャーム ガチャ コンプ",
-      "count": 49
+      "count": 55
     }
   },
   "-vol2-0a6a9f8b": {
@@ -6710,5 +6710,33 @@
   "gacha-675ed248": {
     "sig": "ガチャ 黒ひげ危機一発 みんなで勝負!!|4|r",
     "checkedAt": 1796615990269
+  },
+  "gacha-3f2c5290": {
+    "sig": "ハイキュー!!　みあげてすたぁマスコット 音駒高校|4|p",
+    "checkedAt": 1796647831360,
+    "compset": {
+      "q": "ハイキュー!! ガチャ コンプ",
+      "count": 164
+    },
+    "preorder": {
+      "q": "ハイキュー!! ガチャ 予約",
+      "count": 47
+    }
+  },
+  "-vol4-3ad2a654": {
+    "sig": "カラフルピーチ　ぺたっとねじまきますこっと vol.4|6|r",
+    "checkedAt": 1796647831360,
+    "compset": {
+      "q": "カラフルピーチ ぺたっとねじまきますこっと vol.4 コンプ",
+      "count": 3
+    }
+  },
+  "-vol3-20b72796": {
+    "sig": "カラフルピーチ　ぺたっとねじまきますこっと vol.3|5|r",
+    "checkedAt": 1796647831360,
+    "compset": {
+      "q": "カラフルピーチ ぺたっとねじまきますこっと vol.3 コンプ",
+      "count": 3
+    }
   }
 }

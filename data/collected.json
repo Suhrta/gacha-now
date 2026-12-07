@@ -4893,7 +4893,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "その他",
-    "types": 6
+    "types": null
   },
   {
     "title": "ブルーロック まちぼうけ2",
@@ -5085,7 +5085,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第3週",
     "brand": "クレヨンしんちゃん",
-    "types": 4
+    "types": null
   },
   {
     "title": "DEATH NOTE もぐもぐ隊",
@@ -6429,7 +6429,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": 5
+    "types": null
   },
   {
     "title": "“ディズニーキャラクター” ふんわりすやすやスイング",

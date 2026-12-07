@@ -1,5 +1,71 @@
 [
   {
+    "id": "gacha-3f2c5290",
+    "name": "ハイキュー!!　みあげてすたぁマスコット 音駒高校",
+    "brand": "ハイキュー",
+    "brandSlug": "haikyu",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "12月 下旬",
+    "color": "#d5e599",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/08/07112616/260722_HQ_miagete_nekoma_BCR_CP_POP-1280x1280.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/08/07112616/260722_HQ_miagete_nekoma_BCR_CP_POP-1280x1280.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10166/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-07T12:50:23.728Z",
+    "officialDescription": "アニメ「ハイキュー!!」より、みあげてすたぁマスコットに、音駒高校のメンバーたちが登場！",
+    "description": "高校バレーを描く人気作品「ハイキュー!!」から、音駒高校のキャラクターをモチーフにしたカプセルトイが登場します。「みあげてすたぁマスコット」と題したシリーズで、ブシロードクリエイティブより12月下旬に発売予定です。全4種のラインナップで、価格は1回500円となっています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-3f2c5290.webp"
+  },
+  {
+    "id": "-vol4-3ad2a654",
+    "name": "カラフルピーチ　ぺたっとねじまきますこっと vol.4",
+    "brand": "カラフルピーチ",
+    "brandSlug": "colorfulpeach",
+    "price": 500,
+    "types": 6,
+    "releaseWeek": "発売中",
+    "color": "#99e5da",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/05/07111948/karapichi_PT_mascot_vol4_POP-1280x1280.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/05/07111948/karapichi_PT_mascot_vol4_POP-1280x1280.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10048/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-07T12:50:23.728Z",
+    "officialDescription": "「カラフルピーチ」から、ぺたっとねじまきますこっと vol.4が登場！ vol.3・vol.4 同時発売予定！",
+    "description": "ブシロードクリエイティブより、カラフルピーチをモチーフにしたカプセルトイ「ぺたっとねじまきますこっと vol.4」が発売中です。1回500円で、全6種のラインナップとなっています。シリーズとしてvol.4にあたる商品で、ガチャガチャとして各店舗で展開されています。",
+    "thumb": "https://gachaimg.com/thumb/-vol4-3ad2a654.webp"
+  },
+  {
+    "id": "-vol3-20b72796",
+    "name": "カラフルピーチ　ぺたっとねじまきますこっと vol.3",
+    "brand": "カラフルピーチ",
+    "brandSlug": "colorfulpeach",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#99e5da",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/05/07111909/karapichi_PT_mascot_vol3_POP-1280x1280.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/05/07111909/karapichi_PT_mascot_vol3_POP-1280x1280.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10047/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-07T12:50:23.729Z",
+    "officialDescription": "「カラフルピーチ」から、ぺたっとねじまきますこっと vol.3が登場！ vol.3・vol.4 同時発売予定！",
+    "description": "ブシロードクリエイティブより、カラフルピーチをモチーフにしたカプセルトイ「ぺたっとねじまきますこっと vol.3」が発売中です。全5種のラインナップで、価格は1回500円となっています。シリーズを重ねてきた人気のガチャガチャで、今回もカラフルピーチのねじまきますこっとが展開されています。",
+    "thumb": "https://gachaimg.com/thumb/-vol3-20b72796.webp"
+  },
+  {
     "id": "gacha-6edf6ff4",
     "name": "シクフォニ つまんでつなげてますこっと",
     "brand": "その他",
