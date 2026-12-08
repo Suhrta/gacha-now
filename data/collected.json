@@ -7149,7 +7149,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "コードギアス 反逆のルルーシュ めじるしアクセサリー",
@@ -8161,6 +8161,45 @@
     "price": 400,
     "releaseWeek": "2026年12月 14日週",
     "brand": "ハリー・ポッター",
+    "types": 4
+  },
+  {
+    "title": "ディズニープリンセス ひみつのお茶会",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901942_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901942_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "ディズニー",
+    "types": 8
+  },
+  {
+    "title": "リロ＆スティッチ Hide&Seekかくれんぼフィギュア",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903397",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903397_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y903397_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月",
+    "brand": "ディズニー",
+    "types": 4
+  },
+  {
+    "title": "ピクサーキャラクター なかないモン　そのいち",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904172",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月",
+    "brand": "ディズニー",
     "types": 4
   },
   {

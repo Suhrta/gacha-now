@@ -4497,10 +4497,10 @@
   },
   "capwatch-qbb-50ae7867": {
     "sig": "CAPWATCH QBBベビーチーズ|6|r",
-    "checkedAt": 1795526690776,
+    "checkedAt": 1796738622600,
     "compset": {
       "q": "QBBベビーチーズ ガチャ コンプ",
-      "count": 10
+      "count": 13
     }
   },
   "gacha-08c8fdd5": {
@@ -6641,6 +6641,30 @@
     "compset": {
       "q": "コレクションフィギュアRICH ガチャ コンプ",
       "count": 86
+    }
+  },
+  "gacha-5206899e": {
+    "sig": "ディズニープリンセス ひみつのお茶会|8|r",
+    "checkedAt": 1796738622600,
+    "compset": {
+      "q": "ディズニー ガチャ コンプ",
+      "count": 509
+    }
+  },
+  "-hideseek-63822779": {
+    "sig": "リロ＆スティッチ Hide&Seekかくれんぼフィギュア|4|r",
+    "checkedAt": 1796738622600,
+    "compset": {
+      "q": "ディズニー ガチャ コンプ",
+      "count": 509
+    }
+  },
+  "gacha-6bc0da9d": {
+    "sig": "ピクサーキャラクター なかないモン　そのいち|4|r",
+    "checkedAt": 1796738622600,
+    "compset": {
+      "q": "ディズニー ガチャ コンプ",
+      "count": 509
     }
   }
 }
