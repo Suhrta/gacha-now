@@ -75,9 +75,9 @@
     "releaseWeek": "12月 第4週",
     "color": "#e5b499",
     "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_4.jpg",
@@ -6781,12 +6781,13 @@
     "description": "世界的な人気を誇るゲーム・アニメ作品「ポケモン」のカプセルトイとして、タカラトミーアーツより「ポケピース もふもふポーシェット」が登場します。価格は1回500円で、全5種がラインナップされています。発売は12月を予定しており、ガチャガチャの店頭で順次展開される見込みです。",
     "thumb": "https://gachaimg.com/thumb/gacha-090e9863.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "2853e3bb",
+      "4c3b0619",
       "97006638"
     ],
-    "rakutenThumbMisses": 1
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0127322065.jpg?_ex=400x400"
   },
   {
     "id": "-movie-item-collection-deluxe-1654830c",
@@ -6818,7 +6819,7 @@
     ],
     "thumb": "https://gachaimg.com/thumb/-movie-item-collection-deluxe-1654830c.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "220bd4c9"
     ],
@@ -6855,7 +6856,7 @@
     "description": "世界的な人気を誇る映画「ハリー・ポッター」シリーズをモチーフにしたカプセルトイが登場します。商品名は「魔法の杖コレクション　～ハリー・ポッターと賢者の石～」で、全6種のラインナップとなっています。価格は1回300円で、タカラトミーアーツより12月発売予定です。",
     "thumb": "https://gachaimg.com/thumb/gacha-4b2b3682.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": []
   },
   {
@@ -7344,9 +7345,12 @@
     ],
     "description": "チェンソーマンの人気キャラクターをモチーフにしたカプセルトイ「劇場版『チェンソーマン レゼ篇』 ポチタいっぱいコレクション ～Dnacing Edition～」が発売中です。タカラトミーアーツより展開される本シリーズは全4種のラインナップで、1回400円で楽しむことができます。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
-    "rakutenThumbCands": [],
-    "thumb": "https://gachaimg.com/thumb/-dnacing-edition-37b8224e.webp"
+    "rakutenThumbCheckedAt": "2026-12-08",
+    "rakutenThumbCands": [
+      "239f072b"
+    ],
+    "thumb": "https://gachaimg.com/thumb/-dnacing-edition-37b8224e.webp",
+    "rakutenThumbMisses": 1
   },
   {
     "id": "gacha-472e2943",
@@ -7376,7 +7380,7 @@
       "間宮 凛＆麻利亜"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [],
     "thumb": "https://gachaimg.com/thumb/gacha-472e2943.webp"
   },
@@ -7614,7 +7618,7 @@
       "デザインE"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "200053d4",
       "d5429ace"
@@ -8436,13 +8440,14 @@
       "コニーちゃん"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
+      "67573559",
       "72292525",
       "ff4f48aa"
     ],
     "thumb": "https://gachaimg.com/thumb/gacha-439aaf46.webp",
-    "rakutenThumbMisses": 2
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/wonder-depo/cabinet/wonderpic/systempic1143/b0hrc7xh5v-00.jpg?_ex=400x400"
   },
   {
     "id": "-charmy-roomettes-65f249f4",
@@ -8594,7 +8599,7 @@
     ],
     "description": "多くのファンに親しまれているディズニー作品を題材にしたカプセルトイとして、「Disney ツイステッドワンダーランド 寮章リングコレクション」が登場します。1回400円で全7種がラインナップされており、タカラトミーアーツより11月に発売される予定です。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "acebaf79",
       "ad475cc2",
@@ -11601,12 +11606,12 @@
     "officialDescription": "ポケモンの質感に着目した新しいフィギュアシリーズ。第1弾となる今回は、つやつやなクリアパーツが魅力のポケモンたちがセレクトされています。リッチな塗装とクリア素材で再現されたポケモンたちに注目です。本体サイズは約4～6.5cm。ラインナップはサニーゴ(ガラルのすがた)ランクルスシャンデラユキハミの全4種。",
     "description": "タカラトミーアーツより、世界的に人気のゲーム・アニメ作品であるポケモンをテーマにしたカプセルトイ「ポケモン Texture Selection ～CLEAR～」が登場します。1回400円で、全4種がラインナップされています。発売は11月予定で、ガチャガチャ取扱店で展開されます。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
-      "261eef00"
+      "5ced6160"
     ],
     "thumb": "https://gachaimg.com/thumb/-texture-selection-clear-32d249cb.webp",
-    "rakutenThumbMisses": 1
+    "rakutenThumbMisses": 2
   },
   {
     "id": "gacha-35c338ff",
@@ -11709,8 +11714,16 @@
     "size": "約4.6〜6.7cm",
     "thumb": "https://gachaimg.com/thumb/gacha-7b4a8b46.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
-    "rakutenThumbCands": []
+    "rakutenThumbCheckedAt": "2026-12-08",
+    "rakutenThumbCands": [
+      "25c06c0c",
+      "42bd75a2",
+      "48ace00f",
+      "5fb3d889",
+      "b31b9361",
+      "c5841672"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/050903/g-5ljn001a7j-001.jpg?_ex=400x400"
   },
   {
     "id": "gacha-21e825ba",
@@ -12006,12 +12019,8 @@
     "description": "タカラトミーアーツより、世界中で親しまれるムーミンをモチーフにしたカプセルトイ「MOOMIN もふもふポーシェット2」が11月に登場します。1回500円で、全5種の中からどれが出るかは運次第です。ガチャガチャならではの手軽さで楽しめるラインナップとなっています。",
     "thumb": "https://gachaimg.com/thumb/moomin-2-436f140d.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
-    "rakutenThumbCands": [
-      "2853e3bb",
-      "4be30a48",
-      "97006638"
-    ],
+    "rakutenThumbCheckedAt": "2026-12-08",
+    "rakutenThumbCands": [],
     "rakutenThumbMisses": 1
   },
   {
@@ -12046,7 +12055,7 @@
     "description": "育成シミュレーションゲームとして人気のウマ娘 プリティーダービーから、「でふぉラバ! ウマ娘 プリティーダービー キーホルダー」がカプセルトイに登場します。タカラトミーアーツが手がける商品で、全7種がラインナップされており、1回300円で楽しめます。発売は11月を予定しています。",
     "thumb": "https://gachaimg.com/thumb/gacha-74f596bb.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "3def08a3"
     ],
@@ -14110,7 +14119,7 @@
       "がおちゃん"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [],
     "thumb": "https://gachaimg.com/thumb/gacha-40a4e26b.webp"
   },
@@ -14171,7 +14180,7 @@
       "PlayStation&trade;５"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [],
     "thumb": "https://gachaimg.com/thumb/the-history-collection-playsta-128d5e59.webp"
   },
@@ -18463,7 +18472,7 @@
     "description": "キャラクターが肩にズンと寄りかかる姿を立体化した「肩ズンFig.」シリーズから、人気アニメ『呪術廻戦』5周年を記念した-弍-が登場するカプセルトイです。タカラトミーアーツより全4種がラインナップされ、1回400円で遊べます。発売は10月を予定しています。",
     "thumb": "https://gachaimg.com/thumb/fig-5--26016b49.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-01",
+    "rakutenThumbCheckedAt": "2026-12-08",
     "rakutenThumbCands": [
       "6d4852d4"
     ],
@@ -25509,97 +25518,5 @@
     "officialDescription": "人気ぬいぐるみ作家「ICCHI」の丸型カラビナ付きのフィギュアキーホルダーが登場！",
     "size": "約45mm",
     "thumb": "https://gachaimg.com/thumb/icchi--417c2454.webp"
-  },
-  {
-    "id": "hysteric-mini--10ae37d0",
-    "name": "HYSTERIC MINI めじるしアクセサリー ～アナザーカラー～",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000255242_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769995323000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-09-08T07:56:00.880Z",
-    "officialDescription": "子供服ブランドHYSTERIC MINIのマスコットキャラクターMINIちゃんたちのめじるしアクセサリーがアナザーカラーになって登場！",
-    "ageRating": "15才以上"
-  },
-  {
-    "id": "gacha-39dc5a73",
-    "name": "お部屋ぐまルーミー もふもふポーシェット",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 500,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905018_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905018_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905018",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-08T07:56:00.882Z",
-    "officialDescription": "もこもこ生地と刺繍でキャラクターをデザインしたタカラトミーアーツのオリジナルシリーズ「もふもふポーシェット」に、SNS漫画『お部屋ぐまルーミー』が仲間入り。「ルーミーちゃん」の表情にあわせたカラバリがかわいく、両側のタグに紐を通すと、ポーチからポシェットになる2WAY仕様です。本体サイズは約11.5&times;9.5cm。ラインナップは「わくわく」「照れ」「優しさ」「やる気」「虚無」の全5種。",
-    "lineup": [
-      "わくわく",
-      "照れ",
-      "優しさ",
-      "やる気",
-      "虚無"
-    ],
-    "thumb": "https://gachaimg.com/thumb/gacha-39dc5a73.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-13",
-    "rakutenThumbCands": [
-      "07aedd62",
-      "442f27eb",
-      "4d18ee37",
-      "8e7f0e91",
-      "ce5c0bd7",
-      "e977693b"
-    ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/022908/g-5lbk0019je-003.jpg?_ex=400x400"
-  },
-  {
-    "id": "new-panty-stocking-with-garter-549c6556",
-    "name": "New PANTY ＆ STOCKING with GARTERBELT　コレクションフィギュアRICH",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 500,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/06/07180116/newpsg_figure_POP_ol_re_0821-1280x1280.jpg",
-    "images": [
-      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/06/07180116/newpsg_figure_POP_ol_re_0821-1280x1280.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10083/",
-    "source": "ブシロードクリエイティブ公式",
-    "collectedAt": "2026-09-08T07:56:00.883Z",
-    "officialDescription": "『New PANTY ＆ STOCKING with GARTERBELT』より、コレクションフィギュアRICHが登場！",
-    "thumb": "https://gachaimg.com/thumb/new-panty-stocking-with-garter-549c6556.webp"
   }
 ]

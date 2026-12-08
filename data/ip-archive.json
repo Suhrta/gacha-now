@@ -970,22 +970,22 @@
  "shinchan": {
   "name": "クレヨンしんちゃん",
   "query": "クレヨンしんちゃん",
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "items": [
-   {
-    "jan": "4582769995125000",
-    "name": "クレヨンしんちゃん くるくるおかおマスコット",
-    "price": 600,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262129_1.jpg",
-    "release": "2026年12月 第4週",
-    "ym": "2026-12",
-    "releaseChecked": true
-   },
    {
     "jan": "4582770027259000",
     "name": "クレヨンしんちゃん おもちゃスイング",
     "price": 400,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770140132000",
+    "name": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262010_1.jpg",
     "release": "2026年12月 第4週",
     "ym": "2026-12",
     "releaseChecked": true
@@ -1000,10 +1000,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770140132000",
-    "name": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262010_1.jpg",
+    "jan": "4582769995125000",
+    "name": "クレヨンしんちゃん くるくるおかおマスコット",
+    "price": 600,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262129_1.jpg",
     "release": "2026年12月 第4週",
     "ym": "2026-12",
     "releaseChecked": true
@@ -1081,10 +1081,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770055047000",
-    "name": "クレヨンしんちゃん コインケース",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256809_1.jpg",
+    "jan": "4582770055030000",
+    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
     "releaseChecked": true
@@ -1099,10 +1099,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770055030000",
-    "name": "クレヨンしんちゃん カラフルマルチチャーム2",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256810_1.jpg",
+    "jan": "4582770055047000",
+    "name": "クレヨンしんちゃん コインケース",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256809_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
     "releaseChecked": true

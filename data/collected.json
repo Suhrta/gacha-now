@@ -2589,7 +2589,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "その他",
-    "types": 5
+    "types": null
   },
   {
     "title": "パワーパフ ガールズ ブリスターチャームコレクション",
@@ -6939,9 +6939,9 @@
     "title": "シクフォニ つまんでつなげてますこっと",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770076530000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262061_4.jpg",
