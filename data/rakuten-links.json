@@ -744,15 +744,11 @@
     }
   },
   "gacha-7bc528c3": {
-    "sig": "なめこ栽培キット ミニチュアパッケージチャーム|6|p",
-    "checkedAt": 1796615990269,
+    "sig": "なめこ栽培キット ミニチュアパッケージチャーム|6|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "ミニチュアパッケージチャーム ガチャ コンプ",
       "count": 27
-    },
-    "preorder": {
-      "q": "ミニチュアパッケージチャーム ガチャ 予約",
-      "count": 15
     }
   },
   "gacha-0496dc51": {
@@ -4868,27 +4864,19 @@
     }
   },
   "-mobile-suit-ensemble-16-646e90df": {
-    "sig": "機動戦士ガンダム MOBILE SUIT ENSEMBLE 16|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "機動戦士ガンダム MOBILE SUIT ENSEMBLE 16|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "機動戦士ガンダム MOBILE SUIT ENSEMBLE 16 コンプ",
       "count": 3
-    },
-    "preorder": {
-      "q": "ガンダム ガチャ 予約",
-      "count": 10
     }
   },
   "gacha-258f71e1": {
-    "sig": "ほっぺちゃん めじるしアクセサリー|7|p",
-    "checkedAt": 1796116947901,
+    "sig": "ほっぺちゃん めじるしアクセサリー|7|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "count": 789
     }
   },
   "gacha-648f66ca": {
@@ -4904,231 +4892,163 @@
     }
   },
   "-winter-ornament-7c7c59a6": {
-    "sig": "めじるしアクセサリー シーズンコレクション ～winter ornament～|7|p",
-    "checkedAt": 1796116947901,
+    "sig": "めじるしアクセサリー シーズンコレクション ～winter ornament～|7|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "count": 789
     }
   },
   "gacha-7dda8358": {
-    "sig": "ハリー・ポッター めじるしアクセサリー＋4|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "ハリー・ポッター めじるしアクセサリー＋4|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "count": 789
     }
   },
   "gibson-miniature-collection-7a302c37": {
-    "sig": "【ガシャポンバンダイオフィシャルショップ限定再販】Gibson Miniature Collection|5|p",
-    "checkedAt": 1796116947901
+    "sig": "【ガシャポンバンダイオフィシャルショップ限定再販】Gibson Miniature Collection|5|r",
+    "checkedAt": 1796688397342
   },
   "gacha-37e34e9e": {
-    "sig": "【フラットガシャポン】ジョジョの奇妙な冒険 ネイルシール|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "【フラットガシャポン】ジョジョの奇妙な冒険 ネイルシール|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
-      "q": "ジョジョの奇妙な冒険 ガチャ コンプ",
-      "count": 33
-    },
-    "preorder": {
-      "q": "ジョジョの奇妙な冒険 ガチャ 予約",
-      "count": 6
+      "q": "フラットガシャポン ガチャ コンプ",
+      "count": 4
     }
   },
   "-de-5-19a313ed": {
-    "sig": "それいけ！アンパンマン アンパンマン DE おみせやさん☆5|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "それいけ！アンパンマン アンパンマン DE おみせやさん☆5|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "それいけ ガチャ コンプ",
-      "count": 5
-    },
-    "preorder": {
-      "q": "それいけ 予約",
-      "count": 4
+      "count": 8
     }
   },
   "polly-pockettrade-3-394a1be0": {
-    "sig": "Polly Pocket&trade; ミニチュアチャーム3|4|p",
-    "checkedAt": 1796116947901,
-    "compset": {
-      "q": "ミニチュアチャーム3 ガチャ セット",
-      "count": 4
-    }
+    "sig": "Polly Pocket&trade; ミニチュアチャーム3|4|r",
+    "checkedAt": 1796688397342
   },
   "gacha-78303557": {
-    "sig": "初音ミク のっかるんです♪フィギュア|4|p",
-    "checkedAt": 1796116947901,
+    "sig": "初音ミク のっかるんです♪フィギュア|4|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "初音ミク ガチャ コンプ",
-      "count": 69
-    },
-    "preorder": {
-      "q": "初音ミク ガチャ 予約",
-      "count": 15
+      "count": 72
     }
   },
   "-16-02739ccc": {
-    "sig": "それいけ！アンパンマン ブロックラボスイング16|6|p",
-    "checkedAt": 1796116947901,
+    "sig": "それいけ！アンパンマン ブロックラボスイング16|6|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "スイング ガチャ コンプ",
-      "count": 200
-    },
-    "preorder": {
-      "q": "スイング ガチャ 予約",
-      "count": 15
+      "count": 208
     }
   },
   "mofusand--6faf6d6e": {
-    "sig": "【フラットガシャポン】mofusand ミニおりたたみコンテナ|4|p",
-    "checkedAt": 1796116947901
-  },
-  "one-piece--06cf1787": {
-    "sig": "ONE PIECE 海のごちそうレストラン ダブルアクリルチャーム|10|p",
-    "checkedAt": 1796116947901,
+    "sig": "【フラットガシャポン】mofusand ミニおりたたみコンテナ|4|r",
+    "checkedAt": 1796688397342,
     "compset": {
-      "q": "ワンピース ガチャ コンプ",
-      "count": 49
-    },
-    "preorder": {
-      "q": "ワンピース 予約",
-      "count": 751107
-    }
-  },
-  "reborn-ringcolle-dx--28cb9ae4": {
-    "sig": "家庭教師ヒットマンREBORN! Ringcolle! DX ニューボンゴレリング|7|p",
-    "checkedAt": 1796116947901,
-    "compset": {
-      "q": "家庭教師ヒットマンREBORN! ガチャ コンプ",
-      "count": 12
-    },
-    "preorder": {
-      "q": "家庭教師ヒットマンREBORN! ガチャ 予約",
+      "q": "フラットガシャポン ガチャ コンプ",
       "count": 4
     }
   },
+  "one-piece--06cf1787": {
+    "sig": "ONE PIECE 海のごちそうレストラン ダブルアクリルチャーム|10|r",
+    "checkedAt": 1796688397342,
+    "compset": {
+      "q": "ワンピース ガチャ コンプ",
+      "count": 53
+    }
+  },
+  "reborn-ringcolle-dx--28cb9ae4": {
+    "sig": "家庭教師ヒットマンREBORN! Ringcolle! DX ニューボンゴレリング|7|r",
+    "checkedAt": 1796688397342,
+    "compset": {
+      "q": "家庭教師ヒットマンREBORN! ガチャ コンプ",
+      "count": 13
+    }
+  },
   "-mobile-suit-ensemble-16-55ae7ae3": {
-    "sig": "【箱売】機動戦士ガンダム MOBILE SUIT ENSEMBLE 16|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "【箱売】機動戦士ガンダム MOBILE SUIT ENSEMBLE 16|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "機動戦士ガンダム MOBILE SUIT ENSEMBLE 16 コンプ",
       "count": 3
-    },
-    "preorder": {
-      "q": "ガンダム ガチャ 予約",
-      "count": 10
     }
   },
   "gacha-5f70c21c": {
-    "sig": "コジコジ ふわふわめじるしアクセサリー|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "コジコジ ふわふわめじるしアクセサリー|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
-      "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "q": "コジコジ ふわふわめじるしアクセサリー コンプ",
+      "count": 3
     }
   },
   "little-nightmares--6990e5c0": {
-    "sig": "LITTLE NIGHTMARES ミニチュアパッケージコレクション|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "LITTLE NIGHTMARES ミニチュアパッケージコレクション|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "ミニチュアパッケージコレクション ガチャ コンプ",
-      "count": 55
+      "count": 57
     }
   },
   "gacha-2a73ca49": {
-    "sig": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "カードキャプターさくら×サンリオキャラクターズ コラボチャーム|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "サンリオ ガチャ コンプ",
-      "count": 1307
-    },
-    "preorder": {
-      "q": "サンリオ ガチャ 予約",
-      "count": 348
+      "count": 1346
     }
   },
   "ug--2c3a9a81": {
-    "sig": "スタジオUG にしむらゆうじ めじるしアクセサリー|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "スタジオUG にしむらゆうじ めじるしアクセサリー|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "count": 789
     }
   },
   "gacha-32bb6a81": {
-    "sig": "呪術廻戦 ねむらせ隊|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "呪術廻戦 ねむらせ隊|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "呪術廻戦 ガチャ コンプ",
-      "count": 225
-    },
-    "preorder": {
-      "q": "呪術廻戦 ガチャ 予約",
-      "count": 21
+      "count": 220
     }
   },
   "-figure-collection--23aa021d": {
-    "sig": "たかはたまさお 木彫り風 FIGURE COLLECTION３ 冬じたく熊|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "たかはたまさお 木彫り風 FIGURE COLLECTION３ 冬じたく熊|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
-      "q": "木彫り風 ガチャ コンプ",
-      "count": 7
-    },
-    "preorder": {
-      "q": "木彫り風 ガチャ 予約",
-      "count": 6
+      "q": "たかはたまさお ガチャ コンプ",
+      "count": 4
     }
   },
   "-3-ver-5c9e9f8a": {
-    "sig": "星のカービィ めじるしアクセサリー3 フロッキーver.|5|p",
-    "checkedAt": 1796116947901,
+    "sig": "星のカービィ めじるしアクセサリー3 フロッキーver.|5|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "めじるしアクセサリー ガチャ コンプ",
-      "count": 699
-    },
-    "preorder": {
-      "q": "めじるしアクセサリー ガチャ 予約",
-      "count": 140
+      "count": 789
     }
   },
   "-2--5dab31f6": {
-    "sig": "【フラットガシャポン】銀魂 ステッカーコレクション 2 ～ステッカーなんて集めれば集めるだけいい～|6|p",
-    "checkedAt": 1796116947901,
+    "sig": "【フラットガシャポン】銀魂 ステッカーコレクション 2 ～ステッカーなんて集めれば集めるだけいい～|6|r",
+    "checkedAt": 1796688397342,
     "compset": {
-      "q": "ステッカーコレクション ガチャ コンプ",
-      "count": 12
-    },
-    "preorder": {
-      "q": "ステッカーコレクション 予約",
-      "count": 21
+      "q": "フラットガシャポン ガチャ コンプ",
+      "count": 4
     }
   },
   "-ms10--15a29678": {
-    "sig": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム|3|p",
-    "checkedAt": 1796116947901,
+    "sig": "機動戦士ガンダム MSメカニカルバスト10 デスティニーガンダム|3|r",
+    "checkedAt": 1796688397342,
     "compset": {
       "q": "ガンダム ガチャ コンプ",
-      "count": 74
-    },
-    "preorder": {
-      "q": "ガンダム ガチャ 予約",
-      "count": 10
+      "count": 78
     }
   },
   "-2-ver-41106e0d": {
