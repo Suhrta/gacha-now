@@ -4117,10 +4117,10 @@
   },
   "bang-dream-mygo-vol4-3ee422ff": {
     "sig": "BanG Dream!　カプセルアソートコレクション MyGO!!!!! vol.4|11|r",
-    "checkedAt": 1795631368497,
+    "checkedAt": 1796857678878,
     "compset": {
       "q": "カプセルアソートコレクション ガチャ コンプ",
-      "count": 14
+      "count": 16
     }
   },
   "gacha-0e52fe60": {
@@ -6673,6 +6673,22 @@
     "preorder": {
       "q": "フィギュアキーホルダー ガチャ 予約",
       "count": 14
+    }
+  },
+  "care-bears-illit--198f05a5": {
+    "sig": "Care Bears™ × ILLIT フィギュアマスコット|5|r",
+    "checkedAt": 1796857678878
+  },
+  "stranger-things--46e6da06": {
+    "sig": "STRANGER THINGS ポーチコレクション|7|p",
+    "checkedAt": 1796857678878,
+    "compset": {
+      "q": "ポーチコレクション ガチャ コンプ",
+      "count": 233
+    },
+    "preorder": {
+      "q": "ポーチコレクション ガチャ 予約",
+      "count": 31
     }
   }
 }

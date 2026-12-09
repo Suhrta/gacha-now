@@ -1,5 +1,68 @@
 [
   {
+    "id": "care-bears-illit--198f05a5",
+    "name": "Care Bears™ × ILLIT フィギュアマスコット",
+    "brand": "ケアベア",
+    "brandSlug": "carebears",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#99e5a6",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908521_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908521_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908521",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-09T23:07:51.617Z",
+    "officialDescription": "K-POPガールグループILLITとCare Bears&trade;のガチャ第3弾。表情やポーズがかわいいフィギュアマスコットで、ロゴをあしらったハート型のタグが付いています。ボールチェーンで持ち物などに付けて楽しめます。本体サイズは約5cm。ラインナップは「Sweet Messages Bear YUNAH Ver.」「Cheer Bear MINJU Ver.」「Sweet Dreams Bear MOKA Ver.」「True Heart Bear WONHEE Ver.」「Wish Bear IROHA Ver.」の全5種。",
+    "size": "約5cm",
+    "description": "愛らしいキャラクターたちで親しまれるケアベアと、ILLITがコラボしたフィギュアマスコットのカプセルトイです。タカラトミーアーツより発売中で、全5種のラインナップが1回500円で楽しめます。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-09",
+    "rakutenThumbCands": [],
+    "thumb": "https://gachaimg.com/thumb/care-bears-illit--198f05a5.webp"
+  },
+  {
+    "id": "stranger-things--46e6da06",
+    "name": "STRANGER THINGS ポーチコレクション",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 7,
+    "releaseWeek": "12月 14日週",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910562_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910562_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910562",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-09T23:07:51.617Z",
+    "officialDescription": "Netflixシリーズ『ストレンジャー・シングス 未知の世界』のビジュアルをプリントした、小物の収納にぴったりなポーチコレクションです。懐かしの名シーンを採用しており、裏面にはポップなロゴがデザインされています。本体サイズは高さ約10&times;横20cm。ラインナップは「A」「B」「C」「D」「E」「F」「G」の全7種。",
+    "lineup": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-09",
+    "rakutenThumbCands": [
+      "ed685260",
+      "efe906e6"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/stranger-things--46e6da06.webp"
+  },
+  {
     "id": "gacha-35a13b15",
     "name": "イカとワタ マーカーチャーム",
     "brand": "その他",
