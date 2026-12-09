@@ -1,5 +1,56 @@
 [
   {
+    "id": "gacha-35a13b15",
+    "name": "イカとワタ マーカーチャーム",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://kitan.jp/wp-content/uploads/2026/09/IKAWATA_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/09/IKAWATA_DP.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://kitan.jp/products/ikatowata_mc/",
+    "source": "キタンクラブ公式",
+    "collectedAt": "2026-12-09T16:02:27.823Z",
+    "officialDescription": "引っ張るとワタが飛び出す！？仰天ギミック付きのイカのマーカーチャームが登場します！2019年にボールチェーン仕様で発売された本商品が、シリコンリングを採用した新仕様で再び登場！見た目は透明感のあるイキイキとしたイカ、しかし引っ張ってみると…なんとワタが飛び出します！思わず誰かに見せたくなる、遊び心満載のマーカーチャームです。 イカ本体にはクリア素材を使用し、みずみずしい透明感を表現。さらに、細かな吸盤までしっかりと造形し、独特なメタリック光沢でワタ部分もリアルに再現しました。ギミックと造形・彩色の両方にこだわった、見ても遊んでも楽しめる仕上がりです。傘やバッグなど、身の回りのさまざまな場所に目印として取り付けることができます。イカのワタが飛び出す瞬間をお楽しみください！ ラインナップは「 ノーマル（クリア） 、ホワイト（クリア） 、ブルー（クリア） 、レッド 、蓄光 」の全5種。",
+    "size": "約42mm",
+    "lineup": [
+      "ノーマル（クリア）",
+      "ホワイト（クリア）",
+      "ブルー（クリア）",
+      "レッド",
+      "蓄光"
+    ],
+    "thumb": "https://gachaimg.com/thumb/gacha-35a13b15.webp"
+  },
+  {
+    "id": "icchi--417c2454",
+    "name": "ICCHI フィギュアキーホルダー",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "12月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/09/07101909/ICCHI_FK_POP_OL.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/09/07101909/ICCHI_FK_POP_OL.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10191/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-09T16:02:27.824Z",
+    "officialDescription": "人気ぬいぐるみ作家「ICCHI」の丸型カラビナ付きのフィギュアキーホルダーが登場！",
+    "size": "約45mm",
+    "thumb": "https://gachaimg.com/thumb/icchi--417c2454.webp"
+  },
+  {
     "id": "gacha-51d0c06c",
     "name": "ペコちゃん お菓子のぬいぐるみクリップ",
     "brand": "不二家",
@@ -63,7 +114,7 @@
     "collectedAt": "2026-12-09T07:24:21.102Z",
     "officialDescription": "黒子のバスケから「ねむらせ隊」が登場！ひよこデザインの寝袋に包まれた黒子、火神、黄瀬、緑間の眠っている姿に注目です。レアとして「黒子テツヤ（寝起きver.）」もラインナップ！",
     "ageRating": "15才以上",
-    "description": "バスケットボールを題材にした人気作品「黒子のバスケ」のカプセルトイとして、バンダイから「黒子のバスケ ねむらせ隊」が登場します。全5種のラインナップで、1回400円で楽しめるガチャガチャです。発売時期は現時点では未定となっています。"
+    "description": "バスケットボール漫画の人気作「黒子のバスケ」を題材にしたカプセルトイ「黒子のバスケ ねむらせ隊」がバンダイより登場します。1回400円で、全5種のラインナップとなっています。発売時期については現時点で未定となっており、続報が待たれる商品です。"
   },
   {
     "id": "-deliver-zoo-71cec6ed",

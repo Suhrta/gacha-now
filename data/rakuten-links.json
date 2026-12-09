@@ -3149,34 +3149,34 @@
   },
   "gacha-432c99a6": {
     "sig": "パンダの穴 ヒサロアニマル|5|r",
-    "checkedAt": 1795609171937,
+    "checkedAt": 1796832155272,
     "compset": {
       "q": "パンダの穴 ヒサロアニマル コンプ",
-      "count": 5
+      "count": 6
     }
   },
   "nikke-vol4-530f47e3": {
     "sig": "勝利の女神：NIKKE　カプセルラバーストラップ vol.4|6|p",
-    "checkedAt": 1795609171937,
+    "checkedAt": 1796832155272,
     "compset": {
       "q": "勝利の女神：NIKKE ガチャ コンプ",
-      "count": 9
+      "count": 7
     },
     "preorder": {
-      "q": "勝利の女神：NIKKE 予約",
-      "count": 54
+      "q": "カプセルラバーストラップ ガチャ 予約",
+      "count": 4
     }
   },
   "nikke-vol3-38f3c69a": {
     "sig": "勝利の女神：NIKKE　カプセルラバーストラップ vol.3|6|p",
-    "checkedAt": 1795609171937,
+    "checkedAt": 1796832155272,
     "compset": {
       "q": "勝利の女神：NIKKE ガチャ コンプ",
-      "count": 9
+      "count": 7
     },
     "preorder": {
-      "q": "勝利の女神：NIKKE 予約",
-      "count": 54
+      "q": "カプセルラバーストラップ ガチャ 予約",
+      "count": 4
     }
   },
   "gacha-096e1f71": {
@@ -4441,10 +4441,10 @@
   },
   "putitto--6b4ed956": {
     "sig": "PUTITTO サンリオキャラクターズ いちごみるくなフロッキー|5|r",
-    "checkedAt": 1795597833401,
+    "checkedAt": 1796832155272,
     "compset": {
       "q": "PUTITTO サンリオキャラクターズ いちごみるくなフロッキー コンプ",
-      "count": 5
+      "count": 4
     }
   },
   "-big--05f8244c": {
@@ -6653,6 +6653,26 @@
     "preorder": {
       "q": "ゆめぬい ガチャ 予約",
       "count": 10
+    }
+  },
+  "gacha-35a13b15": {
+    "sig": "イカとワタ マーカーチャーム|5|r",
+    "checkedAt": 1796832155272,
+    "compset": {
+      "q": "マーカーチャーム ガチャ コンプ",
+      "count": 98
+    }
+  },
+  "icchi--417c2454": {
+    "sig": "ICCHI フィギュアキーホルダー|5|p",
+    "checkedAt": 1796832155272,
+    "compset": {
+      "q": "フィギュアキーホルダー ガチャ コンプ",
+      "count": 62
+    },
+    "preorder": {
+      "q": "フィギュアキーホルダー ガチャ 予約",
+      "count": 14
     }
   }
 }
