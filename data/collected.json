@@ -1173,7 +1173,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "まちぼうけ",
-    "types": null
+    "types": 4
   },
   {
     "title": "初音ミク めじるしアクセサリー",
@@ -3525,7 +3525,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "ピジョン",
-    "types": null
+    "types": 7
   },
   {
     "title": "mojojojo めじるしアクセサリー",
@@ -8080,6 +8080,19 @@
     "releaseWeek": "2026年12月 14日週",
     "brand": "サンリオ",
     "types": 5
+  },
+  {
+    "title": "ポケモン おうちで！りらくっしょんマスコット Part7",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905186",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905186_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905186_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ポケモン",
+    "types": 4
   },
   {
     "title": "カードキャプターさくら ファッションリング",
