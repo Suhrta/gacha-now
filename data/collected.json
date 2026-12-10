@@ -1173,7 +1173,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "まちぼうけ",
-    "types": 4
+    "types": null
   },
   {
     "title": "初音ミク めじるしアクセサリー",
@@ -3525,7 +3525,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "ピジョン",
-    "types": 7
+    "types": null
   },
   {
     "title": "mojojojo めじるしアクセサリー",
@@ -5328,30 +5328,6 @@
     "types": 5
   },
   {
-    "title": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071382000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_12.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年12月 第3週",
-    "brand": "その他",
-    "types": 5
-  },
-  {
     "title": "パワーパフ ガールズ マスコットキャップチャーム2",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770081442000",
     "source": "バンダイ公式",
@@ -5758,30 +5734,6 @@
     "releaseWeek": "2026年12月 第3週",
     "brand": "モンチッチ",
     "types": 5
-  },
-  {
-    "title": "森永乳業アイス めじるしアクセサリー",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_12.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月 第3週",
-    "brand": "その他",
-    "types": 7
   },
   {
     "title": "豆ガシャ本 「週刊少年ジャンプ ジャンプコミックスコレクション」06",
@@ -6435,9 +6387,9 @@
     "title": "ポケットモンスター 組立可動！メガライチュウX・メガライチュウY",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770054156000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262130_4.jpg",
@@ -6982,6 +6934,30 @@
     "releaseWeek": "2026年12月 第4週",
     "brand": "ジョジョの奇妙な冒険",
     "types": 4
+  },
+  {
+    "title": "暗殺教室 殺せんせー 色んなおかおライトコレクション",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071382000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262122_12.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 第4週",
+    "brand": "その他",
+    "types": 5
   },
   {
     "title": "シクフォニ つまんでつなげてますこっと",
@@ -7611,9 +7587,9 @@
     "title": "アイカツ！ めじるしアクセサリー～Cute Collection～",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140644000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262008_4.jpg",
@@ -7846,6 +7822,30 @@
     "releaseWeek": "未定",
     "brand": "その他",
     "types": 6
+  },
+  {
+    "title": "森永乳業アイス めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_12.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "未定",
+    "brand": "その他",
+    "types": 7
   },
   {
     "title": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
@@ -12177,6 +12177,19 @@
     "types": 4
   },
   {
+    "title": "おさんぽカエル Fit お天気チェック｜株式会社キタンクラブ",
+    "url": "https://kitan.jp/products/osanpokaeru_fitotenki/",
+    "source": "キタンクラブ公式",
+    "imageUrl": "https://kitan.jp/wp-content/uploads/2026/12/c61f7fda8885fcc90f129a5ee014d985.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/12/c61f7fda8885fcc90f129a5ee014d985.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 中旬",
+    "brand": "その他",
+    "types": 7
+  },
+  {
     "title": "TVアニメ「その着せ替え人形は恋をする」Season 2　海夢がいっぱい みあげてすたぁマスコット",
     "url": "https://capsule.bushiroad-creative.com/product/10051/",
     "source": "ブシロードクリエイティブ公式",
@@ -13293,5 +13306,31 @@
     "releaseWeek": "2026年12月 下旬",
     "brand": "その他",
     "types": 5
+  },
+  {
+    "title": "ブルーロック　みあげてすたぁマスコット Another ver. vol.2",
+    "url": "https://capsule.bushiroad-creative.com/product/10327/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20180106/bl_another_vol2_pop_o.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20180106/bl_another_vol2_pop_o.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年1月 上旬",
+    "brand": "ブルーロック",
+    "types": 4
+  },
+  {
+    "title": "ブルーロック　みあげてすたぁマスコット Another ver. vol.1",
+    "url": "https://capsule.bushiroad-creative.com/product/10330/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/24112904/bl_another_vol1_pop_o.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/24112904/bl_another_vol1_pop_o.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年12月 下旬",
+    "brand": "ブルーロック",
+    "types": 4
   }
 ]

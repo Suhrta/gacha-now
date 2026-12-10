@@ -970,13 +970,13 @@
  "shinchan": {
   "name": "クレヨンしんちゃん",
   "query": "クレヨンしんちゃん",
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "items": [
    {
-    "jan": "4582770071009000",
-    "name": "クレヨンしんちゃん つまんでつなげてますこっと『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262067_1.jpg",
+    "jan": "4582770027259000",
+    "name": "クレヨンしんちゃん おもちゃスイング",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
     "release": "2026年12月 第4週",
     "ym": "2026-12",
     "releaseChecked": true
@@ -1000,10 +1000,10 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582770027259000",
-    "name": "クレヨンしんちゃん おもちゃスイング",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262098_1.jpg",
+    "jan": "4582770071009000",
+    "name": "クレヨンしんちゃん つまんでつなげてますこっと『映画クレヨンしんちゃん ヘンダーランドの大冒険』",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262067_1.jpg",
     "release": "2026年12月 第4週",
     "ym": "2026-12",
     "releaseChecked": true
@@ -1015,15 +1015,6 @@
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262079_1.jpg",
     "release": "2026年12月 第3週",
     "ym": "2026-12",
-    "releaseChecked": true
-   },
-   {
-    "jan": "4582770094725000",
-    "name": "クレヨンしんちゃん カラともマスコット",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259529_1.jpg",
-    "release": "2026年11月 第3週",
-    "ym": "2026-11",
     "releaseChecked": true
    },
    {
@@ -1040,6 +1031,15 @@
     "name": "ちびまる子ちゃん＆クレヨンしんちゃん ラバーマスコット",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259514_1.jpg",
+    "release": "2026年11月 第3週",
+    "ym": "2026-11",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770094725000",
+    "name": "クレヨンしんちゃん カラともマスコット",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259529_1.jpg",
     "release": "2026年11月 第3週",
     "ym": "2026-11",
     "releaseChecked": true
@@ -1117,20 +1117,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769917301000",
-    "name": "クレヨンしんちゃん ゆらゆらフェイスミニチャーム",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255298_1.jpg",
-    "release": "2026年8月 第5週",
-    "ym": "2026-08",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582770027235000",
     "name": "クレヨンしんちゃん なつやすみマスコット",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255230_1.jpg",
     "release": "2026年8月 第4週",
+    "ym": "2026-08",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769917301000",
+    "name": "クレヨンしんちゃん ゆらゆらフェイスミニチャーム",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000255298_1.jpg",
+    "release": "2026年8月 第5週",
     "ym": "2026-08",
     "releaseChecked": true
    },
