@@ -8272,7 +8272,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y901942_b.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "ディズニー",
     "types": 8
   },
@@ -8285,7 +8285,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y903397_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "ディズニー",
     "types": 4
   },
@@ -8298,7 +8298,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "ディズニー",
     "types": 4
   },
@@ -8311,7 +8311,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y906145_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "その他",
     "types": 4
   },
@@ -8324,7 +8324,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y906510_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "スター・ウォーズ",
     "types": 5
   },
@@ -8337,8 +8337,86 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y906534_b.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 21日週",
     "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "サンリオキャラクターズ 憧れ♥ショートケーキガール",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "サンリオ",
+    "types": 4
+  },
+  {
+    "title": "トミカキーホルダー9",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908972",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "トミカ",
+    "types": 4
+  },
+  {
+    "title": "サンリオキャラクターズ 星色天使チャーム2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "サンリオ",
+    "types": 5
+  },
+  {
+    "title": "サンリオキャラクターズ なかよしチャームオーロラMIX2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910616",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "サンリオ",
+    "types": 8
+  },
+  {
+    "title": "ハリー・ポッター 魔法の杖コレクション　～ハリー・ポッターと賢者の石～",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912993",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "ハリー・ポッター",
+    "types": 6
+  },
+  {
+    "title": "サンリオキャラクターズ おくるみベイビーマスコット ピーチピンクver.",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913563",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "サンリオ",
     "types": 5
   },
   {
@@ -8352,32 +8430,6 @@
     "price": 500,
     "releaseWeek": "2026年12月",
     "brand": "ムーミン",
-    "types": 4
-  },
-  {
-    "title": "サンリオキャラクターズ 憧れ♥ショートケーキガール",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907548",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年12月",
-    "brand": "サンリオ",
-    "types": 4
-  },
-  {
-    "title": "トミカキーホルダー9",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908972",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月",
-    "brand": "トミカ",
     "types": 4
   },
   {
@@ -8420,32 +8472,6 @@
     "types": 4
   },
   {
-    "title": "サンリオキャラクターズ 星色天使チャーム2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月",
-    "brand": "サンリオ",
-    "types": 5
-  },
-  {
-    "title": "サンリオキャラクターズ なかよしチャームオーロラMIX2",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910616",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年12月",
-    "brand": "サンリオ",
-    "types": 8
-  },
-  {
     "title": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912917",
     "source": "タカラトミーアーツ公式",
@@ -8457,32 +8483,6 @@
     "releaseWeek": "2026年12月",
     "brand": "その他",
     "types": 6
-  },
-  {
-    "title": "ハリー・ポッター 魔法の杖コレクション　～ハリー・ポッターと賢者の石～",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912993",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月",
-    "brand": "ハリー・ポッター",
-    "types": 6
-  },
-  {
-    "title": "サンリオキャラクターズ おくるみベイビーマスコット ピーチピンクver.",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913563",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月",
-    "brand": "サンリオ",
-    "types": 5
   },
   {
     "title": "ガチャ 黒ひげ危機一発 みんなで勝負!!",

@@ -19,7 +19,7 @@
     "collectedAt": "2026-12-09T23:07:51.617Z",
     "officialDescription": "K-POPガールグループILLITとCare Bears&trade;のガチャ第3弾。表情やポーズがかわいいフィギュアマスコットで、ロゴをあしらったハート型のタグが付いています。ボールチェーンで持ち物などに付けて楽しめます。本体サイズは約5cm。ラインナップは「Sweet Messages Bear YUNAH Ver.」「Cheer Bear MINJU Ver.」「Sweet Dreams Bear MOKA Ver.」「True Heart Bear WONHEE Ver.」「Wish Bear IROHA Ver.」の全5種。",
     "size": "約5cm",
-    "description": "愛らしいキャラクターたちで親しまれるケアベアと、ILLITがコラボしたフィギュアマスコットのカプセルトイです。タカラトミーアーツより発売中で、全5種のラインナップが1回500円で楽しめます。",
+    "description": "世界中で親しまれるキャラクター、ケアベアとILLITがコラボしたフィギュアマスコットのカプセルトイです。タカラトミーアーツより発売中で、価格は1回500円、全5種がラインナップされています。",
     "rakutenThumbChecked": true,
     "rakutenThumbCheckedAt": "2026-12-09",
     "rakutenThumbCands": [],
@@ -340,7 +340,7 @@
     "brandSlug": "disney",
     "price": 300,
     "types": 8,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#CE93D8",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901942_b.jpg",
@@ -379,7 +379,7 @@
     "brandSlug": "disney",
     "price": 400,
     "types": 4,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#CE93D8",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903397_b.jpg",
@@ -409,7 +409,7 @@
     "brandSlug": "disney",
     "price": 400,
     "types": 4,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#CE93D8",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg",
@@ -738,7 +738,7 @@
     "brandSlug": "other",
     "price": 300,
     "types": 5,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#e5b499",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906534_b.jpg",
@@ -769,7 +769,7 @@
     "brandSlug": "sanrio",
     "price": 400,
     "types": 4,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#F06292",
     "hot": true,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907548_b.jpg",
@@ -807,7 +807,7 @@
     "brandSlug": "sanrio",
     "price": 300,
     "types": 5,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#F06292",
     "hot": true,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910593_b.jpg",
@@ -846,7 +846,7 @@
     "brandSlug": "sanrio",
     "price": 400,
     "types": 8,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#F06292",
     "hot": true,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910616_b.jpg",
@@ -880,7 +880,7 @@
     "brandSlug": "sanrio",
     "price": 300,
     "types": 5,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#F06292",
     "hot": true,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913563_b.jpg",
@@ -985,10 +985,8 @@
     "size": "約3〜4.5cm",
     "description": "世界的な人気を誇るゲーム・アニメ作品「ポケモン」のカプセルトイとして、「ポケモン Yummy! スイーツマスコット ～みやびなおかし～」が登場します。全4種のラインナップで、1回の価格は400円です。タカラトミーアーツより、12月7日週に発売される予定です。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
-    "rakutenThumbCands": [
-      "97006638"
-    ],
+    "rakutenThumbCheckedAt": "2026-12-10",
+    "rakutenThumbCands": [],
     "rakutenThumbMisses": 1,
     "thumb": "https://gachaimg.com/thumb/-yummy--3cbdfd27.webp"
   },
@@ -1055,7 +1053,7 @@
     ],
     "description": "世界的な人気アニメーション映画のキャラクターが登場するカプセルトイとして、タカラトミーアーツから「ミニオンズ もぐもぐFig.３」が登場します。全4種のラインナップで、1回400円で楽しめます。発売は12月14日の週を予定しており、ミニオンズファンにとって新しいシリーズの展開となります。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
+    "rakutenThumbCheckedAt": "2026-12-10",
     "rakutenThumbCands": [
       "97006638",
       "ddee4ea9"
@@ -1091,7 +1089,7 @@
       "クマ"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
+    "rakutenThumbCheckedAt": "2026-12-10",
     "rakutenThumbCands": [
       "220bd4c9",
       "2853e3bb"
@@ -1126,7 +1124,7 @@
     ],
     "description": "世界的に人気の高い映画「ハリー・ポッター」をモチーフにしたカプセルトイが登場します。タカラトミーアーツより展開される「ハリー・ポッター プラプラめじるしガチャマスコット」は全4種のラインナップで、1回400円で遊べます。発売は12月14日週を予定しています。バッグやポーチの持ち手に付けて目印にできるラバー製チャームの系譜に連なるシリーズです。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
+    "rakutenThumbCheckedAt": "2026-12-10",
     "rakutenThumbCands": [
       "220bd4c9",
       "4be30a48"
@@ -1190,11 +1188,8 @@
     ],
     "description": "世界中で親しまれる漫画・アニメ「PEANUTS」のスヌーピーが題材のカプセルトイです。タカラトミーアーツから「PEANUTS 十二支メタルチャームマスコット」として登場し、全12種のラインナップを1回300円で展開します。発売は12月7日週を予定しています。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
-    "rakutenThumbCands": [
-      "220bd4c9",
-      "4be30a48"
-    ],
+    "rakutenThumbCheckedAt": "2026-12-10",
+    "rakutenThumbCands": [],
     "rakutenThumbMisses": 1,
     "thumb": "https://gachaimg.com/thumb/peanuts--33be729a.webp"
   },
@@ -1296,12 +1291,12 @@
     ],
     "description": "人気漫画「夏目友人帳」のニャンコ先生をモチーフにしたカプセルトイで、タカラトミーアーツより登場します。ラバー製のチャームにバッグなどの持ち手を通せる、めじるしアクセサリーと同じ仕組みのシリーズです。価格は1回300円、ラインナップは全5種で、12月14日週からの発売が予定されています。",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
+    "rakutenThumbCheckedAt": "2026-12-10",
     "rakutenThumbCands": [
       "220bd4c9",
-      "4be30a48"
+      "56924754"
     ],
-    "rakutenThumbMisses": 1,
+    "rakutenThumbMisses": 2,
     "thumb": "https://gachaimg.com/thumb/gacha-5eb13627.webp"
   },
   {
@@ -1311,7 +1306,7 @@
     "brandSlug": "other",
     "price": 400,
     "types": 4,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#e5b499",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906145_b.jpg",
@@ -1330,7 +1325,7 @@
       "ダイヤ"
     ],
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-03",
+    "rakutenThumbCheckedAt": "2026-12-10",
     "rakutenThumbCands": [],
     "thumb": "https://gachaimg.com/thumb/gacha-7e5f8c73.webp"
   },
@@ -1377,7 +1372,7 @@
     "brandSlug": "tomica",
     "price": 300,
     "types": 4,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#e599a8",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908972_b.jpg",
@@ -6973,7 +6968,7 @@
     "brandSlug": "starwars",
     "price": 500,
     "types": 5,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#b599e5",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906510_b.jpg",
@@ -7289,7 +7284,7 @@
     "brandSlug": "harrypotter",
     "price": 300,
     "types": 6,
-    "releaseWeek": "12月",
+    "releaseWeek": "12月 21日週",
     "color": "#dd99e5",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912993_b.jpg",
