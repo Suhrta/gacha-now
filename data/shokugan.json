@@ -639,7 +639,7 @@
     "priceTaxIn": 398,
     "enrichedAt": 1794709453440,
     "description": "和菓子でキャラクターを表現する「食べマス」シリーズから、お馴染みの「スヌーピー」が帰ってきました。今回はスヌーピーとチャーリー・ブラウンの2個セットで登場する食玩です。スヌーピーはミルクティー味の餡、チャーリー・ブラウンはキャラメル味の餡を包んでおり、見た目も味も楽しめる一品に仕上がっています。価格は369円、発売はバンダイのキャンディ事業部より2026年10月20日を予定しており、店頭にて販売されます。",
-    "cleanImageCheckedAt": "2026-12-04",
+    "cleanImageCheckedAt": "2026-12-11",
     "cleanImageCands": []
   },
   {
@@ -655,7 +655,7 @@
     "priceTaxIn": 398,
     "enrichedAt": 1794709454744,
     "description": "人気キャラクターを和菓子で表現する食玩シリーズ「食べマス」に、スヌーピーが帰ってきます。今回は「スヌーピー＆ウッドストック 2026」として、スヌーピーがミルク味の餡、ウッドストックがカスタード味の餡という組み合わせの2個セットで登場します。価格は369円で、販売はバンダイのキャンディ事業部が手がけ、店頭にて取り扱われます。発売日は2026年10月20日が予定されています。",
-    "cleanImageCheckedAt": "2026-12-04",
+    "cleanImageCheckedAt": "2026-12-11",
     "cleanImageCands": []
   },
   {
@@ -897,10 +897,8 @@
     "priceTaxIn": 171,
     "enrichedAt": 1795911161900,
     "description": "バンダイのキャンディ事業部から、ちいかわをモチーフにしたスナック菓子の食玩「ちいかわ プリズンポテト 濃厚サワクリ味」が登場します。酸味と甘みを効かせた濃厚なサワークリーム味に仕上げられており、一度食べ始めると止まらなくなるクセになる味わいが特徴です。価格は158円で、店頭にて販売されます。発売は2026年11月2日を予定しています。",
-    "cleanImageCheckedAt": "2026-12-04",
-    "cleanImageCands": [
-      "ae1edaa3"
-    ],
+    "cleanImageCheckedAt": "2026-12-11",
+    "cleanImageCands": [],
     "cleanImageMisses": 1,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/techin01/cabinet/goq004/6259_1.jpg?_ex=400x400",
     "rakutenCount": 1
@@ -1101,7 +1099,7 @@
     "priceTaxIn": 214,
     "enrichedAt": 1795911163184,
     "description": "Netflixシリーズ「ストレンジャー・シングス 未知の世界」とコラボした食玩が登場します。ブラックペッパー味のポテトスティック菓子に、作品のキャラクターやモチーフをデザインしたステッカーが付属する一品です。価格は198円で、2026年11月5日からバンダイ（キャンディ事業部）より店頭で販売されます。",
-    "cleanImageCheckedAt": "2026-12-04",
+    "cleanImageCheckedAt": "2026-12-11",
     "cleanImageCands": []
   },
   {
@@ -1115,7 +1113,7 @@
     "collectedAt": "2026-11-11T00:07:01.093Z",
     "price": 168,
     "priceTaxIn": 181,
-    "enrichedAt": 1794355624565,
+    "enrichedAt": 1796947676100,
     "description": "たまごっち30周年を記念したダイカットステッカーが付いた食玩で、セブン-イレブン限定で展開されるのりたまご味のスナックです。ステッカーのデザインは全27種類で、うち3種はこの商品だけで手に入るシークレット仕様となっています。価格は168円で、2026年11月9日に発売予定です。バンダイのキャンディ事業部が手がける商品で、店頭での販売となります。",
     "cleanImageCheckedAt": "2026-12-09",
     "cleanImageCands": []
@@ -1190,7 +1188,7 @@
     "collectedAt": "2026-11-11T00:07:01.093Z",
     "price": 232,
     "priceTaxIn": 250,
-    "enrichedAt": 1794355627085,
+    "enrichedAt": 1796947677397,
     "description": "人気スイーツシリーズ「まんまる焼き」に「たまごっち」が仲間入りした食玩です。丸い生地にオリジナルの焼き印を施した今川焼き風のお菓子で、中にはミルク味のクリームがたっぷり詰まっています。パッケージやシールにもたまごっちならではのデザインがあしらわれており、見た目から楽しめる一品です。価格は232円、発売日は2026年11月9日で、バンダイのキャンディ事業部が手がけ、店頭で販売されます。",
     "cleanImageCheckedAt": "2026-12-09",
     "cleanImageCands": []
@@ -1577,7 +1575,7 @@
     "collectedAt": "2026-11-11T00:07:01.094Z",
     "price": 380,
     "priceTaxIn": 418,
-    "enrichedAt": 1794355629427,
+    "enrichedAt": 1796947681294,
     "description": "バンダイのキャンディ事業部から登場する食玩「たまごっち カスタムキーリング」は、過去に発売された第1弾のカラーを変更して展開するシリーズです。歴代のたまごっちをミニチュアサイズで再現しており、キーリングが付いているのでかばんやポーチに付けて持ち歩くことも、並べて飾ることもできます。価格は380円で、2026年11月23日より店頭で販売される予定です。",
     "cleanImageCheckedAt": "2026-12-09",
     "cleanImageCands": [
@@ -1585,7 +1583,9 @@
       "f9755a61",
       "fb53f096"
     ],
-    "cleanImageMisses": 1
+    "cleanImageMisses": 1,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/techin01/cabinet/goq005/6406_1.jpg?_ex=400x400",
+    "rakutenCount": 2
   },
   {
     "id": "shokugan-4570117922190000",
@@ -2062,7 +2062,7 @@
     "priceTaxIn": 250,
     "enrichedAt": 1795738080899,
     "description": "丸い今川焼き生地にちいかわたちの顔が焼き印で表現された食玩で、中にはチョコレート味のクリームがたっぷりと入っています。焼き印の絵柄は全9種類あり、さらにちいかわのシールも全9種の中からランダムで1枚付いてきます。価格は232円で、2026年12月1日より発売されます。",
-    "cleanImageCheckedAt": "2026-12-04",
+    "cleanImageCheckedAt": "2026-12-11",
     "cleanImageCands": []
   },
   {
@@ -2354,7 +2354,7 @@
     "collectedAt": "2026-11-11T00:07:01.094Z",
     "price": 180,
     "priceTaxIn": 198,
-    "enrichedAt": 1794355632098,
+    "enrichedAt": 1796947685466,
     "description": "バンダイのキャンディ事業部から登場する食玩「たまごっちパラダイス ツインウエハース」は、たまごっちの世界をウエハースとカードで楽しめる商品です。カードにはたまごっちたちのことがよくわかる内容も用意されており、お菓子売り場で気軽に手に取れる一品となっています。価格は180円で、2026年12月14日より全国のお菓子売り場で発売されます。",
     "cleanImageCheckedAt": "2026-11-25",
     "cleanImageCands": [
@@ -2364,7 +2364,10 @@
       "ecc39489",
       "f43a3ff9"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/474/goods-04842008.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/474/goods-04842008.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/14246648/imgrc0136260977.jpg?_ex=400x400",
+    "rakutenCount": 11,
+    "rakutenBoxCount": 10
   },
   {
     "id": "shokugan-4570117935190000",
@@ -2377,7 +2380,7 @@
     "collectedAt": "2026-11-11T00:07:01.094Z",
     "price": 168,
     "priceTaxIn": 181,
-    "enrichedAt": 1794355634618,
+    "enrichedAt": 1796947689390,
     "description": "たまごっちの30周年を記念したダイカットステッカーが付属する食玩「たまごっち すてっか～つき のりたまご～ご～！すなっく」が、バンダイ キャンディ事業部より登場します。ステッカーにはコズミっちをはじめ、記念ロゴをあしらった新規アートが使用されており、スナックはのりたまご味となっています。価格は168円で、2026年12月14日より全国のお菓子売場にて発売されます。",
     "cleanImageCheckedAt": "2026-12-09",
     "cleanImageCands": [
@@ -2387,7 +2390,10 @@
       "d3ae8cfe",
       "f1cd8681"
     ],
-    "cleanImageMisses": 3
+    "cleanImageMisses": 3,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/dagasi/cabinet/09212374/14257800/imgrc0166716651.jpg?_ex=400x400",
+    "rakutenCount": 6,
+    "rakutenBoxCount": 5
   },
   {
     "id": "shokugan-4570117936272000",
