@@ -4828,11 +4828,15 @@
     }
   },
   "gacha-32bb6a81": {
-    "sig": "呪術廻戦 ねむらせ隊|5|r",
-    "checkedAt": 1796688397342,
+    "sig": "呪術廻戦 ねむらせ隊|5|p",
+    "checkedAt": 1796951324310,
     "compset": {
       "q": "呪術廻戦 ガチャ コンプ",
-      "count": 220
+      "count": 218
+    },
+    "preorder": {
+      "q": "呪術廻戦 ガチャ 予約",
+      "count": 19
     }
   },
   "-figure-collection--23aa021d": {
@@ -6749,6 +6753,14 @@
     "preorder": {
       "q": "BanG Dream! It’s MyGO!!!!! ゆめぬい 予約",
       "count": 3
+    }
+  },
+  "gacha-2129bb4f": {
+    "sig": "猫と金魚 ～其の二～｜株式会社キタンクラブ|4|r",
+    "checkedAt": 1796951324310,
+    "compset": {
+      "q": "ねこ・猫 ガチャ コンプ",
+      "count": 4
     }
   }
 }

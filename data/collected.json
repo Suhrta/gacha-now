@@ -4512,30 +4512,6 @@
     "types": 5
   },
   {
-    "title": "呪術廻戦 ねむらせ隊",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770095500000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_12.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年12月 第2週",
-    "brand": "呪術廻戦",
-    "types": 5
-  },
-  {
     "title": "たかはたまさお 木彫り風 FIGURE COLLECTION３ 冬じたく熊",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129649000",
     "source": "バンダイ公式",
@@ -7702,6 +7678,30 @@
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
     "types": 6
+  },
+  {
+    "title": "呪術廻戦 ねむらせ隊",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770095500000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_12.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 第4週",
+    "brand": "呪術廻戦",
+    "types": 5
   },
   {
     "title": "aespa ミニチュアパッケージチャーム",
@@ -12201,6 +12201,19 @@
     "releaseWeek": "2026年12月 中旬",
     "brand": "その他",
     "types": 7
+  },
+  {
+    "title": "猫と金魚 ～其の二～｜株式会社キタンクラブ",
+    "url": "https://kitan.jp/products/cats_and_goldfish2/",
+    "source": "キタンクラブ公式",
+    "imageUrl": "https://kitan.jp/wp-content/uploads/2026/12/nekotokingyo2_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/12/nekotokingyo2_DP.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 中旬",
+    "brand": "その他",
+    "types": 4
   },
   {
     "title": "TVアニメ「その着せ替え人形は恋をする」Season 2　海夢がいっぱい みあげてすたぁマスコット",

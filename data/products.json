@@ -1,5 +1,32 @@
 [
   {
+    "id": "gacha-2129bb4f",
+    "name": "猫と金魚 ～其の二～｜株式会社キタンクラブ",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "12月 中旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://kitan.jp/wp-content/uploads/2026/12/nekotokingyo2_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/12/nekotokingyo2_DP.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://kitan.jp/products/cats_and_goldfish2/",
+    "source": "キタンクラブ公式",
+    "collectedAt": "2026-12-11T01:08:35.755Z",
+    "officialDescription": "丸い金魚鉢の中を泳ぐ金魚と、その様子を興味深そうに覗き込む猫の姿を再現した、豪華３点セットのフィギュア第２弾が登場します。今回は猫も金魚も種類や色味を新たにラインナップ。猫のフィギュアは金魚鉢がなくても自立するので、単体で飾ることも可能です。 金魚鉢をじっと見つめる猫たちは、興味津々なのか、それとも金魚を狙っているのか…？複数集めれば、覗き込む猫が増えるほど金魚の緊張感も高まる、ユーモアあふれる光景も再現できます。猫と金魚の組み合わせを入れ替えたり、飾り方を変えたりと楽しみ方もいろいろ。デスクや棚など、お気に入りの場所に飾って、猫と金魚のかわいらしい姿をお楽しみください！ ラインナップは「 茶トラと金魚（白に赤） 、黒猫と金魚（赤） 、ぶち猫と金魚（赤に白） 、サバトラ白猫と金魚（キャリコ） 」の全４種。",
+    "lineup": [
+      "茶トラと金魚（白に赤）",
+      "黒猫と金魚（赤）",
+      "ぶち猫と金魚（赤に白）",
+      "サバトラ白猫と金魚（キャリコ）"
+    ],
+    "thumb": "https://gachaimg.com/thumb/gacha-2129bb4f.webp"
+  },
+  {
     "id": "-part7-48292dc7",
     "name": "ポケモン おうちで！りらくっしょんマスコット Part7",
     "brand": "ポケモン",
@@ -2554,7 +2581,7 @@
     "brandSlug": "jujutsu",
     "price": 400,
     "types": 5,
-    "releaseWeek": "発売中",
+    "releaseWeek": "12月 第4週",
     "color": "#7986CB",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262019_1.jpg",
