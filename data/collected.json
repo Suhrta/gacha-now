@@ -2637,7 +2637,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "MINITEEN",
-    "types": null
+    "types": 13
   },
   {
     "title": "なめこ栽培キット ぬいぐるみマスコット",
@@ -2829,7 +2829,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第4週",
     "brand": "銀魂",
-    "types": null
+    "types": 4
   },
   {
     "title": "ざわざわ森のがんこちゃん ミニチュアパッケージチャーム",
@@ -4149,7 +4149,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第2週",
     "brand": "その他",
-    "types": 5
+    "types": null
   },
   {
     "title": "【フラットガシャポン】ジョジョの奇妙な冒険 ネイルシール",

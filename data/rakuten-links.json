@@ -3077,18 +3077,18 @@
   },
   "-riize-fanlight-ver-6b62cb04": {
     "sig": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.|6|p",
-    "checkedAt": 1795840556343
+    "checkedAt": 1797066555514
   },
   "gacha-6a668ec7": {
     "sig": "学園アイドルマスター ねむらせ隊|4|p",
-    "checkedAt": 1795840556343,
+    "checkedAt": 1797066555514,
     "compset": {
       "q": "学園アイドルマスター ガチャ コンプ",
-      "count": 21
+      "count": 19
     },
     "preorder": {
       "q": "学園アイドルマスター ガチャ 予約",
-      "count": 7
+      "count": 10
     }
   },
   "gacha-18723a15": {
