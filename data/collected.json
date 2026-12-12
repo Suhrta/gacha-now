@@ -2637,7 +2637,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "MINITEEN",
-    "types": 13
+    "types": null
   },
   {
     "title": "なめこ栽培キット ぬいぐるみマスコット",
@@ -2829,7 +2829,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第4週",
     "brand": "銀魂",
-    "types": 4
+    "types": null
   },
   {
     "title": "ざわざわ森のがんこちゃん ミニチュアパッケージチャーム",
@@ -4965,7 +4965,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第3週",
     "brand": "その他",
-    "types": null
+    "types": 6
   },
   {
     "title": "サンリオキャラクターズ ドリーミィドーナツチャーム",
@@ -5398,6 +5398,30 @@
     "releaseWeek": "2026年12月 第3週",
     "brand": "鬼滅の刃",
     "types": 5
+  },
+  {
+    "title": "プロ野球スピリッツA 調子くん ならぶんです。セントラル・リーグ（ビジターVer.）",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770095128000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262354_12.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 第3週",
+    "brand": "その他",
+    "types": 6
   },
   {
     "title": "けいおん！ めじるしアクセサリー",
@@ -7755,9 +7779,9 @@
     "title": "ロボット パルタ めじるしアクセサリー",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770068535000",
     "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_4.jpg",
