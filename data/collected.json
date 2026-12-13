@@ -957,7 +957,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "スヌーピー",
-    "types": null
+    "types": 6
   },
   {
     "title": "クレヨンしんちゃん ミニチュアパッケージコレクション２",
@@ -2157,7 +2157,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第3週",
     "brand": "マーベル",
-    "types": 5
+    "types": null
   },
   {
     "title": "ケアベア&trade; カラフルマルチチャーム",
@@ -2637,7 +2637,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "MINITEEN",
-    "types": 13
+    "types": null
   },
   {
     "title": "なめこ栽培キット ぬいぐるみマスコット",
@@ -6909,7 +6909,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": null
+    "types": 4
   },
   {
     "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
@@ -7269,7 +7269,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": 4
+    "types": null
   },
   {
     "title": "ハリー・ポッター ダイキャストダブルチャームコレクション２",
@@ -7918,10 +7918,10 @@
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y901201_b.jpg"
     ],
-    "price": 400,
+    "price": null,
     "releaseWeek": "2026年12月 7日週",
     "brand": "ポケモン",
-    "types": 4
+    "types": null
   },
   {
     "title": "スポンジ・ボブ teary eyes",
@@ -7983,10 +7983,10 @@
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y908521_b.jpg"
     ],
-    "price": 500,
+    "price": null,
     "releaseWeek": "2026年12月 7日週",
     "brand": "ケアベア",
-    "types": 5
+    "types": null
   },
   {
     "title": "夏目友人帳 フェイス型シリコンケース",
@@ -7996,10 +7996,10 @@
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y909078_b.jpg"
     ],
-    "price": 400,
+    "price": null,
     "releaseWeek": "2026年12月 7日週",
     "brand": "夏目友人帳",
-    "types": 5
+    "types": null
   },
   {
     "title": "〈BEAMS BOY〉ミニチュアコレクション  -リカちゃんコラボレーション-",
@@ -8009,7 +8009,7 @@
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y909436_b.jpg"
     ],
-    "price": 400,
+    "price": null,
     "releaseWeek": "2026年12月 7日週",
     "brand": "その他",
     "types": null
@@ -8230,10 +8230,10 @@
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y911279_b.jpg"
     ],
-    "price": 300,
+    "price": null,
     "releaseWeek": "2026年12月 14日週",
     "brand": "その他",
-    "types": 5
+    "types": null
   },
   {
     "title": "パンダの穴 Zoo Zoo Zoo  「ついてく寝」 めじるしガチャマスコット",
