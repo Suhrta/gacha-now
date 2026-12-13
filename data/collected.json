@@ -477,7 +477,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第2週",
     "brand": "aespa",
-    "types": null
+    "types": 4
   },
   {
     "title": "ジュエルペット キラキラミラー風コレクション",
@@ -957,7 +957,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "スヌーピー",
-    "types": 6
+    "types": null
   },
   {
     "title": "クレヨンしんちゃん ミニチュアパッケージコレクション２",
@@ -2085,7 +2085,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "その他",
-    "types": null
+    "types": 5
   },
   {
     "title": "ジョジョの奇妙な冒険 カプセルフィギュアコレクション08",
@@ -4629,7 +4629,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第3週",
     "brand": "ガンダム",
-    "types": null
+    "types": 5
   },
   {
     "title": "もちにゃみ めじるしアクセサリー",
@@ -6909,7 +6909,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "その他",
-    "types": 4
+    "types": null
   },
   {
     "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
