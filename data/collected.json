@@ -1101,7 +1101,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "NO MORE映画泥棒",
-    "types": 6
+    "types": null
   },
   {
     "title": "“ディズニーキャラクター” なかよしペアスイング3",
@@ -7872,6 +7872,30 @@
     "types": 7
   },
   {
+    "title": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770156539000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_12.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "未定",
+    "brand": "ガンダム",
+    "types": 3
+  },
+  {
     "title": "パワーパフガールズ ぬいぐるみといっしょフィギュア",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096457",
     "source": "タカラトミーアーツ公式",
@@ -8091,6 +8115,45 @@
     "releaseWeek": "2026年12月 14日週",
     "brand": "ディズニー",
     "types": 8
+  },
+  {
+    "title": "肩ズンFig. ペルソナ3 リロード　vol.1",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901683_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901683_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ペルソナ",
+    "types": 5
+  },
+  {
+    "title": "くまのプーさん Likeぬいマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904318_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904318_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ディズニー",
+    "types": 4
+  },
+  {
+    "title": "アナと雪の女王 Hide&Seek かくれんぼフィギュア",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904325_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904325_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "その他",
+    "types": 4
   },
   {
     "title": "サンリオキャラクターズ おとぎばなしマスコット",
@@ -8314,6 +8377,19 @@
     "types": 4
   },
   {
+    "title": "でふぉラバ! ペルソナシリーズ 歴代主人公キーホルダー",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901706",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901706_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901706_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "ペルソナ",
+    "types": 7
+  },
+  {
     "title": "ディズニープリンセス ひみつのお茶会",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901942",
     "source": "タカラトミーアーツ公式",
@@ -8346,6 +8422,19 @@
     "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg",
     "images": [
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y904172_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "ディズニー",
+    "types": 4
+  },
+  {
+    "title": "肩ズンFig. トイ・ストーリー5 Part2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904301",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904301_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904301_b.jpg"
     ],
     "price": 400,
     "releaseWeek": "2026年12月 21日週",
@@ -13394,6 +13483,32 @@
     "price": 500,
     "releaseWeek": "2027年12月 下旬",
     "brand": "ブルーロック",
+    "types": 4
+  },
+  {
+    "title": "異界ノモノ　コレクションフィギュア Another color ver.",
+    "url": "https://capsule.bushiroad-creative.com/product/10323/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20175516/image-8-1280x1265.png",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20175516/image-8-1280x1265.png"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年1月 下旬",
+    "brand": "その他",
+    "types": 4
+  },
+  {
+    "title": "異界ノモノ2　コレクションフィギュア",
+    "url": "https://capsule.bushiroad-creative.com/product/10320/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17101936/IkaiNoMono2_CollectionFigure_POP_OL.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17101936/IkaiNoMono2_CollectionFigure_POP_OL.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 下旬",
+    "brand": "その他",
     "types": 4
   }
 ]

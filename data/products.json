@@ -1,5 +1,259 @@
 [
   {
+    "id": "-ms-special-1d7d6af7",
+    "name": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
+    "brand": "ガンダム",
+    "brandSlug": "gundam",
+    "price": 500,
+    "types": 3,
+    "releaseWeek": "未定",
+    "color": "#78909C",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770156539000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "モビルスーツのバストアップをより緻密に造形したディスプレイモデル「MSメカニカルバスト」シリーズより、04弾でラインナップされた「ストライクフリーダムガンダム」がSPECIAL弾としてカラーリングを新たに再登場！",
+    "ageRating": "15才以上",
+    "description": "多くのファンに親しまれているロボットアニメ「ガンダム」のカプセルトイとして、バンダイナムコアミューズメント限定の機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIALが登場します。1回500円で全3種がラインナップされ、発売時期は未定となっています。バンダイより展開されるガチャガチャです。"
+  },
+  {
+    "id": "fig-3-vol1-10b5a343",
+    "name": "肩ズンFig. ペルソナ3 リロード　vol.1",
+    "brand": "ペルソナ",
+    "brandSlug": "persona",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#d499e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901683_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901683_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901683",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が特徴的な「肩ズンFig.」シリーズに、『ペルソナ3 リロード』が初登場。それぞれ個性豊かな表情やポーズでモデル化されており、全種類集めて飾りたくなります。本体サイズは高さ約5cm。ラインナップは「主人公」「岳羽ゆかり」「伊織順平」「真田明彦」「桐条美鶴」の全5種。",
+    "lineup": [
+      "主人公",
+      "岳羽ゆかり",
+      "伊織順平",
+      "真田明彦",
+      "桐条美鶴"
+    ],
+    "description": "人気ゲームシリーズ「ペルソナ」のキャラクターが肩に寄りかかる姿を立体化した「肩ズンFig.」シリーズより、ペルソナ3 リロードをテーマにした商品が登場しました。価格は1回500円、ラインナップは全5種で展開されています。タカラトミーアーツより発売中のカプセルトイで、現在販売されています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-14",
+    "rakutenThumbCands": [
+      "220bd4c9"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/fig-3-vol1-10b5a343.webp"
+  },
+  {
+    "id": "-like-18cee918",
+    "name": "くまのプーさん Likeぬいマスコット",
+    "brand": "ディズニー",
+    "brandSlug": "disney",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "発売中",
+    "color": "#CE93D8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904318_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904318_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904318",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "「くまのプーさん」と100エーカーの森の仲間たちが、ぬいぐるみのようなマスコットフィギュアになりました。ふわふわのフロッキー加工で、「プー」「ピグレット」「ティガー」は手足が、「イーヨー」は耳と尻尾が可動します。本体サイズは約4〜5.4cm。ラインナップは「ティガー」「ピグレット」「プー」「イーヨー」の全4種。",
+    "size": "約4〜5.4cm",
+    "lineup": [
+      "ティガー",
+      "ピグレット",
+      "プー",
+      "イーヨー"
+    ],
+    "description": "世界的に愛されるディズニーのくまのプーさんをモチーフにしたぬいマスコットが、カプセルトイとして登場しています。タカラトミーアーツから展開される「くまのプーさん Likeぬいマスコット」は全4種のラインナップで、1回500円で楽しめます。すでに発売が始まっているため、店頭のガチャガチャコーナーで見つけることができます。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-14",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "6c521cb9"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/-like-18cee918.webp"
+  },
+  {
+    "id": "-hideseek--7496a170",
+    "name": "アナと雪の女王 Hide&Seek かくれんぼフィギュア",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904325_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904325_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904325",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "かくれんぼ風のデザインがかわいい「Hide&Seek かくれんぼフィギュア」シリーズに、ディズニー映画『アナと雪の女王』が仲間入り。「エルサ」のレアver.は自身が幼少期に大切にしていた手作りのぬいぐるみ「サー・ヨルゲンビョルゲン」を持っています。本体サイズは約4.7〜5.4cm。ラインナップは「エルサ」「アナ」「オラフ」「エルサ（レアver.）」の全4種。",
+    "size": "約4.7〜5.4cm",
+    "lineup": [
+      "エルサ",
+      "アナ",
+      "オラフ",
+      "エルサ（レアver.）"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-14",
+    "rakutenThumbCands": [
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/-hideseek--7496a170.webp"
+  },
+  {
+    "id": "gacha-4760ae85",
+    "name": "でふぉラバ! ペルソナシリーズ 歴代主人公キーホルダー",
+    "brand": "ペルソナ",
+    "brandSlug": "persona",
+    "price": 300,
+    "types": 7,
+    "releaseWeek": "12月 21日週",
+    "color": "#d499e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901706_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901706_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901706",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "タカラトミーアーツのオリジナルデフォルメシリーズ「でふぉラバ!」のイラストを使用した、ゲーム『ペルソナ』シリーズのラバーキーホルダーです。『ペルソナ』シリーズ発売30周年を記念して、歴代主人公たちがモデル化されています。本体サイズは高さ約5cm。ラインナップは「P1　主人公」「P2罪　主人公」「P2罰　主人公」「P3 主人公」「P3P　主人公」「P4　主人公」「P5　主人公」の全7種。",
+    "lineup": [
+      "P1 主人公",
+      "P2罪 主人公",
+      "P2罰 主人公",
+      "P3 主人公",
+      "P3P 主人公",
+      "P4 主人公",
+      "P5 主人公"
+    ],
+    "description": "人気ゲームシリーズ「ペルソナ」の歴代主人公をモチーフにしたキーホルダーが、カプセルトイとして登場します。タカラトミーアーツが手掛ける「でふぉラバ! ペルソナシリーズ」で、ラインナップは全7種です。価格は1回300円で、12月21日週より展開が始まります。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-14",
+    "rakutenThumbCands": [
+      "220bd4c9"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-4760ae85.webp"
+  },
+  {
+    "id": "fig-5-part2-527a28be",
+    "name": "肩ズンFig. トイ・ストーリー5 Part2",
+    "brand": "ディズニー",
+    "brandSlug": "disney",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "12月 21日週",
+    "color": "#CE93D8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904301_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904301_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904301",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-14T09:08:37.189Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿がかわいい「肩ズンFig.」シリーズに、ディズニー＆ピクサー映画『トイ・ストーリー5』の第2弾が登場。新キャラクター「リリーパッド」と「サミー」がモデル化されているほか、「ウッディ」の帽子を取ると衝撃的なあのシーンを再現できます。本体サイズは約3.5〜5.2cm。ラインナップは「ウッディ」「バズ・ライトイヤー」「ボー・ピープ」「リリーパッド&サミー」の全4種。",
+    "size": "約3.5〜5.2cm",
+    "lineup": [
+      "ウッディ",
+      "バズ・ライトイヤー",
+      "ボー・ピープ",
+      "リリーパッド&サミー"
+    ],
+    "description": "ディズニーのキャラクターたちが肩に寄りかかる姿を立体化した「肩ズンFig.」シリーズに、トイ・ストーリー5 Part2が登場します。タカラトミーアーツが手がけるカプセルトイで、全4種をラインナップ。価格は1回400円で、12月21日週より順次発売予定です。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-14",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "4be30a48",
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/fig-5-part2-527a28be.webp"
+  },
+  {
+    "id": "-another-color-ver-222d6954",
+    "name": "異界ノモノ　コレクションフィギュア Another color ver.",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20175516/image-8-1280x1265.png",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/20175516/image-8-1280x1265.png"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10323/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-14T09:08:37.190Z",
+    "officialDescription": "大人気イラストレーター「ケースワベ」から待望のフィギュア、新カラーでの発売決定！",
+    "thumb": "https://gachaimg.com/thumb/-another-color-ver-222d6954.webp"
+  },
+  {
+    "id": "gacha-5f1f5eb6",
+    "name": "異界ノモノ2　コレクションフィギュア",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "12月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17101936/IkaiNoMono2_CollectionFigure_POP_OL.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17101936/IkaiNoMono2_CollectionFigure_POP_OL.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10320/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-14T09:08:37.190Z",
+    "officialDescription": "大人気イラストレーター「ケースワベ」から待望のフィギュア、第二弾の発売決定！",
+    "thumb": "https://gachaimg.com/thumb/gacha-5f1f5eb6.webp"
+  },
+  {
     "id": "a-ver-3e0c255c",
     "name": "プロ野球スピリッツA 調子くん ならぶんです。セントラル・リーグ（ビジターVer.）",
     "brand": "その他",
@@ -25408,104 +25662,5 @@
     "collectedAt": "2026-09-14T09:08:38.086Z",
     "officialDescription": "K-POPバーチャルアイドルPLAVEのめじるしアクセサリーが登場！PLAVE公式キャラクターMMMM（ムメミム）の着ぐるみを着たデザインがかわいい♪※本商品は、初回発売後、複数回の出荷を予定しております。※『2026 PLAVE World Tour [KEEP IT MANIC] in Japan』開催に合わせ、9/26(土)より一部先行販売をいたします。詳しくは下記お知らせページをご覧ください。https://gashapon.jp/news/?p=14474",
     "ageRating": "15才以上"
-  },
-  {
-    "id": "minecraft--12d48103",
-    "name": "MINECRAFT めじるしアクセサリー スタンダード",
-    "brand": "マインクラフト",
-    "brandSlug": "minecraft",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#bf99e5",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000245273_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118197115000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-09-14T08:40:49.220Z",
-    "officialDescription": "MINECRAFT（マインクラフト）のめじるしアクセサリーが登場！付属のわっかで傘やペットボトルに付けられる★※本商品は、初回発売後、複数回の出荷を予定しております。",
-    "ageRating": "15才以上",
-    "description": "世界的人気ゲーム「マインクラフト」をモチーフにしたラバーチャームシリーズから、「MINECRAFT めじるしアクセサリー スタンダード」が登場します。バッグやポーチの持ち手につけて目印にできるタイプのカプセルトイで、バンダイより全5種のラインナップです。価格は1回300円で、9月第5週の発売が予定されています。"
-  },
-  {
-    "id": "gacha-62664344",
-    "name": "モーニング娘。 コスチュームチャーム",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 400,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000257840_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118206442000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-09-14T08:40:49.220Z",
-    "officialDescription": "モーニング娘。の懐かしい衣装がパッケージ入りチャームになって登場！",
-    "ageRating": "15才以上"
-  },
-  {
-    "id": "gacha-73c69ce8",
-    "name": "おねがいアイプリ アクリルカードチャーム",
-    "brand": "アイプリ",
-    "brandSlug": "aipri",
-    "price": 300,
-    "types": 7,
-    "releaseWeek": "発売中",
-    "color": "#99e5c8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907838_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907838_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907838",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-14T08:40:49.221Z",
-    "officialDescription": "『アイプリバース』で使えるフレンドコードつきの「おねがいアイプリ」のアクリルカードチャーム。キラキラでかわいいガチャサイズのミニチュアカードは、立体的な2層プリントです。本体サイズは約4cm。ラインナップは「いのり トキメキトゥインクルピンク」「あおい トキメキトゥインクルブルー」「いのり リボンアイドルピンク」「あおい リボンアイドルブルー」「ぐみ リボンアイドルグリーン」「いのり ふわふわキャット」「あおい ほしのゆうびんやさん」の全7種。",
-    "size": "約4cm",
-    "lineup": [
-      "いのり トキメキトゥインクルピンク",
-      "あおい トキメキトゥインクルブルー",
-      "いのり リボンアイドルピンク",
-      "あおい リボンアイドルブルー",
-      "ぐみ リボンアイドルグリーン",
-      "いのり ふわふわキャット",
-      "あおい ほしのゆうびんやさん"
-    ],
-    "description": "タカラトミーアーツから、アイプリを題材にしたカプセルトイ「おねがいアイプリ アクリルカードチャーム」が登場しています。1回300円で、全7種の中からランダムに出てくる仕組みです。ガチャガチャとして現在発売中で、店頭のカプセルトイ機で入手できます。",
-    "thumb": "https://gachaimg.com/thumb/gacha-73c69ce8.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-yuyou/cabinet/2609/g260927s01.jpg?_ex=400x400"
   }
 ]
