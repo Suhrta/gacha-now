@@ -669,7 +669,7 @@
     "releaseKind": "sale",
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 198,
-    "enrichedAt": 1794614880723,
+    "enrichedAt": 1797206925088,
     "description": "化石をかたどったチョコ菓子でおなじみの「キャラパキ発掘恐竜」に、発掘気分を盛り上げる専用ピックが同梱されたバージョンが登場します。付属するのはスコップ、たがね、ハンマー、つるはし、ピックの5種類で、どれが手に入るかは開けてみてのお楽しみです。バンダイのキャンディ事業部が手がける食玩で、価格は198円。発売は2026年10月26日、店頭での取り扱いが予定されています。",
     "priceTaxIn": 214,
     "cleanImageCheckedAt": "2026-12-09",
@@ -678,7 +678,8 @@
     ],
     "cleanImageMisses": 1,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/sanyodo-shop/cabinet/image68/4570117933523_1.jpg?_ex=400x400",
-    "rakutenCount": 1
+    "rakutenCount": 1,
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PG0/L95/BHA/4GC/e2362df71deeecdf76c389928501e2ca.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117929205000",
@@ -690,7 +691,7 @@
     "releaseKind": "sale",
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 368,
-    "enrichedAt": 1794614884568,
+    "enrichedAt": 1797206929065,
     "description": "人気キャラクターのちいかわをモチーフにした食玩「ちいかわ キャラパキ チョコレート」に、たっぷり楽しめる大袋タイプが仲間入りします。パフ入りチョコとホワイトチョコ、パフ入りチョコといちご味チョコ、2種類の組み合わせが味わえるファミリー向けのパックです。ちいかわたちの豊かな表情を描いたお顔デザインに加え、全身を描いたデザインも揃う構成となっています。バンダイのキャンディ事業部が手がけ、店頭にて2026年10月26日に発売予定、価格は368円です。",
     "priceTaxIn": 397,
     "cleanImageCheckedAt": "2026-11-10",
@@ -699,7 +700,7 @@
       "63b305b2"
     ],
     "cleanImageMisses": 1,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/okashinomarch/cabinet/shohin/j70117/4570117929205px24.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/39march/cabinet/shohin/j70117/4570117929205px24.jpg?_ex=400x400",
     "rakutenCount": 4,
     "catalogImage": "https://r.r10s.jp/g/gran_img/im/PG0/I1Q/1Y2/YK7/242f0855711ee3f8ed693000df9b1d3b.jpg?_ex=400x400"
   },
@@ -714,9 +715,9 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 180,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01567.jpg?_ex=400x400",
-    "rakutenCount": 10,
+    "rakutenCount": 9,
     "rakutenBoxCount": 7,
-    "enrichedAt": 1794614888405,
+    "enrichedAt": 1797206933069,
     "description": "『ディズニー ツイステッドワンダーランド』のキャラクターをあしらったキラキラのホロ仕様カードが付属する食玩が登場します。ナイトレイブンカレッジの寮生たちをラインナップしたプラカードが1枚入り、個包装のソフトクッキーとセットになっています。価格は180円で、バンダイ キャンディ事業部より2026年10月26日に発売され、店頭で販売される予定です。",
     "priceTaxIn": 198,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005433/imgrc0118052893.jpg?_ex=400x400",
@@ -734,14 +735,13 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 430,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01451.jpg?_ex=400x400",
-    "rakutenCount": 13,
-    "enrichedAt": 1794614892308,
+    "rakutenCount": 17,
+    "enrichedAt": 1797206937083,
     "description": "「ちいかわ」のキャラクターをモチーフにした、スティックライト型のチャームが食玩として登場します。スイッチを入れるとキャラクター部分がほんのり光る仕組みで、カバンに取り付けたり部屋に飾ったりと楽しみ方はいろいろです。ラインナップは全8種で、販売するのはバンダイのキャンディ事業部です。価格は430円で、2026年10月26日より店頭にて発売されます。",
     "priceTaxIn": 473,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005433/imgrc0118052798.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/techin01/cabinet/goq003/6094_1.jpg?_ex=400x400",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysprime/cabinet/system202607-12/4570117922275.jpg?_ex=400x400",
-    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFZ/P51/UO5/G8D/f2231a076b028215f357ce7178158158.jpg?_ex=400x400",
-    "rakutenBoxCount": 4
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFZ/P51/UO5/G8D/f2231a076b028215f357ce7178158158.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117932922000",
@@ -754,9 +754,9 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 380,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01400.jpg?_ex=400x400",
-    "rakutenCount": 19,
-    "rakutenBoxCount": 11,
-    "enrichedAt": 1794614896209,
+    "rakutenCount": 28,
+    "rakutenBoxCount": 8,
+    "enrichedAt": 1797206941041,
     "description": "バンダイのキャンディ事業部から、サンリオキャラクターズをモチーフにした食玩「きゃらシャカ☆チャームグミ」が登場します。振るとパーツが中で動く仕組みのチャームが付属し、全15種から展開される予定です。今年周年を迎えるキャラクターにはハート形の特別なデザインが用意されています。価格は380円で、発売日は2026年10月26日、店頭での販売が予定されています。",
     "priceTaxIn": 418,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005433/imgrc0118052911.jpg?_ex=400x400",
@@ -774,9 +774,8 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 160,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01448.jpg?_ex=400x400",
-    "rakutenCount": 3,
-    "rakutenBoxCount": 3,
-    "enrichedAt": 1794614900093,
+    "rakutenCount": 2,
+    "enrichedAt": 1797206945053,
     "description": "バンダイのキャンディ事業部から、『Fate/Grand Order』のカードが付属する食玩「Fate/Grand Order ウエハース15」が登場します。シリーズ15弾となる今回は、セイバー／パッションリップやランサー／インドラ、バーサーカー／リリス、アンビースト／オルガマリー・アニムスフィアといったサーヴァントのイラストカードを収録しています。価格は1個160円で、2026年10月26日より店頭にて発売されます。",
     "priceTaxIn": 176,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005433/imgrc0118052870.jpg?_ex=400x400",
@@ -802,11 +801,11 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 360,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/rakuten77/954282-10.jpg?_ex=400x400",
-    "rakutenCount": 8,
-    "enrichedAt": 1794614903997,
+    "rakutenCount": 5,
+    "enrichedAt": 1797206949099,
     "description": "90年代に人気を集めた「エンジェルポケット」が、ミニチュアコレクションとして食玩に登場します。商品名は「エンジェルポケット ミニチュアコレクション&チョコボーロ」で、価格は360円です。ドールやコンパクトといった可愛らしいアイテムをモチーフにしたミニチュアマスコットが全8種そろい、いちごチョコがけのボーロと一緒にパッケージされています。バンダイ キャンディ事業部から発売されるこちらの商品は、2026年10月26日より店頭のお菓子売り場に並ぶ予定です。",
     "priceTaxIn": 396,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/likaman/cabinet/rakuten77/954282-10.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/surugaya-a-too/cabinet/9906/663051034m.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-10-20",
     "cleanImageCands": [
       "22c532c5",
@@ -815,8 +814,7 @@
       "edb120c2"
     ],
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/13960456/imgrc0135150497.jpg?_ex=400x400",
-    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFY/BX4/0RT/J75/ae881b181c20c6688584faeea44b2964.jpg?_ex=400x400",
-    "rakutenBoxCount": 5
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFY/BX4/0RT/J75/ae881b181c20c6688584faeea44b2964.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117929496000",
@@ -829,12 +827,12 @@
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 360,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01348.jpg?_ex=400x400",
-    "rakutenCount": 10,
-    "rakutenBoxCount": 6,
-    "enrichedAt": 1794614907905,
+    "rakutenCount": 12,
+    "rakutenBoxCount": 4,
+    "enrichedAt": 1797206953095,
     "description": "SNOOPYと仲間たちがパッケージに閉じ込められたフィギュアとなった、バンダイの食玉「PEANUTS -SNOOPY- パッケージチャーム&チョコボーロ」です。中身はチョコがけのボーロで、パッケージ背面にはPEANUTSのキャラクターたちの紹介やちょっとしたエピソードが記されています。コミックに初めて登場した数字が隠されていることもあるそうです。価格は360円で、2026年10月26日より店頭で販売されます。",
     "priceTaxIn": 396,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13131151/4570117929496a.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/meiaistore/cabinet/14084867/33.jpg?_ex=400x400",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysprime/cabinet/system202512-11/4570117929496.jpg?_ex=400x400",
     "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFX/JAJ/P0R/435/3803984b60042025f3f1de4c3d0d73cc.jpg?_ex=400x400"
   },
@@ -850,12 +848,13 @@
     "price": 360,
     "rakutenImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14001176/r1549_01350.jpg?_ex=400x400",
     "rakutenCount": 11,
-    "rakutenBoxCount": 7,
-    "enrichedAt": 1794614911822,
+    "rakutenBoxCount": 4,
+    "enrichedAt": 1797206957079,
     "description": "바다라이프でおなじみのスポンジ・ボブをモチーフにした食玩「スポンジ・ボブ マスコット＆グミ」がバンダイのキャンディ事業部より登場します。マスコットとグミがセットになった商品で、価格は360円です。2026年10月26日より店頭にて発売されます。",
     "priceTaxIn": 396,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/meiaistore/cabinet/14084881/2.jpg?_ex=400x400",
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13131151/4570117926471a.jpg?_ex=400x400"
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/niki/cabinet/ftp18/4570117926471.jpg?_ex=400x400",
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13131151/4570117926471a.jpg?_ex=400x400",
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFX/JV6/HMT/0MD/741e901eaad3b505bc48cd388325c1af.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-1000253253",
@@ -867,7 +866,7 @@
     "releaseKind": "ship",
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 13000,
-    "enrichedAt": 1794614911822,
+    "enrichedAt": 1797206957079,
     "description": "バンダイのキャンディ事業部が手がける食玩シリーズ「ポケモンスケールワールド」から、シンオウ地方のディアルガが登場します。本商品はお菓子を同梱したフィギュア付き食玩で、人とポケモンが暮らす世界を立体で表現するシリーズの一つとして展開されています。価格は13000円で、プレミアムバンダイなどの通販限定での取り扱いとなり、店頭には並びません。発送は2026年10月を予定しています。",
     "priceTaxIn": 14300
   },
@@ -881,7 +880,7 @@
     "releaseKind": "ship",
     "collectedAt": "2026-10-13T10:30:10.345Z",
     "price": 2500,
-    "enrichedAt": 1794614911822,
+    "enrichedAt": 1797206957079,
     "description": "バンダイのキャンディ事業部が手がける食玩「SDガンダム ジージェネレーション エターナル スナック」シリーズから、01と02に登場するシールをまとめて収納できるシールバインダーが登場します。プレミアムバンダイ限定での販売となり、通常の店頭には並ばず通販でのみ購入可能な商品です。価格は2500円で、2026年10月の発送が予定されています。シールを種類ごとに整理して楽しめるアイテムとして展開されます。",
     "priceTaxIn": 2750
   },
@@ -914,14 +913,16 @@
     "releaseKind": "sale",
     "collectedAt": "2026-10-14T01:50:44.990Z",
     "price": null,
-    "enrichedAt": 1794614913101,
+    "enrichedAt": 1797206961090,
     "description": "クレヨンしんちゃんでおなじみのお菓子「チョコビ」に、期間限定のいちご味が加わった食玩です。練乳をきかせた甘酸っぱいいちご味で仕上げられ、サクサクとした食感も楽しめます。おまけには「ラブ・チョコビ！」をテーマにしたシールが付属しており、集める楽しさもあります。バンダイのキャンディ事業部が手がけるこの商品は、2026年11月2日より店頭で販売される予定です。",
     "cleanImageCheckedAt": "2026-11-18",
     "cleanImageCands": [
       "30bb6669",
       "b4ed7f9e"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_gold/poipoimarket/images/202611/t04549660885931.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_gold/poipoimarket/images/202611/t04549660885931.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_gold/poipoimarket/images/202611/t04549660885931.jpg?_ex=400x400",
+    "rakutenCount": 2
   },
   {
     "id": "shokugan-4549660884903261",
@@ -934,8 +935,8 @@
     "collectedAt": "2026-10-14T01:50:44.991Z",
     "price": null,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/okagesama-market/cabinet/06206077/06232411/imgrc0085608516.jpg?_ex=400x400",
-    "rakutenCount": 30,
-    "enrichedAt": 1794614916996,
+    "rakutenCount": 37,
+    "enrichedAt": 1797206965003,
     "description": "バンダイが手がけるロングセラー菓子「チョコビ」が、パッケージとシールのデザインを一新して登場する食玩です。サクサクとした食感のチョコレート味本体に加え、「ラブ・チョコビ！」をテーマにしたシールが1枚おまけとして封入されており、全20種のうちどれが入っているかは開けてからのお楽しみです。店頭での販売が予定されており、発売日は2026年11月2日です。",
     "cleanImageCheckedAt": "2026-10-14",
     "cleanImageCands": [
@@ -1157,7 +1158,7 @@
     "priceTaxIn": 257,
     "enrichedAt": 1796256498444,
     "description": "バンダイのキャンディ事業部から登場する食玩「ちいかわ キャラパキ charapaki my rich～あまおう苺～」は、あまおう苺の甘酸っぱさを生かしたパフ入りチョコレートとホワイトチョコレートを組み合わせた一品です。ちいかわたちの表情を活かした顔デザインに加え、全身を描いたデザインも用意されており、見た目の違いも楽しめます。価格は238円で、2026年11月9日に発売予定です。",
-    "cleanImageCheckedAt": "2026-12-07",
+    "cleanImageCheckedAt": "2026-12-14",
     "cleanImageCands": [],
     "cleanImageMisses": 1
   },
@@ -1562,7 +1563,7 @@
     "priceTaxIn": 76,
     "enrichedAt": 1796256507754,
     "description": "バンダイのキャンディ事業部が手がける人気シリーズ「魚ギョッと釣りグミ」から、難易度MAXシリーズの第3弾となる食玩「魚ギョッと釣りグミ レベルMAX 絶氷領域ver.」が登場します。ドクロマークで示された激ムズポイントに挑み、見事釣り上げられるかを試す遊び心ある内容で、集中力や運試しを楽しめる一品です。価格は70円で、2026年11月23日より店頭で販売が始まります。",
-    "cleanImageCheckedAt": "2026-12-07",
+    "cleanImageCheckedAt": "2026-12-14",
     "cleanImageCands": []
   },
   {
@@ -1785,10 +1786,8 @@
     "priceTaxIn": 227,
     "enrichedAt": 1796256511719,
     "description": "サンリオのキャラクターたちが小粒のグミになった食玩が、バンダイのキャンディ事業部から登場します。「サンリオキャラクターズ ぷぎゅみ」は25種類のキャラクターがラインナップされ、りんご味、グレープ味、ソーダ味、マスカット味の4種のグミを楽しめます。シークレットキャラクターが含まれていることもあり、開けるまで何が出るか分からない楽しみも用意されています。価格は210円で、2026年11月30日に店頭で発売される予定です。",
-    "cleanImageCheckedAt": "2026-12-07",
-    "cleanImageCands": [
-      "3265f969"
-    ],
+    "cleanImageCheckedAt": "2026-12-14",
+    "cleanImageCands": [],
     "cleanImageMisses": 2,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aoi-depart/cabinet/330zak7/330zak788m.jpg?_ex=400x400",
     "rakutenCount": 3
