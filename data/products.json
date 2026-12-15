@@ -1,5 +1,73 @@
 [
   {
+    "id": "gundam-hololive-production-2-796052f4",
+    "name": "GUNDAM × hololive production カプセルラバーマスコット2",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 6,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262023_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770129472000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-15T16:25:00.124Z",
+    "officialDescription": "ガンダム×ホロライブプロダクションのコラボガシャポンが登場！ラバーマスコット2弾は「パイロットスーツ」のイラストをもとにした、ガシャポンオリジナルデフォルメをラインナップ！",
+    "ageRating": "15才以上"
+  },
+  {
+    "id": "fig-rowdy-shogun-part1-11f6a8a7",
+    "name": "肩ズンFig. ROWDY SHOGUN　Part.1",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 6,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908637_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908637_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908637",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-15T16:25:00.126Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が特徴的な「肩ズンFig.」シリーズに、BATTLE OF TOKYOの「ROWDY SHOGUN」が仲間入り。今作のPart.1以降、連月で展開され、シリーズを合わせると「ROWDY SHOGUN」の16人全員がそろいます。本体サイズは約4.9cm。ラインナップは「HADES&ne;LIKIYA」「GOEMON&ne;陣」「MI-YA&ne;神谷健太」「LUCAS&ne;吉野北人」「GUSK&ne;与那嶺瑠唯」「MARDUK&ne;山本彰吾」の全6種。",
+    "size": "約4.9cm",
+    "lineup": [
+      "HADES&ne;LIKIYA",
+      "GOEMON&ne;陣",
+      "MI-YA&ne;神谷健太",
+      "LUCAS&ne;吉野北人",
+      "GUSK&ne;与那嶺瑠唯",
+      "MARDUK&ne;山本彰吾"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-15",
+    "rakutenThumbCands": [
+      "d0d80736"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/fig-rowdy-shogun-part1-11f6a8a7.webp"
+  },
+  {
     "id": "regloss--79a66440",
     "name": "ReGLOSS おなまえぷっくりラバーマスコット",
     "brand": "その他",
@@ -92,7 +160,7 @@
       "黒尾 鉄朗",
       "孤爪 研磨"
     ],
-    "description": "人気バレーボール漫画を題材にしたハイキュー!!のカプセルトイとして、ぬいっちマスコット キーホルダーがタカラトミーアーツから登場しています。1回400円で、全4種がラインナップされており、現在発売中です。",
+    "description": "高校バレーボールを題材にした人気作品「ハイキュー!!」から、ぬいっちマスコット キーホルダーがカプセルトイに登場しています。タカラトミーアーツが手がけるこのシリーズは全4種で展開されており、1回の価格は400円です。現在発売中となっています。",
     "rakutenThumbChecked": true,
     "rakutenThumbCheckedAt": "2026-12-15",
     "rakutenThumbCands": [
