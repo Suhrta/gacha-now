@@ -4101,7 +4101,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第2週",
     "brand": "その他",
-    "types": 7
+    "types": null
   },
   {
     "title": "ハリー・ポッター めじるしアクセサリー＋4",
@@ -5686,6 +5686,30 @@
     "releaseWeek": "2026年12月 第3週",
     "brand": "刃牙",
     "types": 10
+  },
+  {
+    "title": "ReGLOSS おなまえぷっくりラバーマスコット",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770139976000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_12.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 第3週",
+    "brand": "その他",
+    "types": 5
   },
   {
     "title": "【フラットガシャポン】モンチッチ デザインタオル",
@@ -8310,6 +8334,19 @@
     "releaseWeek": "2026年12月 14日週",
     "brand": "その他",
     "types": 7
+  },
+  {
+    "title": "うさぎのモフィ フロッキーマスコットチャーム",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911262",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911262_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911262_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "その他",
+    "types": 5
   },
   {
     "title": "もちにまる　そのよん",

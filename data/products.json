@@ -1,5 +1,72 @@
 [
   {
+    "id": "regloss--79a66440",
+    "name": "ReGLOSS おなまえぷっくりラバーマスコット",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262011_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770139976000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-15T09:08:49.240Z",
+    "officialDescription": "推しタレントアピールができちゃう、名前デザインのぷっくり仕様ラバーマスコットが登場！",
+    "ageRating": "15才以上"
+  },
+  {
+    "id": "gacha-7c8eb888",
+    "name": "うさぎのモフィ フロッキーマスコットチャーム",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911262_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911262_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911262",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-15T09:08:49.241Z",
+    "officialDescription": "『うさぎのモフィ』が、ふわふわフロッキー加工のマスコットチャームになりました。小さめサイズで、持ち物をはじめ、いろいろなところにつけて楽しめます。本体サイズは約2.8cm。ラインナップは「モフィ①」「モフィ②」「ケリー」「モグ」「ソラ」の全5種。",
+    "size": "約2.8cm",
+    "lineup": [
+      "モフィ①",
+      "モフィ②",
+      "ケリー",
+      "モグ",
+      "ソラ"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2026-12-15",
+    "rakutenThumbCands": [
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-7c8eb888.webp"
+  },
+  {
     "id": "gacha-461ceb85",
     "name": "ハイキュー!! ぬいっちマスコット キーホルダー",
     "brand": "ハイキュー",
@@ -25,7 +92,7 @@
       "黒尾 鉄朗",
       "孤爪 研磨"
     ],
-    "description": "バレーボールを題材にした人気作品ハイキューのキャラクターをモチーフにした、ぬいっちマスコット キーホルダーがカプセルトイに登場しています。タカラトミーアーツから発売中で、全4種のラインナップが用意されており、価格は1回400円です。",
+    "description": "人気バレーボール漫画を題材にしたハイキュー!!のカプセルトイとして、ぬいっちマスコット キーホルダーがタカラトミーアーツから登場しています。1回400円で、全4種がラインナップされており、現在発売中です。",
     "rakutenThumbChecked": true,
     "rakutenThumbCheckedAt": "2026-12-15",
     "rakutenThumbCands": [
@@ -24152,8 +24219,11 @@
     ],
     "thumb": "https://gachaimg.com/thumb/tokyo-mercapital-crisis--025a307d.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-08",
-    "rakutenThumbCands": []
+    "rakutenThumbCheckedAt": "2026-12-15",
+    "rakutenThumbCands": [
+      "c9c9f667"
+    ],
+    "rakutenThumbMisses": 1
   },
   {
     "id": "-second-edition-7f28d3e3",
@@ -25380,7 +25450,7 @@
     "description": "人気刑事ドラマ「踊る大捜査線」をモチーフにしたラバー製の目印チャームが、タカラトミーアーツからガチャガチャに登場しました。『踊る大捜査線N.E.W.』めじるしガチャマスコットの名の通り、バッグの持ち手などに付けて自分の目印にできるタイプのシリーズで、全6種がラインナップされています。価格は1回400円で、現在発売中です。",
     "thumb": "https://gachaimg.com/thumb/new--49398282.webp",
     "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-12-08",
+    "rakutenThumbCheckedAt": "2026-12-15",
     "rakutenThumbCands": [],
     "rakutenThumbMisses": 1
   },
@@ -25471,234 +25541,5 @@
     "officialDescription": "ホロライブのガシャポン新商品「ホロライブ ガシャポンパレット」シリーズが始動！第1弾は「フェアリー」をテーマに、妖精になった姿がかわいい小さなスイングマスコットが登場です！「ホロライブ ガシャポンパレット」とは？毎回違ったコンセプトを、パレットのようにカラフルにタレントさんたちが彩って完成するホロライブの新しいガシャポン商品シリーズです。",
     "ageRating": "15才以上",
     "description": "バンダイのマスコットシリーズ「スイング」から、ホロライブをテーマにした「ガシャポンパレット フェアリースイング2」がカプセルトイに登場しました。ぶら下げると揺れる動きが楽しめるスイングシリーズの一つで、1回500円、全5種というラインナップです。現在発売中です。"
-  },
-  {
-    "id": "gacha-35835823",
-    "name": "モンスターズ・インク アイテムコレクション2",
-    "brand": "ディズニー",
-    "brandSlug": "disney",
-    "price": 400,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#CE93D8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904332_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904332_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904332",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "ディズニー＆ピクサー映画『モンスターズ・インク』に登場した印象的なアイテムを、手のひらサイズで忠実に再現したコレクションシリーズの第2弾です。人気の「エネルギータンク」のビッグサイズバージョンに加え、ファン待望の「リトル・マイキー」もセレクトされています。本体サイズは約4.5〜6.5cm。ラインナップは「リトル・マイキー／マイクの社員証」「サリーのファイル」「エネルギータンク／ランドールの社員証」「雑誌」「ヘルメット／サリーの社員証 」の全5種。",
-    "size": "約4.5〜6.5cm",
-    "lineup": [
-      "リトル・マイキー／マイクの社員証",
-      "サリーのファイル",
-      "エネルギータンク／ランドールの社員証",
-      "雑誌",
-      "ヘルメット／サリーの社員証"
-    ],
-    "description": "世界中で親しまれるディズニー作品「モンスターズ・インク」をモチーフにしたカプセルトイが登場しました。タカラトミーアーツから発売中の「モンスターズ・インク アイテムコレクション2」は全5種のラインナップで、1回400円で楽しめます。ガチャガチャとして店頭や専門店で販売されているので、気になる方は取り扱い店舗を探してみてください。",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/gacha-samurai/cabinet/48/imgrc0105677184.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/gacha-35835823.webp"
-  },
-  {
-    "id": "miffy--0da9c041",
-    "name": "miffy もふもふポーシェット",
-    "brand": "ミッフィー",
-    "brandSlug": "miffy",
-    "price": 500,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#99e5b5",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907036_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907036_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907036",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "両側のタグに紐をつけると、ポーチからポシェットに早変わりする「もふもふポーシェット」シリーズに『miffy』が仲間入り。ふわもこ生地と刺繡がとってもキュート！本体サイズは約11.5&times;9.5cm。ラインナップは「ミッフィー」「ダーン」「おばけミッフィー」「スナッフィー」「ライオン」の全5種。",
-    "lineup": [
-      "ミッフィー",
-      "ダーン",
-      "おばけミッフィー",
-      "スナッフィー",
-      "ライオン"
-    ],
-    "description": "世界的に人気の絵本キャラクター、ミッフィーをモチーフにしたカプセルトイ「miffy もふもふポーシェット」がタカラトミーアーツより登場しています。価格は1回500円で、全5種のラインナップが展開中です。現在発売中で、店頭のガチャガチャ機で購入できます。",
-    "thumb": "https://gachaimg.com/thumb/miffy--0da9c041.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060708/g-5lbp0019jd-002.jpg?_ex=400x400"
-  },
-  {
-    "id": "gacha-7c3af99f",
-    "name": "あんもにゃいと2",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 200,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906923_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906923_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906923",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "アンモナイトの化石のように、全身を丸くして眠る猫の姿をイメージしたフィギュア「あんもにゃいと」の第2弾。フロッキー加工が施されていて、毛並み感もリアルに再現されています。眠っている姿は2タイプ。「黒のハチワレ」にはハート型の模様が！　本体サイズは約4.5cm。ラインナップは「白猫」「グレー」「黒のハチワレ」「黒猫」「茶猫」「三毛猫」の全6種。",
-    "size": "約4.5cm",
-    "lineup": [
-      "白猫",
-      "グレー",
-      "黒のハチワレ",
-      "黒猫",
-      "茶猫",
-      "三毛猫"
-    ],
-    "thumb": "https://gachaimg.com/thumb/gacha-7c3af99f.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/050602/g-5lby0019i5-002.jpg?_ex=400x400"
-  },
-  {
-    "id": "gacha-1c39eacb",
-    "name": "カプセルプラレール きかんしゃトーマス ふしぎないわのボルダー編",
-    "brand": "トミカ",
-    "brandSlug": "tomica",
-    "price": 300,
-    "types": 13,
-    "releaseWeek": "発売中",
-    "color": "#e599a8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910838_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910838_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910838",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "「いわのボルダー」をテーマにした「カプセルプラレール きかんしゃトーマス」。岩場で働く特殊車両もセレクトされており、迫力満点の「ボルダー」は「岩山トンネル」の上にセットできます。本体サイズは本体：約3〜7.5cm。ラインナップは「トーマス（連結パーツ付）＋直線レール」「パーシー（連結パーツ付）＋直線レール」「レニアス（連結パーツ付）＋曲線レール」「ラスティ（ゼンマイ車）」「スカーロイ（ゼンマイ車）」「サンバー」「ボルダー」「顔付き貨車A＋直線レール」「顔付き貨車B＋曲線レール」「岩山トンネル」「鉄橋」「まがレール」「レールセット（直線レール&times;3＋曲線レール&times;3）」の全13種。",
-    "description": "タカラトミーアーツより、トミカのカプセルトイとしてカプセルプラレール きかんしゃトーマス ふしぎないわのボルダー編が登場します。全13種のラインナップで、1回300円で楽しめるガチャガチャとして展開されます。発売時期は9月24日週が予定されています。",
-    "thumb": "https://gachaimg.com/thumb/gacha-1c39eacb.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-27",
-    "rakutenThumbCands": [
-      "05be37d0",
-      "4ce1069a",
-      "73c4f311",
-      "c65e8bef",
-      "eb2ff1a5",
-      "fd5e0c6e"
-    ],
-    "rakutenThumbMisses": 3
-  },
-  {
-    "id": "gacha-5daa505e",
-    "name": "モアナと伝説の海 ゆらゆらつながるマスコット",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904837_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904837_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904837",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "カニカンで上下に連結できるタカラトミーアーツオリジナルの「ゆらゆらつながるマスコット」シリーズに、ディズニー映画『モアナと伝説の海』が仲間入り。上下につなげると、劇中のアニメーションに登場するシーンが再現できます。本体サイズは約3.7〜6.6m。ラインナップは「モアナ」「マウイ」「プア」「カカモラ」の全4種。",
-    "lineup": [
-      "モアナ",
-      "マウイ",
-      "プア",
-      "カカモラ"
-    ],
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-13",
-    "rakutenThumbCands": [
-      "08254fe5",
-      "1880ebb9",
-      "1a41837c",
-      "21b202e8",
-      "acc280c3",
-      "e2b1e49b"
-    ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060102/g-5le30019ip-005.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/gacha-5daa505e.webp"
-  },
-  {
-    "id": "fig-5-55a0c6da",
-    "name": "肩ズンFig. アニメ『呪術廻戦』5周年",
-    "brand": "呪術廻戦",
-    "brandSlug": "jujutsu",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#7986CB",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905926_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905926_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905926",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿で人気の「肩ズンFig.」シリーズに、アニメ『呪術廻戦』が仲間入り。アニメ放送5周年を記念したアイテムで、キャラクターの個性に合わせた表情やポージングにも注目です。本体サイズは約4.8〜5.2cm。ラインナップは「乙骨 憂太（劇場版 呪術廻戦 0）」「狗巻 棘（劇場版 呪術廻戦 0）」「五条 悟（懐玉・玉折）」「夏油 傑（懐玉・玉折）」の全4種。",
-    "size": "約4.8〜5.2cm",
-    "lineup": [
-      "乙骨 憂太（劇場版 呪術廻戦 0）",
-      "狗巻 棘（劇場版 呪術廻戦 0）",
-      "五条 悟（懐玉・玉折）",
-      "夏油 傑（懐玉・玉折）"
-    ],
-    "description": "人気アニメ『呪術廻戦』の5周年を記念したカプセルトイで、キャラクターが肩に寄りかかる姿を立体化した「肩ズンFig.」シリーズの新作です。全4種がラインナップされており、1回400円で楽しめます。タカラトミーアーツから発売中で、店頭のガチャガチャ機で入手できます。",
-    "thumb": "https://gachaimg.com/thumb/fig-5-55a0c6da.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/13963911/imgrc0134905859.jpg?_ex=400x400"
-  },
-  {
-    "id": "gacha-19c2dc17",
-    "name": "ピクサーキャラクター ぷくちゃーむ",
-    "brand": "ディズニー",
-    "brandSlug": "disney",
-    "price": 400,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#CE93D8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909771_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909771_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909771",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-15T08:30:25.463Z",
-    "officialDescription": "ガチャの新シリーズ「ぷくちゃーむ」に、ピクサーキャラクターが大集合。ぷっくり透明なマスコットに、透明なシリコンバンドが付いたかわいいチャームです。かばんやポーチなどにつけられるので、一緒にお出かけもできます。本体サイズは約3.7〜4.5cm。ラインナップは「エイリアン」「レッサーパンダ メイ」「ロッツォ」「サリー」「マイク」の全5種。",
-    "size": "約3.7〜4.5cm",
-    "lineup": [
-      "エイリアン",
-      "レッサーパンダ メイ",
-      "ロッツォ",
-      "サリー",
-      "マイク"
-    ],
-    "description": "世界中で親しまれるディズニー・ピクサー作品のキャラクターたちをモチーフにしたカプセルトイ「ピクサーキャラクター ぷくちゃーむ」がタカラトミーアーツより登場しています。ガチャガチャ1回の価格は400円で、全5種の展開です。現在発売中となっています。",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/13963911/imgrc0134905856.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/gacha-19c2dc17.webp"
   }
 ]
