@@ -93,7 +93,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第1週",
     "brand": "その他",
-    "types": null
+    "types": 4
   },
   {
     "title": "MINECRAFT ぬいぐるみマスコット",
@@ -7993,6 +7993,19 @@
     "price": 400,
     "releaseWeek": "2026年12月 7日週",
     "brand": "ポケモン",
+    "types": 4
+  },
+  {
+    "title": "肩ズンFig. 新こちら葛飾区亀有公園前派出所",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905087",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905087_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905087_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 7日週",
+    "brand": "その他",
     "types": 4
   },
   {
