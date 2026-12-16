@@ -414,8 +414,9 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               ];
               return (
                 <dl className="grid grid-cols-2 gap-px m-0 mb-3 rounded-lg overflow-hidden" style={{ background: "#EFE6DA", border: "1px solid #EFE6DA" }}>
-                  {facts.map((r) => (
-                    <div key={r.l} className="px-2.5 py-1.5" style={{ background: "#FFFFFF" }}>
+                  {/* 項目が奇数のときは最後を2列ぶんに広げて、空きマスを作らない */}
+                  {facts.map((r, i) => (
+                    <div key={r.l} className={`px-2.5 py-1.5 ${facts.length % 2 === 1 && i === facts.length - 1 ? "col-span-2" : ""}`} style={{ background: "#FFFFFF" }}>
                       <dt className="font-sans text-[10px] md:text-[11px] text-brand-sub">{r.l}</dt>
                       <dd className="m-0 font-sans text-[13px] md:text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
                     </div>
