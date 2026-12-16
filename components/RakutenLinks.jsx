@@ -1,24 +1,30 @@
 "use client";
 import { rakutenSearchUrl, amazonSearchUrl, amazonQuery } from "../lib/affiliate";
+import { getStatus } from "../lib/product-status";
 
 /**
- * 商品ページの「楽天で確実に買う/予約する」導線。
- * links は data/rakuten-links.json の当該商品エントリ:
- *   { compset?: {q,count}, preorder?: {q,count} }
- * 採用クエリはビルド時に楽天APIで実在検証済み（0件・無関係リンクを出さない）。
+ * 商品ページの「通販で探す」欄。購入導線はここ1か所にまとめる。
  *
- * - アフィリエイトIDは rakutenSearchUrl（lib/affiliate.js）で一元付与
- * - PR表記（景表法対応）をボタン群に併記
- * - クリックを GA4 の affiliate_click イベントで計測（intent別に効果検証可能）
+ * 2026-12-17: 以前は上のレシートに「楽天で在庫を見る／Amazon」、その下の別枠に
+ * 「全種コンプセットを探す／Amazonでコンプセットを探す」と、目的の違う大きなボタンが
+ * 説明なしに4つ縦に並んでいた。競合（gacha-island）の「目的別」の並べ方にならい、
+ *   1個だけ探す / 全種セットで探す / 予約を探す
+ * を行ごとに分け、各行で楽天とAmazonを横に並べる。
+ *
+ * links は data/rakuten-links.json の当該商品エントリ（無い商品もある）:
+ *   { compset?: {q,count}, preorder?: {q,count} }
+ * compset・preorder のクエリはビルド時に楽天APIで実在を確認済み（0件・無関係のリンクを出さない）。
+ *
+ * 計測: GA4 affiliate_click。link_intent と楽天の計測IDは以前と同じ値を使う
+ * （1個だけ = receipt_page、セット = compset/item_compset、予約 = preorder/item_preorder）。
+ * 変更前後のクリック率をそのまま比べられるようにするため。
  */
 export default function RakutenLinks({ product, links }) {
-  if (!links || (!links.compset && !links.preorder)) return null;
-
-  const track = (intent, query, affiliate = "rakuten") => {
+  const track = (affiliate, intent, query) => {
     if (typeof window === "undefined" || typeof window.gtag !== "function") return;
     window.gtag("event", "affiliate_click", {
       affiliate,
-      link_intent: intent, // "compset" | "preorder"
+      link_intent: intent,
       item_id: product.id,
       item_name: product.name,
       item_brand: product.brand,
@@ -28,16 +34,46 @@ export default function RakutenLinks({ product, links }) {
     });
   };
 
-  const typesLabel = product.types ? `全${product.types}種` : "全種";
-  const amazonCompsetQuery = amazonQuery(product.name, product.brand, "compset");
+  const compset = links && links.compset;
+  // 予約は発売前の商品だけ（発売後に「予約」を出すと誤解を招く）
+  const preorder = links && links.preorder && getStatus(product) === "upcoming" ? links.preorder : null;
+
+  const singleAmazonQ = amazonQuery(product.name, product.brand);
+  const compsetAmazonQ = amazonQuery(product.name, product.brand, "compset");
+
+  const rows = [
+    {
+      key: "single",
+      label: "1個だけ探す",
+      note: "推しのキャラだけ欲しいとき",
+      rakuten: { href: rakutenSearchUrl(product.name, "receipt_page"), intent: "receipt_page", q: product.name },
+      amazon: singleAmazonQ && amazonSearchUrl(singleAmazonQ) ? { href: amazonSearchUrl(singleAmazonQ), intent: "receipt_page", q: singleAmazonQ } : null,
+    },
+    compset && {
+      key: "compset",
+      label: `${product.types ? `全${product.types}種` : "全種"}セットで探す`,
+      note: "ダブりなく一度にそろえたいとき",
+      rakuten: { href: rakutenSearchUrl(compset.q, "item_compset"), intent: "compset", q: compset.q },
+      // 楽天用クエリは「コンプ」等の楽天語彙を含み Amazon ではほぼ0件になるので、商品名から組み直す
+      amazon: compsetAmazonQ && amazonSearchUrl(compsetAmazonQ) ? { href: amazonSearchUrl(compsetAmazonQ), intent: "compset", q: compsetAmazonQ } : null,
+    },
+    preorder && {
+      key: "preorder",
+      label: "予約を探す",
+      note: "発売前に確保したいとき",
+      rakuten: { href: rakutenSearchUrl(preorder.q, "item_preorder"), intent: "preorder", q: preorder.q },
+      amazon: null,
+    },
+  ].filter(Boolean);
+
+  // 全種そろえたときの目安（1回の価格 × 種類数）。ガチャは何回で揃うか分からないので「約」
+  const fullCost = product.price && product.types > 1 ? product.price * product.types : null;
 
   return (
-    <section className="px-4 mt-6 mb-2 max-w-2xl mx-auto w-full">
-      <div className="rounded-xl border border-cream-border bg-white p-4">
-        <div className="flex items-center justify-between mb-1">
-          <h2 className="text-sm md:text-base font-bold text-brand-text">
-            🛍️ 楽天で確実に手に入れる
-          </h2>
+    <section id="buy" className="px-4 mt-4 mb-2 max-w-2xl mx-auto w-full">
+      <div className="rounded-xl border border-cream-border bg-white px-4 pt-3.5 pb-3">
+        <div className="flex items-center justify-between">
+          <h2 className="m-0 text-base font-bold text-brand-text">通販で探す</h2>
           <span
             className="text-[9px] leading-none px-1.5 py-0.5 rounded border border-cream-border text-brand-sub"
             aria-label="広告・プロモーション"
@@ -46,69 +82,49 @@ export default function RakutenLinks({ product, links }) {
             PR
           </span>
         </div>
-        <p className="text-[10px] md:text-xs text-brand-sub mb-3 leading-relaxed">
-          ダブりを避けて{typesLabel}まとめて揃えたい方・発売前に確保したい方向けの通販リンクです。
-        </p>
-
-        {/* コンプセット（ダブり回避・全種まとめ買い） */}
-        {links.compset && (
-          <a
-            href={rakutenSearchUrl(links.compset.q, "item_compset")}
-            target="_blank"
-            rel="nofollow sponsored noopener"
-            onClick={() => track("compset", links.compset.q)}
-            className="block w-full py-3 md:py-3.5 rounded-lg font-sans text-[13px] md:text-base font-bold text-white text-center no-underline"
-            style={{
-              // レシートの購入ボタンと同じフラットな塗りにそろえる（2026-12-17）
-              background: "#D60000",
-            }}
-          >
-            🎁 {typesLabel}コンプセットを探す
-            <span className="block font-normal text-[10px] md:text-xs opacity-90 mt-0.5">
-              ダブりなく一度で揃える
-            </span>
-          </a>
+        {fullCost && (
+          <p className="m-0 mt-1 text-xs text-brand-sub">
+            全{product.types}種そろえると <span className="font-bold text-brand-text">約{fullCost.toLocaleString()}円</span>（1回{product.price}円）
+          </p>
         )}
 
-        {/* Amazon（AMAZON_ASSOCIATE_TAG 設定後に自動表示）
-            楽天用クエリ（links.compset.q）は「コンプ」等の楽天語彙を含みAmazonでは
-            ほぼ0件になるため、商品名から別途組み立てる */}
-        {links.compset && amazonSearchUrl(amazonCompsetQuery) && (
-          <a
-            href={amazonSearchUrl(amazonCompsetQuery)}
-            target="_blank"
-            rel="nofollow sponsored noopener"
-            onClick={() => track("compset", amazonCompsetQuery, "amazon")}
-            className="block w-full py-3 md:py-3.5 mt-2 rounded-lg font-sans text-[13px] md:text-base font-bold text-center no-underline"
-            style={{
-              background: "#FFA41C",
-              color: "#2E1A00",
-            }}
-          >
-            📦 Amazonでコンプセットを探す
-          </a>
-        )}
+        <div className="mt-2">
+          {rows.map((r) => (
+            <div key={r.key} className="py-2.5" style={{ borderTop: "1px solid #EEE7DD" }}>
+              <div className="flex items-baseline gap-2 mb-1.5">
+                <span className="text-[13px] font-bold text-brand-text">{r.label}</span>
+                <span className="text-[11px] text-brand-sub">{r.note}</span>
+              </div>
+              <div className="flex gap-2">
+                <a
+                  href={r.rakuten.href}
+                  target="_blank"
+                  rel="nofollow sponsored noopener"
+                  onClick={() => track("rakuten", r.rakuten.intent, r.rakuten.q)}
+                  className="flex-1 block py-2.5 rounded-lg text-[13px] font-bold text-white text-center no-underline"
+                  style={{ background: "#D60000" }}
+                >
+                  楽天市場
+                </a>
+                {r.amazon && (
+                  <a
+                    href={r.amazon.href}
+                    target="_blank"
+                    rel="nofollow sponsored noopener"
+                    onClick={() => track("amazon", r.amazon.intent, r.amazon.q)}
+                    className="flex-1 block py-2.5 rounded-lg text-[13px] font-bold text-center no-underline"
+                    style={{ background: "#FFA41C", color: "#2E1A00" }}
+                  >
+                    Amazon
+                  </a>
+                )}
+              </div>
+            </div>
+          ))}
+        </div>
 
-        {/* 予約（発売前のみ・検証で在庫確認済み） */}
-        {links.preorder && (
-          <a
-            href={rakutenSearchUrl(links.preorder.q, "item_preorder")}
-            target="_blank"
-            rel="nofollow sponsored noopener"
-            onClick={() => track("preorder", links.preorder.q)}
-            className="block w-full py-2.5 md:py-3 mt-2 rounded-lg font-sans text-[12px] md:text-sm font-bold text-center no-underline border-2"
-            style={{
-              background: "#FFFFFF",
-              borderColor: "#BF0000",
-              color: "#BF0000",
-            }}
-          >
-            📅 予約・発売前をチェック
-          </a>
-        )}
-
-        <p className="text-[9px] md:text-[10px] text-brand-sub mt-3 leading-relaxed">
-          ※本リンクは楽天アフィリエイトプログラム・Amazonアソシエイトプログラムを利用しています。リンク先での購入で当サイトに収益が発生する場合があります。価格・在庫・発売状況は各ストアのページをご確認ください。
+        <p className="m-0 mt-1 text-[10px] text-brand-sub leading-relaxed">
+          ※楽天アフィリエイト・Amazonアソシエイトを利用しています。価格・在庫・発売状況は各ストアのページでご確認ください。
         </p>
       </div>
     </section>

@@ -131,6 +131,17 @@ export default function ItemPage({ params }) {
     });
   });
   const relatedItems = related.slice(0, 6);
+  // 関連ガチャの見出しに出す作品名。ブランドが分類不能なら最初のキャラ名、それも無ければ出さない
+  const GENERIC_BRANDS = ["その他", "New", "キャラクター"];
+  const ipName = !GENERIC_BRANDS.includes(product.brand) ? product.brand : (characters[0] && characters[0].name) || null;
+  // 関連は同じ作品の商品が並ぶので、名前の頭の作品名を省いて違う部分を見せる（2026-12-17）。
+  // 例: 「ハイキュー!! みあげてすたぁマスコット…」が4つ並び、学校名などの違いが切れて見えなかった。
+  const escapeRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const shortName = (name) => {
+    if (!ipName) return name;
+    const rest = name.replace(new RegExp(`^\\s*${escapeRe(ipName)}[\\s　]*`), "");
+    return rest.length >= 4 ? rest : name;
+  };
   // 薄い商品ページには広告を出さない。generateMetadata で noindex にしている
   // のと同じ判定で、[[adsense-recovery]] の「有用性の低いコンテンツ」を
   // 広告付きで晒し続けないため（noindexでも人と審査担当者は到達できる）
@@ -166,26 +177,29 @@ export default function ItemPage({ params }) {
       {relatedItems.length > 0 && (
         <section className="px-4 mt-8 max-w-2xl mx-auto w-full">
           <h2 className="text-lg font-bold text-brand-text mb-3 border-l-4 border-brand-accent pl-3">
-            関連するガチャ
+            {ipName ? `${ipName}のほかのガチャ` : "関連するガチャ"}
           </h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
             {relatedItems.map((p) => (
               <Link
                 key={p.id}
                 href={`/item/${p.id}`}
-                className="block p-3 bg-white rounded-lg border border-cream-border no-underline hover:border-brand-accent transition-colors"
+                className="block bg-white rounded-xl overflow-hidden no-underline transition-transform active:scale-[0.98]"
+                style={{ border: "1px solid #E9E2D8", borderTop: `4px solid ${p.color || "#E8756D"}`, boxShadow: "0 2px 8px rgba(74,55,40,0.07)" }}
               >
                 {p.img && (
                   <ProductThumb
                     product={p}
-                    className="w-full aspect-square object-cover rounded-md bg-cream-dark"
+                    className="w-full aspect-square object-cover bg-cream-dark"
                   />
                 )}
-                <div className="text-xs font-bold text-brand-text leading-snug mt-2 line-clamp-2">
-                  <ProductName name={p.name} />
-                </div>
-                <div className="text-[10px] text-brand-sub mt-1">
-                  ¥{p.price}{p.types ? `・全${p.types}種` : ""}
+                <div className="px-2.5 pt-2 pb-2.5">
+                  <div className="text-[13px] font-bold text-brand-text leading-snug line-clamp-2" style={{ minHeight: "2.75em" }}>
+                    {shortName(p.name)}
+                  </div>
+                  <div className="text-[11px] text-brand-sub mt-1">
+                    {p.releaseWeek || "発売日未定"} ・ ¥{p.price}{p.types ? ` / 全${p.types}種` : ""}
+                  </div>
                 </div>
               </Link>
             ))}
@@ -193,16 +207,8 @@ export default function ItemPage({ params }) {
         </section>
       )}
 
-      <div className="px-4 max-w-2xl mx-auto w-full">
-        <NewArrivalsSection
-          excludeIds={[product.id, ...relatedItems.map((p) => p.id)]}
-          limit={4}
-          className="mt-8"
-          gridClass="grid-cols-2 md:grid-cols-4"
-        />
-      </div>
-
-      <section className="px-4 mt-6 mb-10 max-w-2xl mx-auto w-full">
+      {/* 一覧へのリンク。以前は新着ガチャのさらに下（最下部）にあり見られていなかったので、関連ガチャの直下へ */}
+      <section className="px-4 mt-4 max-w-2xl mx-auto w-full">
         <div className="flex flex-wrap gap-2">
           <Link
             href={`/brand/${product.brandSlug}`}
@@ -238,6 +244,16 @@ export default function ItemPage({ params }) {
           )}
         </div>
       </section>
+
+      <div className="px-4 max-w-2xl mx-auto w-full">
+        <NewArrivalsSection
+          excludeIds={[product.id, ...relatedItems.map((p) => p.id)]}
+          limit={4}
+          className="mt-8 mb-10"
+          gridClass="grid-cols-2 md:grid-cols-4"
+        />
+      </div>
+
 
       {showAds && (
         <div className="px-4 mb-10 max-w-2xl mx-auto w-full">

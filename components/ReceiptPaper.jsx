@@ -353,12 +353,15 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
     </button>
   );
 
+  // 商品ページでは商品名を h1 にする（2026-12-17 まで商品ページに h1 が無かった）
+  const NameTag = isPage ? "h1" : "div";
+
   // モバイル: タイトル横に✕（縦スペース節約）
   const nameRowMobile = (
-    <div className="flex items-start gap-2 mb-1.5">
-      <div className="flex-1 font-sans text-[15px] font-bold text-brand-text leading-snug" style={clampStyle}>
+    <div className={`flex items-start gap-2 ${isPage ? "mb-3" : "mb-1.5"}`}>
+      <NameTag className={`m-0 flex-1 font-sans font-bold text-brand-text leading-snug ${isPage ? "text-lg" : "text-[15px]"}`} style={clampStyle}>
         <ProductName name={product.name} />
-      </div>
+      </NameTag>
       {closeBtn}
     </div>
   );
@@ -367,18 +370,21 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   const nameRowDesktop = (
     <div className="mb-2">
       {closeBtn && <div className="flex justify-end">{closeBtn}</div>}
-      <div
-        className={`font-sans text-base font-bold text-brand-text leading-snug ${onClose ? "mt-1" : ""}`}
+      <NameTag
+        className={`m-0 font-sans font-bold text-brand-text leading-snug ${isPage ? "text-xl" : "text-base"} ${onClose ? "mt-1" : ""}`}
         style={clampStyle}
       >
         <ProductName name={product.name} />
-      </div>
+      </NameTag>
     </div>
   );
 
   const receiptContent = (
-    <div className="w-full flex flex-col min-h-0" style={paperStyle}>
-      <div className="w-full min-h-0 px-4 pt-3 pb-3 md:px-6 md:pt-4 md:pb-4" style={{ overflowY: "auto" }}>
+    // 商品ページ（isPage）は紙に見せず、白地の記事として並べる（2026-12-17）。
+    // ページの中にポップアップ用の紙を置くと二重の枠に見えていた。購入ボタンもページでは
+    // 下の通販欄（components/RakutenLinks.jsx）にまとめるので、下の購入バーは出さない。
+    <div className="w-full flex flex-col min-h-0" style={isPage ? undefined : paperStyle}>
+      <div className={`w-full min-h-0 ${isPage ? "" : "px-4 pt-3 pb-3 md:px-6 md:pt-4 md:pb-4"}`} style={isPage ? undefined : { overflowY: "auto" }}>
         {/* モバイル: 商品名を最上部に（CTAまでの視線距離を短縮） */}
         <div className="md:hidden">{nameRowMobile}</div>
 
@@ -505,7 +511,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
         </div>
       </div>
 
-      {/* 購入CTAバー（モーダルではスクロール位置によらず常時表示） */}
+      {/* 購入CTAバー（モーダルではスクロール位置によらず常時表示）。商品ページでは通販欄に任せる */}
+      {!isPage && (
       <div className="w-full shrink-0 px-4 pt-2.5 pb-3 md:px-6" style={{ borderTop: "1px solid #EEE7DD" }}>
         {compset && (
           <div className="font-sans text-[11px] md:text-xs text-center mb-1.5" style={{ color: "#B45309" }}>
@@ -534,6 +541,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
           )}
         </div>
       </div>
+      )}
 
     </div>
   );
@@ -541,7 +549,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   if (isPage) {
     // 商品ページでは下に続く通販枠・関連ガチャ（max-w-2xl px-4）と左右の端をそろえる
     return (
-      <div className="max-w-[480px] md:max-w-2xl mx-auto py-6 px-4 w-full flex flex-col items-center" style={{ filter: "drop-shadow(0 2px 10px rgba(74,55,40,0.10))" }}>
+      <div className="max-w-2xl mx-auto pt-3 pb-2 px-4 w-full">
         {receiptContent}
       </div>
     );
