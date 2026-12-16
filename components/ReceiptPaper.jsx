@@ -2,7 +2,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import NoImage from "./NoImage";
 import { rakutenSearchUrl, amazonSearchUrl, amazonQuery } from "../lib/affiliate";
-import { getStatus } from "../lib/product-status";
+import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product-status";
 import ProductName from "./ProductName";
 import ShareButtons from "./ShareButtons";
 import ExpandableText from "./ExpandableText";
@@ -328,7 +328,11 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
     setTimeout(onClose, 250);
   };
 
-  const shopUrl = getShopSearchUrl(product);
+  // 予約売り場から拾った商品は、gashapon.jp にまだ載っていない（店舗マップも公式ページも「見つかりません」）。
+  // 予約受付中のあいだは店舗検索を出さず、公式リンクは予約売り場へ向ける
+  const preorderOpen = isPreorderOpen(product);
+  const shopUrl = preorderOpen ? null : getShopSearchUrl(product);
+  const officialUrl = preorderOpen ? product.preorderUrl : product.sourceUrl;
   const images = product.images && product.images.length > 0
     ? product.images
     : (product.img ? [product.img] : []);
@@ -422,7 +426,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 対象年齢は出さない（ガチャはほぼ全部15才以上で、選ぶ材料にならない）。項目は2〜3個なので1行に並べる */}
             {(() => {
               const facts = [
-                { l: "発売", v: product.releaseWeek || "未定" },
+                { l: "発売", v: product.releaseWeek || "未定", sub: preorderOpen ? `予約は${preorderDeadlineLabel(product)}まで` : null },
                 { l: "価格", v: [product.price ? `¥${product.price}` : null, product.types ? `全${product.types}種` : null].filter(Boolean).join(" / ") || "—" },
                 ...(product.size ? [{ l: "サイズ", v: product.size }] : []),
               ];
@@ -432,6 +436,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                     <div key={r.l} className="py-1.5">
                       <dt className="font-sans text-[10px] md:text-[11px]" style={{ color: "#A39382" }}>{r.l}</dt>
                       <dd className="m-0 font-sans text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
+                      {r.sub && <dd className="m-0 font-sans text-[11px] font-bold" style={{ color: "#B45309" }}>{r.sub}</dd>}
                     </div>
                   ))}
                 </dl>
@@ -501,8 +506,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 </a>
               )}
               <ShareButtons product={product} placement={placement} variant="link" />
-              {product.sourceUrl && (
-                <a href={product.sourceUrl} target="_blank" rel="noopener noreferrer"
+              {officialUrl && (
+                <a href={officialUrl} target="_blank" rel="noopener noreferrer"
                   className="no-underline font-sans text-xs" style={{ color: "#9B8978" }}>
                   🔗 公式サイト
                 </a>

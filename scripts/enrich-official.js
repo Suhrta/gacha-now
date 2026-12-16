@@ -70,7 +70,19 @@ function main() {
 
   const remaining = products
     .filter((p) => p.sourceUrl && parserFor(p.sourceUrl))
-    .filter((p) => FORCE || !p.officialDescription);
+    .filter((p) => FORCE || !p.officialDescription)
+    // バンダイ予約売り場から拾った商品（preorderUrl あり）は、発売の前月になるまで gashapon.jp に載らない。
+    // 載る前に取りに行くと「見つかりませんでした」が返るだけで、1回60件の上限と gashapon.jp への
+    // アクセスを空費する（2026-12-17、約100件が対象）。発売が再来月以降のものは後回しにする。
+    .filter((p) => !p.preorderUrl || !isFarFuture(p));
+
+function isFarFuture(p) {
+  const m = (p.releaseWeek || "").match(/(\d{4})年\s*(\d{1,2})月/);
+  if (!m) return false;
+  const now = new Date();
+  const next = new Date(now.getFullYear(), now.getMonth() + 1, 1);
+  return Number(m[1]) * 100 + Number(m[2]) > next.getFullYear() * 100 + (next.getMonth() + 1);
+}
 
   // 1回の実行あたりの上限。未取得ぶんは日次実行で少しずつ回収する方針なので、
   // ここで必ず頭を打たせる（2026-08-07 の gashapon.jp ブロック事故の再発防止）。

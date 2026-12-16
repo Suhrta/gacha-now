@@ -1018,6 +1018,132 @@ async function collectFromPeanuts() {
 // ========================================
 // メイン実行
 // ========================================
+// バンダイの予約商品（ナムコパークス オンラインストアの「ガシャポン予約」売り場）。
+//
+// 2026-12-17: バンダイの新作は、発売の2〜6か月前にまずこの予約売り場にだけ出て、
+// ガシャポン公式（gashapon.jp）のスケジュールに載るのは発売が近づいてから。
+// collectFromBandai は gashapon.jp の前月〜来月しか見ないので、予約段階の商品を1件も拾えていなかった
+// （予約売り場の新しい順123件のうち101件が未掲載、めじるし系24件。HUNTER×HUNTER すわらせ隊 キメラアント編など）。
+//
+// 同じ商品があとで gashapon.jp に載ったとき二重にならないよう、sourceUrl は最初から
+// 「gashapon.jp の商品ページURL」にする（予約売り場の PRE_{JAN13} と gashapon.jp の jan_code={JAN13}000 は同じ番号）。
+// gashapon.jp に載ると update.js が同じキーとして名前・発売週・画像を上書きする。予約売り場のURLは preorderUrl に持つ。
+//
+// 画像・文章: 売り場にはガシャポン公式と同じ「無断転用・転載お断り」の表記がある。
+// 既存のバンダイ画像と同じく、コピーせず直リンクで表示する（lib/images.js・scripts/build-thumbs.js）。説明文は取らない。
+// 負荷: 一覧は新しい順の3ページ（50件ずつ）、詳細は未収集の商品だけ1回30件まで、間隔を空けて取る。
+const PREORDER_BASE = "https://parks2.bandainamco-am.co.jp";
+const PREORDER_DETAIL_LIMIT = 30;
+
+function parksTokens(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/g, "")
+    .replace(/<style[\s\S]*?<\/style>/g, "")
+    .replace(/<[^>]*>/g, "\n")
+    .split("\n")
+    .map((t) => t.replace(/&amp;/g, "&").replace(/&copy;/g, "©").replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+}
+const tokenAfter = (tokens, label) => {
+  const i = tokens.indexOf(label);
+  return i >= 0 ? tokens[i + 1] || null : null;
+};
+
+async function collectFromBandaiPreorder() {
+  const SOURCE = "バンダイ予約";
+  const articles = [];
+  try {
+    console.log("  📡 ナムコパークス（ガシャポン予約）");
+    const previousData = previousOf(SOURCE);
+    articles.push(...previousData);
+    const known = new Set(previousData.map((a) => a.url));
+    const productsPath = path.join(__dirname, "../data/products.json");
+    if (fs.existsSync(productsPath)) {
+      for (const p of JSON.parse(fs.readFileSync(productsPath, "utf-8"))) if (p.sourceUrl) known.add(p.sourceUrl);
+    }
+
+    const now = new Date();
+    const thisMonth = `${now.getFullYear()}/${String(now.getMonth() + 1).padStart(2, "0")}`;
+    const listed = new Map();
+    for (let page = 1; page <= 3; page++) {
+      const url = `${PREORDER_BASE}/category/GASHAPON_PREORDER/?SEARCH_MAX_ROW_LIST=50&item_list_mode=1&sort_order=1&request=page&next_page=${page}`;
+      const res = await fetch(url, { headers: { "User-Agent": NICHE_UA } });
+      if (!res.ok) throw new Error(`一覧 HTTP ${res.status}`);
+      const html = await res.text();
+      const re = /PRE_(\d{13})\.html"[^>]*title="([^"]+)"/g;
+      let m;
+      while ((m = re.exec(html)) !== null) {
+        if (listed.has(m[1])) continue;
+        const seg = html.slice(m.index, m.index + 2500);
+        const month = (seg.match(/(20\d\d\/\d\d)\/01/) || [])[1] || null;
+        listed.set(m[1], { jan: m[1], month });
+      }
+      await new Promise((r) => setTimeout(r, 2000));
+    }
+    // 発売月が今月以降のものだけ（過去の予約分は gashapon.jp 側で拾える）
+    const targets = [...listed.values()]
+      .filter((x) => x.month && x.month >= thisMonth)
+      .map((x) => ({ ...x, url: `https://gashapon.jp/products/detail.php?jan_code=${x.jan}000` }))
+      .filter((x) => !known.has(x.url));
+    console.log(`    → 一覧${listed.size}件中、今月以降で未収集${targets.length}件（今回は最大${PREORDER_DETAIL_LIMIT}件）`);
+
+    for (const t of targets.slice(0, PREORDER_DETAIL_LIMIT)) {
+      const preorderUrl = `${PREORDER_BASE}/category/GASHAPON_PREORDER/PRE_${t.jan}.html`;
+      try {
+        const res = await fetch(preorderUrl, { headers: { "User-Agent": NICHE_UA } });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const html = await res.text();
+        const tokens = parksTokens(html);
+        const title = (html.match(/<title>([^|<]+)/) || [])[1];
+        const name = (title || "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+        if (!name) continue;
+
+        const priceTok = tokens[tokens.indexOf("1回／") + 1] || "";
+        const price = Number((priceTok.match(/([\d,]+)円/) || [])[1]?.replace(/,/g, "")) || null;
+        const typesTok = tokenAfter(tokens, "種類数") || "";
+        const types = Number((typesTok.match(/全(\d+)種/) || [])[1]) || null;
+        const size = (tokenAfter(tokens, "商品サイズ") || "").replace(/※.*/, "").trim() || null;
+        const delivery = tokenAfter(tokens, "お届け時期") || "";
+        const deadlineTok = tokenAfter(tokens, "販売終了") || "";
+        const dl = deadlineTok.match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);
+        const preorderDeadline = dl ? `${dl[1]}-${dl[2].padStart(2, "0")}-${dl[3].padStart(2, "0")}` : null;
+        // ラインナップ: 各キャラ名の直後に「当選率xx%」が並ぶ
+        const lineup = [];
+        tokens.forEach((tok, i) => {
+          if (/^当選率/.test(tok) && tokens[i - 1] && !lineup.includes(tokens[i - 1])) lineup.push(tokens[i - 1]);
+        });
+        // 画像: この商品のフォルダ（PRE_{JAN}）の画像。_main を先頭に
+        const imgs = [...new Set((html.match(new RegExp(`/client_info/BNAM_LBC_EC/itemimage/PRE_${t.jan}/[^"'\\s)]+\\.(?:jpg|jpeg|png|webp)`, "gi")) || []))]
+          .map((p) => `${PREORDER_BASE}${p}`)
+          .sort((a, b) => (/_main\./.test(b) ? 1 : 0) - (/_main\./.test(a) ? 1 : 0));
+
+        articles.push({
+          title: name,
+          url: t.url,
+          source: SOURCE,
+          imageUrl: imgs[0] || null,
+          images: imgs,
+          price,
+          releaseWeek: nicheReleaseWeek(delivery) !== "未定" ? nicheReleaseWeek(delivery) : `${t.month.slice(0, 4)}年${Number(t.month.slice(5))}月`,
+          brand: detectBrand(name),
+          types,
+          size,
+          lineup: lineup.length ? lineup : null,
+          preorderUrl,
+          preorderDeadline,
+        });
+        console.log(`    ✅ ${name}（${t.month}）`);
+      } catch (err) {
+        console.error(`    ⚠️ ${preorderUrl}: ${err.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 2000));
+    }
+  } catch (err) {
+    console.error(`  ❌ ナムコパークス（ガシャポン予約）失敗: ${err.message}`);
+  }
+  return articles;
+}
+
 async function main() {
   console.log("🏪 ガチャなう データ収集 v6\n");
 
@@ -1047,6 +1173,10 @@ async function main() {
   results.peanuts = await collectFromPeanuts();
   console.log(`  → ${results.peanuts.length}件\n`);
 
+  console.log("[7/7] バンダイ予約（ナムコパークス）");
+  results.bandaiPreorder = await collectFromBandaiPreorder();
+  console.log(`  → ${results.bandaiPreorder.length}件\n`);
+
   // Qualia: /distinations/ が公式トップへリダイレクトされるようになり実装が無効。
   //   復活させるには一覧ページのURL特定からやり直しが必要。
   // ケンエレファント: 収集は動くが、実測で73件中72件が「その他」判定（内藤ルネ・
@@ -1062,6 +1192,8 @@ async function main() {
     ...results.bushiroad,
     ...results.tarlin,
     ...results.peanuts,
+    // 予約は最後。同じ商品が gashapon.jp 側でも取れたら、上の重複排除と structure.js で gashapon.jp 側が残る
+    ...results.bandaiPreorder,
   ];
 
   // 重複排除
@@ -1081,6 +1213,7 @@ async function main() {
   console.log(`   ブシロード公式: ${results.bushiroad.length}件`);
   console.log(`   ターリン公式: ${results.tarlin.length}件`);
   console.log(`   ピーナッツクラブ公式: ${results.peanuts.length}件`);
+  console.log(`   バンダイ予約: ${results.bandaiPreorder.length}件`);
 
   const outputPath = path.join(__dirname, "../data/collected.json");
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });

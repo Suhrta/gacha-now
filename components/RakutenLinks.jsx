@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { rakutenSearchUrl, amazonSearchUrl, amazonQuery } from "../lib/affiliate";
-import { getStatus } from "../lib/product-status";
+import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product-status";
 
 /**
  * 商品ページの「通販で探す」欄。購入導線はここ1か所にまとめる。
@@ -79,6 +79,9 @@ export default function RakutenLinks({ product, links }) {
   }, []);
   const single = rows[0];
 
+  // バンダイ予約売り場で受付中の商品は、公式の予約（確実に届く・アフィリエイトではない）を先頭に出す
+  const officialPreorder = isPreorderOpen(product);
+
   // 全種そろえたときの目安（1回の価格 × 種類数）。ガチャは何回で揃うか分からないので「約」
   const fullCost = product.price && product.types > 1 ? product.price * product.types : null;
 
@@ -103,6 +106,24 @@ export default function RakutenLinks({ product, links }) {
         )}
 
         <div className="mt-2">
+          {officialPreorder && (
+            <div className="py-2.5" style={{ borderTop: "1px solid #EEE7DD" }}>
+              <div className="flex flex-wrap items-baseline gap-x-2 mb-1.5">
+                <span className="text-[13px] font-bold text-brand-text">公式で予約する</span>
+                <span className="text-[11px] font-bold" style={{ color: "#B45309" }}>{preorderDeadlineLabel(product)}まで受付</span>
+              </div>
+              <a
+                href={product.preorderUrl}
+                target="_blank"
+                rel="noopener"
+                onClick={() => track("official", "official_preorder", product.name)}
+                className="block py-2.5 rounded-lg text-[13px] font-bold text-center no-underline"
+                style={{ border: "1.5px solid #2B6CB0", color: "#2B6CB0", background: "#FFFFFF" }}
+              >
+                ガシャポン予約（バンダイ公式通販）で見る
+              </a>
+            </div>
+          )}
           {rows.map((r) => (
             <div key={r.key} className="py-2.5" style={{ borderTop: "1px solid #EEE7DD" }}>
               <div className="flex flex-wrap items-baseline gap-x-2 mb-1.5">

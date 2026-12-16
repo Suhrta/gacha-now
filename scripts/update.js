@@ -77,8 +77,19 @@ async function main() {
   const merged = [...toAdd, ...existing];
   const threeMonthsAgo = new Date();
   threeMonthsAgo.setMonth(threeMonthsAgo.getMonth() - 3);
+  // 発売が今月以降の商品は収集日に関係なく残す（2026-12-17）。
+  // 予約売り場（collectFromBandaiPreorder）は発売の2〜6か月前に拾うので、収集日だけで3か月削除すると
+  // 発売前に消えてしまう（12月に拾った5月発売の商品が3月に消える）。
+  const now = new Date();
+  const thisMonthKey = now.getFullYear() * 100 + (now.getMonth() + 1);
+  const releaseKey = (p) => {
+    const m = (p.releaseWeek || "").match(/(\d{4})年\s*(\d{1,2})月/);
+    return m ? Number(m[1]) * 100 + Number(m[2]) : null;
+  };
   const filtered = merged.filter((p) => {
     if (!p.collectedAt) return true;
+    const rk = releaseKey(p);
+    if (rk && rk >= thisMonthKey) return true;
     return new Date(p.collectedAt) > threeMonthsAgo;
   });
   const removed = merged.length - filtered.length;

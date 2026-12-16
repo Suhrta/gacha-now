@@ -125,6 +125,11 @@ async function main() {
       sourceUrl: a.url,
       source: a.source,
       collectedAt: new Date().toISOString(),
+      // 予約売り場（collectFromBandaiPreorder）から取れる項目。他の収集元には無い
+      ...(a.size ? { size: a.size } : {}),
+      ...(a.lineup ? { lineup: a.lineup } : {}),
+      ...(a.preorderUrl ? { preorderUrl: a.preorderUrl } : {}),
+      ...(a.preorderDeadline ? { preorderDeadline: a.preorderDeadline } : {}),
     });
   }
 

@@ -142,7 +142,7 @@ function hasSource(product) {
 // ここを外し忘れると、翌日のランで再生成されて切り替えが巻き戻る。
 const BANDAI_HOST = "bandai-a.akamaihd.net";
 const TAKARATOMY_HOST = "takaratomy-arts.co.jp";
-const NO_COPY_HOSTS = ["tarlin-capsule.jp", "peanuts-club.co.jp"];
+const NO_COPY_HOSTS = ["tarlin-capsule.jp", "peanuts-club.co.jp", "parks2.bandainamco-am.co.jp"]; // parks2 = バンダイ予約売り場（2026-12-17）
 
 function isCopyAllowed(product) {
   const url = String(product.img || "");
