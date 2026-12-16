@@ -393,7 +393,7 @@ export default function HomePage() {
                 <div className="flex flex-wrap md:flex-nowrap gap-2 mt-4">
                   <Link
                     href="/series"
-                    className="flex-1 md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 border-brand-accent rounded-full text-sm md:text-base font-bold text-brand-accent no-underline hover:bg-brand-accent hover:text-white transition-colors"
+                    className="flex-1 md:flex-none inline-flex whitespace-nowrap items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 border-brand-accent rounded-full text-sm md:text-base font-bold text-brand-accent no-underline hover:bg-brand-accent hover:text-white transition-colors"
                     style={{ boxShadow: "0 3px 0 #E8756D33, 0 4px 12px rgba(232,117,109,0.15)" }}
                   >
                     🎁 シリーズ特集<span className="hidden md:inline">をみる</span>
