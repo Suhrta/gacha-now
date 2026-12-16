@@ -68,11 +68,8 @@ export default function RankingPage() {
 
         {READY ? (
           <>
-            <p className="text-xs text-brand-sub leading-relaxed mb-3 px-1 relative z-[1]">
-              直近{POPULARITY_WINDOW_DAYS}日に、ガチャなうから楽天・Amazonでよくチェックされたガチャガチャの上位{RANKED.length}件です。
-              {updated && `${updated}更新。`}毎日自動で入れ替わります。
-            </p>
-
+            {/* 集計の説明は一覧の下へ（上にあると商品が押し下がるだけ。2026-12-17） */}
+            <div className="mt-3" />
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 relative z-[1]">
               {RANKED.map((p, i) => (
                 <Fragment key={p.id}>
@@ -115,6 +112,11 @@ export default function RankingPage() {
                 </div>
               </section>
             )}
+
+            <p className="mt-8 text-[11px] text-brand-sub leading-relaxed px-1 relative z-[1]">
+              ※直近{POPULARITY_WINDOW_DAYS}日に、ガチャなうから楽天・Amazonでよくチェックされたガチャガチャの上位{RANKED.length}件です。
+              {updated && `${updated}更新。`}毎日自動で入れ替わります。
+            </p>
 
             <AdUnit name="multiplex" format="autorelaxed" label="" minHeight={320} />
           </>
