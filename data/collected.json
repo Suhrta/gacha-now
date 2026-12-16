@@ -549,7 +549,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第2週",
     "brand": "ガンダム",
-    "types": 4
+    "types": null
   },
   {
     "title": "モンチッチ ふわふわカラともマスコット",
@@ -8254,6 +8254,19 @@
     "releaseWeek": "2026年12月 14日週",
     "brand": "ハイキュー",
     "types": 4
+  },
+  {
+    "title": "肩ズンFig. ハイキュー!! 中学生 Vol.2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905780",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905780_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905780_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 14日週",
+    "brand": "ハイキュー",
+    "types": 6
   },
   {
     "title": "カードキャプターさくら ファッションリング",
