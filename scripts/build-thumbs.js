@@ -142,10 +142,14 @@ function hasSource(product) {
 // ここを外し忘れると、翌日のランで再生成されて切り替えが巻き戻る。
 const BANDAI_HOST = "bandai-a.akamaihd.net";
 const TAKARATOMY_HOST = "takaratomy-arts.co.jp";
+const NO_COPY_HOSTS = ["tarlin-capsule.jp", "peanuts-club.co.jp"];
 
 function isCopyAllowed(product) {
   const url = String(product.img || "");
   if (url.includes(BANDAI_HOST)) return false;
+  // ターリン・ピーナッツクラブは公式サイトで画像の無断複写・転載を禁止している（2026-12-17確認）。
+  // バンダイと同じくコピーを持たない。ターリンは縮小版に直リンク、ピーナッツは一覧では画像なし（lib/images.js）。
+  if (NO_COPY_HOSTS.some((h) => url.includes(h))) return false;
   if (!SHOW_STRICT_IP_COPIES && url.includes(TAKARATOMY_HOST) && isStrictIp(product)) {
     return false;
   }

@@ -13,11 +13,14 @@
  */
 
 import fs from "fs";
+import https from "https";
+import tls from "tls";
 import path from "path";
 import { fileURLToPath } from "url";
 import puppeteer from "puppeteer";
 import * as cheerio from "cheerio";
 import { detectBrand } from "./brand.js";
+import { isMarkerCharm } from "../data/series.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -847,6 +850,172 @@ async function collectFromKenelephant() {
 }
 
 // ========================================
+// 7. ターリン・インターナショナル（カプセルコレクション）／ 8. ピーナッツクラブ
+//    どちらも「めじるし系」（マーカーチャーム等）だけを取り込む。
+// ========================================
+// 2026-12-17: /series/mejirushi の網羅のため追加（ユーザー判断）。
+// 両社とも商品の大半はポーチ・雑貨などで、ブランド判定は「その他」になり item は noindex になる
+// （7月に見送った理由。[[capsule-toy-makers-survey]]）。全部入れても網羅にならず薄いページが増えるだけなので、
+// data/series.js の isMarkerCharm に当たる商品だけ詳細を取りに行く。
+// 収集元の負荷を考え、一覧は新しい順の先頭だけ・詳細は新規URLだけ・間隔を空けて取る。
+const NICHE_UA =
+  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36";
+const NICHE_LIST_LIMIT = 100;
+
+function previousOf(source) {
+  const collectedPath = path.join(__dirname, "../data/collected.json");
+  if (!fs.existsSync(collectedPath)) return [];
+  return JSON.parse(fs.readFileSync(collectedPath, "utf-8")).filter((a) => a.source === source);
+}
+
+// 「2026年12月発売」「2026年11月登場」→「2026年12月」（ブシロードと同じ形）
+function nicheReleaseWeek(text) {
+  const m = (text || "").match(/(\d{4})年\s*(\d{1,2})月\s*(上旬|中旬|下旬)?/);
+  if (!m) return "未定";
+  return `${m[1]}年${m[2]}月${m[3] ? ` ${m[3]}` : ""}`;
+}
+
+// ターリンのサーバーは中間証明書（GlobalSign RSA OV SSL CA 2018）を送ってこない
+// （自分の証明書を2回送っている）。ブラウザやWindowsのcurlは自動で補うが、Node は
+// UNABLE_TO_VERIFY_LEAF_SIGNATURE で落ちる。検証は切らずに、その中間証明書だけを
+// いつものルート証明書に足して使う。証明書はGlobalSign公開のもの（scripts/certs/、2028-11-21まで有効）。
+// サーバー側が直れば不要になるが、足したままでも害はない。
+let tarlinAgent = null;
+function getJsonTarlin(url) {
+  if (!tarlinAgent) {
+    const pem = fs.readFileSync(path.join(__dirname, "certs/globalsign-rsa-ov-ssl-ca-2018.pem"), "utf-8");
+    tarlinAgent = new https.Agent({ ca: [...tls.rootCertificates, pem] });
+  }
+  return new Promise((resolve, reject) => {
+    const req = https.get(url, { agent: tarlinAgent, headers: { "User-Agent": NICHE_UA } }, (res) => {
+      let body = "";
+      res.setEncoding("utf8");
+      res.on("data", (c) => (body += c));
+      res.on("end", () => {
+        if (res.statusCode !== 200) return reject(new Error(`HTTP ${res.statusCode}`));
+        try { resolve(JSON.parse(body)); } catch (e) { reject(e); }
+      });
+    });
+    req.setTimeout(20000, () => req.destroy(new Error("timeout")));
+    req.on("error", reject);
+  });
+}
+
+// ターリン: Strapi の API がそのまま公開されている（サイト自身の一覧もこれを叩いている）。
+// 一覧APIには発売月・価格が無いので、名前で絞ってから詳細APIを取る。
+async function collectFromTarlin() {
+  const SOURCE = "ターリン公式";
+  const BASE = "https://tarlin-capsule.jp";
+  const articles = [];
+  try {
+    console.log("  📡 ターリン公式（めじるし系のみ）");
+    const previousData = previousOf(SOURCE);
+    const previousUrls = new Set(previousData.map((a) => a.url));
+    articles.push(...previousData);
+
+    const list = await getJsonTarlin(`${BASE}/api/products?_limit=${NICHE_LIST_LIMIT}&_sort=id:DESC`);
+    const targets = list
+      .filter((p) => isMarkerCharm(p.name))
+      .map((p) => ({ id: p.id, url: `${BASE}/product/${p.id}` }))
+      .filter((p) => !previousUrls.has(p.url));
+    console.log(`    → 一覧${list.length}件中、めじるし系の新規${targets.length}件`);
+
+    for (const t of targets) {
+      try {
+        const p = await getJsonTarlin(`${BASE}/api/products/${t.id}`);
+        const name = (p.name || "").replace(/\s+/g, " ").trim();
+        if (!name) continue;
+        const img = p.mainimage && (p.mainimage.formats?.large?.url || p.mainimage.url);
+        const imageUrl = img ? `${BASE}${img}` : null;
+        articles.push({
+          title: name,
+          url: t.url,
+          source: SOURCE,
+          imageUrl,
+          images: imageUrl ? [imageUrl] : [],
+          price: typeof p.price === "number" ? p.price : null,
+          releaseWeek: nicheReleaseWeek(p.description),
+          brand: detectBrand(name),
+          types: typeof p.kind === "number" ? p.kind : null,
+        });
+        console.log(`    ✅ ${name}`);
+      } catch (err) {
+        console.error(`    ⚠️ ${t.url}: ${err.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  } catch (err) {
+    console.error(`  ❌ ターリン公式 失敗: ${err.message}`);
+  }
+  return articles;
+}
+
+// ピーナッツクラブ: WordPress の REST API（カテゴリ4＝カプセルトイ）。
+// 同じタイトル（「アクリルマーカーチャーム」が4件など）がキャラ違いで並ぶ。キャラ名はタイトルとは
+// 別の欄にあり、APIでは取れないので詳細HTMLのパンくず直後から拾い、タイトルの前に付ける
+// （付けないと下の重複排除で1件に潰れる）。価格・種類数は公式に載っていない。
+async function collectFromPeanuts() {
+  const SOURCE = "ピーナッツクラブ公式";
+  const BASE = "https://www.peanuts-club.co.jp";
+  const NOT_CHARA = new Set(["商品情報", "カプセルトイ", "アミューズメント", "プライズ", "キャラクターなし"]);
+  const articles = [];
+  try {
+    console.log("  📡 ピーナッツクラブ公式（めじるし系のみ）");
+    const previousData = previousOf(SOURCE);
+    const previousUrls = new Set(previousData.map((a) => a.url));
+    articles.push(...previousData);
+
+    const res = await fetch(
+      `${BASE}/wp-json/wp/v2/posts?categories=4&per_page=${NICHE_LIST_LIMIT}&_fields=id,link,title`,
+      { headers: { "User-Agent": NICHE_UA } }
+    );
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const list = await res.json();
+    const decode = (s) => cheerio.load(`<p>${s}</p>`)("p").text().trim();
+    const targets = list
+      .map((p) => ({ url: p.link, title: decode(p.title?.rendered || "") }))
+      .filter((p) => isMarkerCharm(p.title) && !previousUrls.has(p.url));
+    console.log(`    → 一覧${list.length}件中、めじるし系の新規${targets.length}件`);
+
+    for (const t of targets) {
+      try {
+        const r = await fetch(t.url, { headers: { "User-Agent": NICHE_UA } });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const html = await r.text();
+        const $ = cheerio.load(html);
+        $("script, style").remove();
+        // .text() は要素の境目に改行を入れないので、タグを改行に置き換えてから区切る（実体参照はcheerioで戻す）
+        const bodyHtml = ($("body").html() || "").replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, "\n");
+        const tokens = cheerio.load(`<pre>${bodyHtml}</pre>`)("pre").text().split("\n").map((s) => s.trim()).filter(Boolean);
+        const ti = tokens.indexOf(t.title);
+        const chara = ti > 0 && !NOT_CHARA.has(tokens[ti - 1]) ? tokens[ti - 1] : null;
+        const name = chara && !t.title.includes(chara) ? `${chara} ${t.title}` : t.title;
+        const imgMatch = html.match(/https:\/\/www\.peanuts-club\.co\.jp\/[^"']*wp-content\/uploads\/[^"']+\.(?:jpe?g|png|webp)/i);
+        const imageUrl = imgMatch ? imgMatch[0] : null;
+        articles.push({
+          title: name,
+          url: t.url,
+          source: SOURCE,
+          imageUrl,
+          images: imageUrl ? [imageUrl] : [],
+          price: null,
+          releaseWeek: nicheReleaseWeek(tokens.find((s) => /\d{4}年\s*\d{1,2}月.*登場/.test(s))),
+          brand: detectBrand(name),
+          types: null,
+        });
+        console.log(`    ✅ ${name}`);
+      } catch (err) {
+        console.error(`    ⚠️ ${t.url}: ${err.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  } catch (err) {
+    console.error(`  ❌ ピーナッツクラブ公式 失敗: ${err.message}`);
+  }
+  return articles;
+}
+
+// ========================================
 // メイン実行
 // ========================================
 async function main() {
@@ -870,6 +1039,14 @@ async function main() {
   results.bushiroad = await collectFromBushiroad();
   console.log(`  → ${results.bushiroad.length}件\n`);
 
+  console.log("[5/6] ターリン公式（めじるし系のみ）");
+  results.tarlin = await collectFromTarlin();
+  console.log(`  → ${results.tarlin.length}件\n`);
+
+  console.log("[6/6] ピーナッツクラブ公式（めじるし系のみ）");
+  results.peanuts = await collectFromPeanuts();
+  console.log(`  → ${results.peanuts.length}件\n`);
+
   // Qualia: /distinations/ が公式トップへリダイレクトされるようになり実装が無効。
   //   復活させるには一覧ページのURL特定からやり直しが必要。
   // ケンエレファント: 収集は動くが、実測で73件中72件が「その他」判定（内藤ルネ・
@@ -883,6 +1060,8 @@ async function main() {
     ...results.takaratomy,
     ...results.kitan,
     ...results.bushiroad,
+    ...results.tarlin,
+    ...results.peanuts,
   ];
 
   // 重複排除
@@ -900,6 +1079,8 @@ async function main() {
   console.log(`   タカトミ公式: ${results.takaratomy.length}件`);
   console.log(`   キタンクラブ公式: ${results.kitan.length}件`);
   console.log(`   ブシロード公式: ${results.bushiroad.length}件`);
+  console.log(`   ターリン公式: ${results.tarlin.length}件`);
+  console.log(`   ピーナッツクラブ公式: ${results.peanuts.length}件`);
 
   const outputPath = path.join(__dirname, "../data/collected.json");
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });

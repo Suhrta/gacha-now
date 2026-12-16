@@ -53,7 +53,8 @@ export const SERIES = [
     kin: {
       title: "ほかのメーカーのめじるし系チャーム",
       note: "マーカーチャーム・つながリングチャーム・フィギュアマーカーなど、名前は違っても同じようにバッグや傘の持ち手に付けて目印にできるガチャです。",
-      pattern: "マーカー|つながリング|ここだよますこっと|アピるチャーム|マークチャーム|マイマーク|目印",
+      // ターリンは「楽器アピる チャーム」のように間にスペースが入る表記もある
+      pattern: "マーカー|つながリング|ここだよますこっと|アピる\\s*チャーム|マークチャーム|マイマーク|目印",
       exclude: "めじるし|スタンドマーカー",
     },
     intro:
@@ -199,6 +200,16 @@ export function browsableSeries() {
 export function filterProductsBySeries(products, series) {
   const re = new RegExp(series.pattern);
   return products.filter((p) => re.test(p.name));
+}
+
+// バッグや傘に付ける目印チャームか（めじるし本体＋めじるし系）。
+// scripts/collect.js がニッチメーカー（ターリン・ピーナッツクラブ）から
+// この種類だけを取り込むときに使う。判定の元は mejirushi の pattern と kin の1か所だけにする。
+export function isMarkerCharm(name) {
+  const s = getSeriesBySlug("mejirushi");
+  if (!s || !name) return false;
+  if (/スタンドマーカー/.test(name)) return false;
+  return new RegExp(s.pattern).test(name) || new RegExp(s.kin.pattern).test(name);
 }
 
 // シリーズの「系」（別名で出ている同じ種類の商品）。本体と重複しないよう exclude で外す
