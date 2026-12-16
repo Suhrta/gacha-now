@@ -11,8 +11,23 @@ import ExpandableText from "./ExpandableText";
 // （初回レシート表示時に非同期チャンクとして取得。初期バンドルには含めない）
 let rakutenLinksCache = null;
 
-const zigzagTop = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpolygon points='0,10 8,0 16,10' fill='%23FFFDF8'/%3E%3C/svg%3E")`;
-const zigzagBottom = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10'%3E%3Cpolygon points='0,0 8,10 16,0' fill='%23FFFDF8'/%3E%3C/svg%3E")`;
+// レシートの紙。上下のギザギザは紙そのものを mask で切り抜く（2026-12-17）。
+// 以前は上下に三角形の帯画像を並べていて、帯と本体の継ぎ目に線が出る・影が四角いまま・
+// 幅が16pxで割り切れないと端の歯が欠ける、と粗く見えていた。
+// mask で切ると歯は常に左右対称に並び、親の drop-shadow が歯の形に沿って落ちる。
+const PAPER = "#FFFFFF";
+const TOOTH = 12; // 歯の幅(px)。高さはその半分
+const tearMask = [
+  `conic-gradient(from 135deg at top, #0000, #000 1deg 89deg, #0000 90deg) top / ${TOOTH}px 51% repeat-x`,
+  `conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / ${TOOTH}px 51% repeat-x`,
+].join(", ");
+const paperStyle = {
+  background: PAPER,
+  WebkitMask: tearMask,
+  mask: tearMask,
+  paddingTop: TOOTH / 2,
+  paddingBottom: TOOTH / 2,
+};
 
 /* 店舗検索URLを生成 */
 function getShopSearchUrl(product) {
@@ -164,7 +179,7 @@ function ImageSwiper({ images, name }) {
   // 全滅（仕入れ元CDN障害など）→ 壊れアイコンではなく案内を出す
   if (validCount === 0) {
     return (
-      <div className="rounded-lg overflow-hidden mb-2 border-2 border-cream-border">
+      <div className="rounded-lg overflow-hidden mb-2">
         <NoImage />
       </div>
     );
@@ -172,7 +187,7 @@ function ImageSwiper({ images, name }) {
 
   if (validCount <= 1 && checked) {
     return (
-      <div className="rounded-lg overflow-hidden mb-2 border-2 border-cream-border">
+      <div className="rounded-lg overflow-hidden mb-2">
         <img src={displayImages[0]} alt={name} className="w-full block"
           onError={() => markFailed(displayImages[0])}
           style={{ aspectRatio: "1/1", objectFit: "cover", objectPosition: "top" }} />
@@ -184,7 +199,7 @@ function ImageSwiper({ images, name }) {
     <div className="mb-2 relative">
       <div
         ref={containerRef}
-        className="rounded-lg overflow-hidden border-2 border-cream-border relative cursor-pointer"
+        className="rounded-lg overflow-hidden relative cursor-pointer"
         onTouchStart={handleTouchStart}
         onTouchMove={handleTouchMove}
         onTouchEnd={handleTouchEnd}
@@ -331,14 +346,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
     <button
       onClick={close}
       aria-label="閉じる"
-      className="shrink-0 flex items-center justify-center w-9 h-9 rounded-full border-2 cursor-pointer transition-all duration-150"
-      style={{
-        background: "#FFFFFF",
-        borderColor: "#E8DDD0",
-        color: "#9B8978",
-        fontSize: 15,
-        lineHeight: 1,
-      }}
+      className="shrink-0 flex items-center justify-center w-8 h-8 rounded-full border-0 cursor-pointer"
+      style={{ background: "#F4EFE8", color: "#8A7A6B", fontSize: 14, lineHeight: 1 }}
     >
       ✕
     </button>
@@ -368,10 +377,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   );
 
   const receiptContent = (
-    <>
-      <div className="w-full shrink-0" style={{ height: 10, background: zigzagTop, backgroundSize: "16px 10px", backgroundRepeat: "repeat-x" }} />
-
-      <div className="w-full px-4 pt-2 pb-3 md:px-6 md:pt-4 md:pb-4" style={{ background: "#FFFDF8", boxShadow: isPage ? "none" : "0 8px 32px rgba(74,55,40,0.2)", overflowY: "auto" }}>
+    <div className="w-full flex flex-col min-h-0" style={paperStyle}>
+      <div className="w-full min-h-0 px-4 pt-3 pb-3 md:px-6 md:pt-4 md:pb-4" style={{ overflowY: "auto" }}>
         {/* モバイル: 商品名を最上部に（CTAまでの視線距離を短縮） */}
         <div className="md:hidden">{nameRowMobile}</div>
 
@@ -382,7 +389,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
             {images.length > 0 ? (
               <ImageSwiper images={images} name={product.name} />
             ) : (
-              <div className="rounded-lg overflow-hidden mb-2 border-2 border-cream-border">
+              <div className="rounded-lg overflow-hidden mb-2">
                 <div className="w-full flex items-center justify-center" style={{ aspectRatio: "1/1", background: "#FFF8F0" }}>
                   <div className="text-center px-2">
                     <span style={{ fontSize: 36 }}>🔒</span>
@@ -413,12 +420,11 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 ...(product.ageRating ? [{ l: "対象年齢", v: product.ageRating }] : []),
               ];
               return (
-                <dl className="grid grid-cols-2 gap-px m-0 mb-3 rounded-lg overflow-hidden" style={{ background: "#EFE6DA", border: "1px solid #EFE6DA" }}>
-                  {/* 項目が奇数のときは最後を2列ぶんに広げて、空きマスを作らない */}
-                  {facts.map((r, i) => (
-                    <div key={r.l} className={`px-2.5 py-1.5 ${facts.length % 2 === 1 && i === facts.length - 1 ? "col-span-2" : ""}`} style={{ background: "#FFFFFF" }}>
-                      <dt className="font-sans text-[10px] md:text-[11px] text-brand-sub">{r.l}</dt>
-                      <dd className="m-0 font-sans text-[13px] md:text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
+                <dl className="grid grid-cols-2 gap-x-4 m-0 mb-3 py-1" style={{ borderTop: "1px solid #EEE7DD", borderBottom: "1px solid #EEE7DD" }}>
+                  {facts.map((r) => (
+                    <div key={r.l} className="py-1.5">
+                      <dt className="font-sans text-[10px] md:text-[11px]" style={{ color: "#A39382" }}>{r.l}</dt>
+                      <dd className="m-0 font-sans text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
                     </div>
                   ))}
                 </dl>
@@ -468,21 +474,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               </div>
             )}
 
-            {/* 店舗検索（EC導線より控えめに、枠線だけ） */}
-            {shopUrl && (
-              <a href={shopUrl} target="_blank" rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center w-full py-2 rounded-lg no-underline font-sans text-xs"
-                style={{ border: "1px solid #CFE3D5", color: "#4F7F61", background: "#FFFFFF" }}>
-                <span>🏪 近くの店舗を探す</span>
-                {product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") && (
-                  <span className="text-[10px] mt-0.5 opacity-70">
-                    ※ページ内「この商品の取扱店舗」から検索
-                  </span>
-                )}
-              </a>
-            )}
-
-            {/* お気に入り・共有・公式サイト（最下部の小リンク1行）。
+            {/* お気に入り・店舗・共有・公式サイト（最下部の小リンク1行）。店舗検索も独立ボタンをやめてここへ。
                 閉じるは商品名の横の✕と背景タップで足りるのでここには置かない */}
             <div className="flex items-center justify-center flex-wrap gap-x-5 gap-y-1 mt-3">
               {onToggleFavorite && (
@@ -493,6 +485,13 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 >
                   {isFavorite ? "⭐ お気に入り済み" : "☆ お気に入り"}
                 </button>
+              )}
+              {shopUrl && (
+                <a href={shopUrl} target="_blank" rel="noopener noreferrer"
+                  title={product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") ? "ページ内「この商品の取扱店舗」から検索" : undefined}
+                  className="no-underline font-sans text-xs" style={{ color: "#4F7F61" }}>
+                  🏪 店舗を探す
+                </a>
               )}
               <ShareButtons product={product} placement={placement} variant="link" />
               {product.sourceUrl && (
@@ -507,9 +506,9 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
       </div>
 
       {/* 購入CTAバー（モーダルではスクロール位置によらず常時表示） */}
-      <div className="w-full shrink-0 px-4 pt-2.5 pb-3 md:px-6" style={{ background: "#FFFDF8", borderTop: "1px dashed #E8DDD0" }}>
+      <div className="w-full shrink-0 px-4 pt-2.5 pb-3 md:px-6" style={{ borderTop: "1px solid #EEE7DD" }}>
         {compset && (
-          <div className="font-sans text-[10px] md:text-xs font-bold text-center mb-1.5" style={{ color: "#B45309" }}>
+          <div className="font-sans text-[11px] md:text-xs text-center mb-1.5" style={{ color: "#B45309" }}>
             🎁 ダブりなし{product.types ? `全${product.types}種` : ""}コンプセットの取扱あり
           </div>
         )}
@@ -536,13 +535,12 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
         </div>
       </div>
 
-      <div className="w-full shrink-0" style={{ height: 10, background: zigzagBottom, backgroundSize: "16px 10px", backgroundRepeat: "repeat-x" }} />
-    </>
+    </div>
   );
 
   if (isPage) {
     return (
-      <div className="max-w-[340px] md:max-w-[640px] lg:max-w-[720px] mx-auto py-6 px-4 flex flex-col items-center">
+      <div className="max-w-[480px] md:max-w-[680px] lg:max-w-[760px] mx-auto py-6 px-3 flex flex-col items-center" style={{ filter: "drop-shadow(0 2px 10px rgba(74,55,40,0.10))" }}>
         {receiptContent}
       </div>
     );
@@ -550,14 +548,15 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
 
   return (
     <div onClick={close}
-      className="fixed inset-0 z-[100] flex items-center justify-center py-5 transition-all duration-250"
+      className="fixed inset-0 z-[100] flex items-center justify-center py-3 transition-all duration-250"
       style={{
         background: show ? "rgba(74,55,40,0.6)" : "rgba(74,55,40,0)",
         backdropFilter: "blur(4px)", WebkitBackdropFilter: "blur(4px)",
       }}>
       <div onClick={(e) => e.stopPropagation()}
-        className="max-w-[340px] md:max-w-[640px] lg:max-w-[720px] w-[92%] flex flex-col max-h-[82vh] md:max-h-[88vh]"
+        className="w-[calc(100%-20px)] max-w-[480px] md:max-w-[680px] lg:max-w-[760px] flex flex-col max-h-[90vh] md:max-h-[88vh]"
         style={{
+          filter: "drop-shadow(0 10px 28px rgba(40,28,18,0.35))",
           transform: show ? "scaleY(1) scaleX(1)" : "scaleY(0) scaleX(0.8)",
           opacity: show ? 1 : 0, transformOrigin: "top center",
           transition: "transform 0.3s cubic-bezier(0.34,1.56,0.64,1), opacity 0.2s",
