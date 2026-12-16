@@ -91,7 +91,7 @@ export default function RakutenLinks({ product, links }) {
         <div className="mt-2">
           {rows.map((r) => (
             <div key={r.key} className="py-2.5" style={{ borderTop: "1px solid #EEE7DD" }}>
-              <div className="flex items-baseline gap-2 mb-1.5">
+              <div className="flex flex-wrap items-baseline gap-x-2 mb-1.5">
                 <span className="text-[13px] font-bold text-brand-text">{r.label}</span>
                 <span className="text-[11px] text-brand-sub">{r.note}</span>
               </div>

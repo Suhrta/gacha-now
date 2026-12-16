@@ -139,7 +139,8 @@ export default function ItemPage({ params }) {
   const escapeRe = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const shortName = (name) => {
     if (!ipName) return name;
-    const rest = name.replace(new RegExp(`^\\s*${escapeRe(ipName)}[\\s　]*`), "");
+    // ブランド名「ハイキュー」に対し商品名は「ハイキュー!!」のように記号が続くことがあるので、続く記号もまとめて省く
+    const rest = name.replace(new RegExp(`^\\s*${escapeRe(ipName)}[!！?？・:：\\s　]*`), "");
     return rest.length >= 4 ? rest : name;
   };
   // 薄い商品ページには広告を出さない。generateMetadata で noindex にしている
