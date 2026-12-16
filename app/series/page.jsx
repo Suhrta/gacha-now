@@ -1,6 +1,11 @@
 import Link from "next/link";
 import products from "../../data/products.json";
 import { browsableSeries, filterProductsBySeries } from "../../data/series";
+import { sortByNewest } from "../../lib/product-status";
+import ProductThumb from "../../components/ProductThumb";
+
+// 1シリーズあたり横スクロールで見せる商品数
+const PREVIEW = 10;
 
 export const metadata = {
   title: "ガチャガチャ シリーズ特集一覧｜めじるしアクセサリー・肩ズン ほか | ガチャなう",
@@ -12,11 +17,11 @@ export const metadata = {
 export default function SeriesIndexPage() {
   const list = browsableSeries().map((s) => ({
     ...s,
-    count: filterProductsBySeries(products, s).length,
+    items: sortByNewest(filterProductsBySeries(products, s)),
   }));
 
   return (
-    <div className="px-4 py-6 max-w-2xl mx-auto">
+    <div className="px-4 py-6 max-w-4xl mx-auto">
       <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
         ← トップにもどる
       </Link>
@@ -28,25 +33,27 @@ export default function SeriesIndexPage() {
         </p>
       </div>
 
-      <p className="text-xs text-brand-text leading-relaxed mt-6 mb-5">
-        「肩ズンFig.」や「カプセルラバーマスコット」のように、ガチャガチャには<strong className="font-bold">同じコンセプトで作品をまたいで展開される人気シリーズ</strong>があります。推しキャラとは別に「このシリーズで集めたい」という楽しみ方ができるのが魅力。シリーズごとに最新作・全種をまとめました。
-      </p>
-
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-        {list.map((s) => (
-          <Link
-            key={s.slug}
-            href={`/series/${s.slug}`}
-            className="block p-4 bg-white rounded-xl border-2 border-cream-border no-underline hover:border-brand-accent transition-colors"
-            style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
-          >
-            <div className="flex items-center justify-between mb-1.5">
-              <h2 className="text-sm font-bold text-brand-text">{s.name}</h2>
-              <span className="text-[10px] text-brand-sub shrink-0 ml-2">{s.count}件</span>
+      {/* シリーズごとに新しい順の商品を横スクロールで見せる。どこを押してもシリーズページへ（2026-12-17）。
+          以前はシリーズの説明文を並べていたが、読まれないので商品画像に置き換えた */}
+      <div className="mt-6 flex flex-col gap-4">
+        {list.filter((s) => s.items.length > 0).map((s) => (
+          <section key={s.slug} className="bg-white rounded-xl border-2 border-cream-border px-3 pt-3 pb-2" style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}>
+            <Link href={`/series/${s.slug}`} className="flex items-baseline justify-between gap-2 mb-2 no-underline">
+              <h2 className="m-0 text-sm font-bold text-brand-text">
+                {s.name}
+                <span className="ml-2 text-[11px] font-normal text-brand-sub">{s.items.length}件</span>
+              </h2>
+              <span className="text-xs text-brand-accent font-bold whitespace-nowrap">一覧を見る →</span>
+            </Link>
+            <div className="flex gap-2.5 overflow-x-auto pb-2" style={{ scrollbarWidth: "thin" }}>
+              {s.items.slice(0, PREVIEW).map((p) => (
+                <Link key={p.id} href={`/series/${s.slug}`} prefetch={false} className="shrink-0 w-[104px] md:w-[120px] no-underline">
+                  <ProductThumb product={p} alt={p.name} className="w-full aspect-square object-cover rounded-lg bg-cream-dark" />
+                  <div className="mt-1 text-[11px] font-bold text-brand-text leading-snug line-clamp-2">{p.name}</div>
+                </Link>
+              ))}
             </div>
-            <p className="text-[11px] text-brand-sub leading-relaxed line-clamp-3">{s.intro}</p>
-            <div className="text-[11px] text-brand-accent font-bold mt-2">一覧を見る →</div>
-          </Link>
+          </section>
         ))}
       </div>
 
