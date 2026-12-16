@@ -21,7 +21,7 @@ export default function SeriesIndexPage() {
   }));
 
   return (
-    <div className="px-4 py-6 max-w-4xl mx-auto">
+    <div className="px-4 py-6 w-full max-w-4xl mx-auto min-w-0">
       <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
         ← トップにもどる
       </Link>
@@ -35,9 +35,9 @@ export default function SeriesIndexPage() {
 
       {/* シリーズごとに新しい順の商品を横スクロールで見せる。どこを押してもシリーズページへ（2026-12-17）。
           以前はシリーズの説明文を並べていたが、読まれないので商品画像に置き換えた */}
-      <div className="mt-6 flex flex-col gap-4">
+      <div className="mt-6 flex flex-col gap-4 min-w-0">
         {list.filter((s) => s.items.length > 0).map((s) => (
-          <section key={s.slug} className="bg-white rounded-xl border-2 border-cream-border px-3 pt-3 pb-2" style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}>
+          <section key={s.slug} className="min-w-0 bg-white rounded-xl border-2 border-cream-border px-3 pt-3 pb-2" style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}>
             <Link href={`/series/${s.slug}`} className="flex items-baseline justify-between gap-2 mb-2 no-underline">
               <h2 className="m-0 text-sm font-bold text-brand-text">
                 {s.name}
