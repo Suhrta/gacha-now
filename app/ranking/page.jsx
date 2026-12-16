@@ -114,7 +114,7 @@ export default function RankingPage() {
             )}
 
             <p className="mt-8 text-[11px] text-brand-sub leading-relaxed px-1 relative z-[1]">
-              ※直近{POPULARITY_WINDOW_DAYS}日に、ガチャなうから楽天・Amazonでよくチェックされたガチャガチャの上位{RANKED.length}件です。
+              ※直近{POPULARITY_WINDOW_DAYS}日に、ガチャなうでよくチェックされたガチャガチャの上位{RANKED.length}件です。
               {updated && `${updated}更新。`}毎日自動で入れ替わります。
             </p>
 
