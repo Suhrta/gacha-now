@@ -22,6 +22,7 @@ import { Fragment, useMemo, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import GachaMachine from "./GachaMachine";
+import ProductCard from "./ProductCard";
 import ReceiptPaper from "./ReceiptPaper";
 import Footer from "./Footer";
 import Breadcrumb from "./Breadcrumb";
@@ -229,8 +230,11 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
       </header>
 
       <main className="px-2.5 pt-3 pb-20 relative" style={{ minHeight: "calc(100vh - 120px)" }}>
-        <div className="absolute inset-0 pointer-events-none opacity-50"
-          style={{ backgroundImage: "radial-gradient(circle, #F0E6D6 1px, transparent 1px)", backgroundSize: "20px 20px" }} />
+        {/* browse は情報を読ませるカード（ProductCard）なので、文字の後ろがうるさくなるドット柄は敷かない */}
+        {!browse && (
+          <div className="absolute inset-0 pointer-events-none opacity-50"
+            style={{ backgroundImage: "radial-gradient(circle, #F0E6D6 1px, transparent 1px)", backgroundSize: "20px 20px" }} />
+        )}
 
         <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "シリーズ特集", href: "/series" }, { name: name }]} />
 
@@ -323,7 +327,9 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
             // browse は絞り込みで中身が入れ替わるので、トップと同じく位置で持つ（app/page.jsx に理由）
             <Fragment key={browse ? i : p.id}>
               {isBandAt(i) && <AdUnit name="inFeed" className="col-span-full my-2" insClass="min-h-[280px] md:min-h-[120px]" />}
-              <GachaMachine product={p} index={i} onClick={setSelected} />
+              {browse
+                ? <ProductCard product={p} index={i} onClick={setSelected} />
+                : <GachaMachine product={p} index={i} onClick={setSelected} />}
             </Fragment>
           ))}
         </div>
@@ -358,7 +364,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
             <p className="text-[11px] text-brand-sub leading-relaxed mb-2.5 px-1">{series.kin.note}</p>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3">
               {kinItems.map((p, i) => (
-                <GachaMachine key={p.id} product={p} index={i} onClick={setSelected} />
+                <ProductCard key={p.id} product={p} index={i} onClick={setSelected} />
               ))}
             </div>
           </section>
