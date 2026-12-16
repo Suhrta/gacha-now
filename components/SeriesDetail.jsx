@@ -29,7 +29,7 @@ import FilterTabs from "./FilterTabs";
 import AdUnit, { useInFeedGrid } from "./AdUnit";
 import { HubLead, HubDetails } from "./HubInfo";
 import products from "../data/products.json";
-import { browsableSeries, getSeriesBySlug, filterProductsBySeries } from "../data/series";
+import { browsableSeries, getSeriesBySlug, filterProductsBySeries, filterKinProducts } from "../data/series";
 import { getStatus, sortByNewest, sortByPopular } from "../lib/product-status";
 import { genreOf, genreCounts } from "../lib/genre";
 
@@ -171,6 +171,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
   const name = series ? series.name : decodeURIComponent(slug);
   const intro = series ? series.intro : null;
   const browse = !!(series && series.browse);
+  const kinItems = browse ? sortByNewest(filterKinProducts(products, series)) : [];
   const others = browsableSeries().filter((s) => s.slug !== slug);
   const related = series && series.related
     ? series.related
@@ -347,6 +348,21 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
 
         {/* 掲載が少なくて帯を挟む行が無いページ。ここだけグリッドの直下に落とす */}
         {shown.length > 0 && shown.length <= firstBandAt && <AdUnit name="inFeed" />}
+
+        {/* 他メーカーの同じ種類のチャーム（data/series.js の kin に理由） */}
+        {kinItems.length > 0 && (
+          <section id="kin" className="relative z-[1] mt-8 scroll-mt-4">
+            <h2 className="text-sm font-bold text-brand-text mb-1 px-1">
+              {series.kin.title}（{kinItems.length}件）
+            </h2>
+            <p className="text-[11px] text-brand-sub leading-relaxed mb-2.5 px-1">{series.kin.note}</p>
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3">
+              {kinItems.map((p, i) => (
+                <GachaMachine key={p.id} product={p} index={i} onClick={setSelected} />
+              ))}
+            </div>
+          </section>
+        )}
 
         {browse && (
           <>

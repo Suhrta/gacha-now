@@ -45,6 +45,17 @@ export const SERIES = [
     // 2026-12-16: Googleのクリックの約7割がこのページに来るのに、ファーストビューが導線カード4枚で
     // 埋まっていて絞り込みも無かった（components/SeriesDetail.jsx に経緯）。
     browse: true,
+    // 同じ「バッグや傘に付ける目印チャーム」を他メーカーが別の名前で出しているもの。
+    // 一覧の下に別の欄として並べる（上はバンダイ中心のまま。正式名で探す人の意図をぼかさない）。
+    // 2026-12-16: 競合 gacha-island は「めじるしアクセサリー系」に19社以上・約1,700件を載せ、
+    // 主クエリで公式の次に入っている。うちは名前に「めじるし」を含む2社分だけだった。
+    // 「スタンドマーカー」はカードゲームの目印（アクリルスタンド）で、チャームではないので外す。
+    kin: {
+      title: "ほかのメーカーのめじるし系チャーム",
+      note: "マーカーチャーム・つながリングチャーム・フィギュアマーカーなど、名前は違っても同じようにバッグや傘の持ち手に付けて目印にできるガチャです。",
+      pattern: "マーカー|つながリング|ここだよますこっと|アピるチャーム|マークチャーム|マイマーク|目印",
+      exclude: "めじるし|スタンドマーカー",
+    },
     intro:
       "めじるしアクセサリーは、バッグやポーチの持ち手につけて“自分の目印”にできるラバー製のチャームシリーズで、めじるしチャーム・目印チャーム・目印アクセサリーとも呼ばれます。サンリオ・ディズニー・ワンピースから音楽アーティストとのコラボまで膨大なラインナップがあり、ガチャガチャの定番中の定番として絶大な人気を誇ります。このページではバンダイの「めじるしアクセサリー」を中心に、タカラトミーアーツの「めじるしガチャマスコット」など同じ仕掛けのシリーズもあわせて掲載しています。",
     // 表記ゆれのクエリが約1,300表示あるのに順位9〜14位と明確に低い
@@ -188,6 +199,14 @@ export function browsableSeries() {
 export function filterProductsBySeries(products, series) {
   const re = new RegExp(series.pattern);
   return products.filter((p) => re.test(p.name));
+}
+
+// シリーズの「系」（別名で出ている同じ種類の商品）。本体と重複しないよう exclude で外す
+export function filterKinProducts(products, series) {
+  if (!series || !series.kin) return [];
+  const re = new RegExp(series.kin.pattern);
+  const ex = series.kin.exclude ? new RegExp(series.kin.exclude) : null;
+  return products.filter((p) => re.test(p.name) && !(ex && ex.test(p.name)));
 }
 
 // 商品が属するシリーズ（item ページのシリーズ導線用）。
