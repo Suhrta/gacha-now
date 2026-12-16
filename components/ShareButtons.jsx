@@ -135,6 +135,22 @@ export default function ShareButtons({ product, placement, variant = "inline" })
     }
   };
 
+  // variant="link": レシート最下部の小リンク行に置く「共有」1つだけ。
+  // 2026-12-17: GA4 の過去90日で share_click 72回 / receipt_view 39,243回（0.18%）。
+  // X・LINE・コピー・その他の丸ボタン4つは場所に見合わないので、端末の共有メニュー（無ければURLコピー）に畳んだ。
+  if (variant === "link") {
+    return (
+      <button
+        type="button"
+        onClick={(e) => { e.stopPropagation(); canNativeShare ? nativeShare() : copyLink(); }}
+        className="bg-transparent border-0 p-0 cursor-pointer font-sans text-xs"
+        style={{ color: "#9B8978" }}
+      >
+        {copied ? "✓ リンクをコピーしました" : "↗ 共有"}
+      </button>
+    );
+  }
+
   // label = PCのカード用（幅があるので説明的に）、short = スマホのアイコン下用
   const items = [
     {

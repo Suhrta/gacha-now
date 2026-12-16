@@ -320,7 +320,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
 
   const placement = isPage ? "receipt_page" : "receipt_modal";
   // 発売ステータスに合わせてCTA文言を変える（買えるか？という不安に答える）
-  const rakutenLabel = getStatus(product) === "upcoming" ? "📅 楽天で予約できるか見る" : "🛒 楽天で在庫を見る";
+  // 横並びで幅が狭いので短く
+  const rakutenLabel = getStatus(product) === "upcoming" ? "楽天で予約を見る" : "楽天で在庫を見る";
 
   const clampStyle = isPage
     ? undefined
@@ -346,7 +347,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   // モバイル: タイトル横に✕（縦スペース節約）
   const nameRowMobile = (
     <div className="flex items-start gap-2 mb-1.5">
-      <div className="flex-1 font-sans text-[13px] font-bold text-brand-text leading-snug" style={clampStyle}>
+      <div className="flex-1 font-sans text-[15px] font-bold text-brand-text leading-snug" style={clampStyle}>
         <ProductName name={product.name} />
       </div>
       {closeBtn}
@@ -393,11 +394,6 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               </div>
             )}
 
-            {/* 共有（PC）。画像下に余白ができるカラムなので、ここを使う。
-                モバイルは1カラムで画像直下が商品情報になるため情報カラム末尾に出す。 */}
-            <div className="hidden md:block">
-              <ShareButtons product={product} placement={placement} variant="card" />
-            </div>
           </div>
 
           {/* 右カラム: 情報 */}
@@ -405,25 +401,47 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
             {/* 商品名（デスクトップ・✕は上段） */}
             <div className="hidden md:block">{nameRowDesktop}</div>
 
+            {/* 要点（発売・価格と種類・サイズ・対象年齢）を画像の直下に。
+                2026-12-17: 以前は紹介文の下に10pxの縦リストで置いていて、開いた最初の画面に価格しか入らなかった。
+                買うか決めるための情報なので、紹介文より先に、読める大きさで出す。
+                サイズ・対象年齢は収集元の公式ページから取れた商品だけ（scripts/official-info.js） */}
+            {(() => {
+              const facts = [
+                { l: "発売", v: product.releaseWeek || "未定" },
+                { l: "価格", v: [product.price ? `¥${product.price}` : null, product.types ? `全${product.types}種` : null].filter(Boolean).join(" / ") || "—" },
+                ...(product.size ? [{ l: "サイズ", v: product.size }] : []),
+                ...(product.ageRating ? [{ l: "対象年齢", v: product.ageRating }] : []),
+              ];
+              return (
+                <dl className="grid grid-cols-2 gap-px m-0 mb-3 rounded-lg overflow-hidden" style={{ background: "#EFE6DA", border: "1px solid #EFE6DA" }}>
+                  {facts.map((r) => (
+                    <div key={r.l} className="px-2.5 py-1.5" style={{ background: "#FFFFFF" }}>
+                      <dt className="font-sans text-[10px] md:text-[11px] text-brand-sub">{r.l}</dt>
+                      <dd className="m-0 font-sans text-[13px] md:text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
+                    </div>
+                  ))}
+                </dl>
+              );
+            })()}
+
             {/* 説明文は1つだけ表示する。
                 公式紹介文とAI生成文を併記したところ、同じことを2回言っていて
                 読み手には区別がつかなかったため統合した（2026-08-07）。
-                公式があればそれを使う（一次情報で事実として強い）。無い商品は
-                AI生成文にフォールバックする。
-                なお meta description には常に AI生成文（product.description）を使う。
-                公式文をそのまま meta に入れるとメーカー公式サイトと重複するため。 */}
+                公式があればそれを使う（一次情報で事実として強い）。無い商品は AI生成文にフォールバックする。
+                なお meta description には常に AI生成文（product.description）を使う
+                （公式文をそのまま meta に入れるとメーカー公式サイトと重複するため）。
+                色付きの枠はやめ、3行で畳む（公式文は最大551字ある）。 */}
             {(product.officialDescription || product.description) && (
-              <div className="mb-2" style={{ padding: "6px 10px", background: "#FFF4E8", borderRadius: 8, border: "1px solid #F0E6D6" }}>
-                {/* 長い紹介文は畳む。公式文は最大551字あり、そのまま出すと
-                    価格・発売日といった判断材料が画面外へ押し出されるため。 */}
+              <div className="mb-3">
                 <ExpandableText
-                  className="font-sans text-[10px] md:text-sm"
-                  style={{ color: "#6B5B4E", lineHeight: 1.7 }}
+                  lines={3}
+                  className="font-sans text-xs md:text-sm"
+                  style={{ color: "#6B5B4E", lineHeight: 1.75 }}
                 >
-                  💬 {product.officialDescription || product.description}
+                  {product.officialDescription || product.description}
                 </ExpandableText>
                 {product.officialDescription && (
-                  <div className="font-sans text-[9px] md:text-[10px] mt-1.5 text-right" style={{ color: "#A89880" }}>
+                  <div className="font-sans text-[10px] mt-1 text-right" style={{ color: "#A89880" }}>
                     出典: {(product.source || "メーカー").replace(/公式$/, "")}公式サイト
                   </div>
                 )}
@@ -434,11 +452,11 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 キャラクター名が入るため「○○ ガチャ」級の検索面をこのページが持てる。
                 掲載しているメーカーが限られるので、取れている商品だけ表示する。 */}
             {isPage && product.lineup?.length > 0 && (
-              <div className="mb-2" style={{ padding: "8px 10px", background: "#FFFDF7", borderRadius: 8, border: "1px solid #F0E6D6" }}>
-                <h2 className="font-sans font-bold text-[11px] md:text-sm mb-1.5" style={{ color: "#6B5B4E" }}>
+              <div className="mb-3 pt-2.5" style={{ borderTop: "1px solid #EFE6DA" }}>
+                <h2 className="font-sans font-bold text-xs md:text-sm mb-1.5" style={{ color: "#6B5B4E" }}>
                   ラインナップ全{product.lineup.length}種
                 </h2>
-                <ul className="font-sans text-[10px] md:text-sm m-0 pl-0 list-none" style={{ color: "#6B5B4E", lineHeight: 1.9 }}>
+                <ul className="font-sans text-xs md:text-sm m-0 pl-0 list-none" style={{ color: "#6B5B4E", lineHeight: 1.9 }}>
                   {product.lineup.map((name) => (
                     <li key={name} className="flex gap-1.5">
                       <span style={{ color: "#C9B79C" }}>◆</span>
@@ -449,64 +467,38 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               </div>
             )}
 
-            <div className="border-b border-dashed border-cream-border mb-1.5 md:mb-3" />
-
-            {[
-              { l: "価格", v: `¥${product.price}` },
-              ...(product.types ? [{ l: "種類", v: `全${product.types}種` }] : []),
-              // サイズ・対象年齢は収集元の公式ページから取得した一次情報
-              // （scripts/official-info.js）。掲載が無いメーカーもあるので都度判定する。
-              ...(product.size ? [{ l: "サイズ", v: product.size }] : []),
-              ...(product.ageRating ? [{ l: "対象年齢", v: product.ageRating }] : []),
-              { l: "発売", v: product.releaseWeek },
-            ].map((r) => (
-              <div key={r.l} className="flex justify-between py-1.5 md:py-2 border-b border-dotted border-cream-border">
-                <span className="font-sans text-[10px] md:text-xs text-brand-sub">{r.l}</span>
-                <span className="font-sans text-[10px] md:text-xs text-brand-text">{r.v}</span>
-              </div>
-            ))}
-
-            {/* 店舗検索（EC導線より控えめなトーン） */}
+            {/* 店舗検索（EC導線より控えめに、枠線だけ） */}
             {shopUrl && (
               <a href={shopUrl} target="_blank" rel="noopener noreferrer"
-                className="flex flex-col items-center justify-center w-full py-2 mt-2 rounded-lg no-underline font-sans text-[11px] md:text-xs"
-                style={{ background: "#F3F8F4", color: "#5B8C6D" }}>
+                className="flex flex-col items-center justify-center w-full py-2 rounded-lg no-underline font-sans text-xs"
+                style={{ border: "1px solid #CFE3D5", color: "#4F7F61", background: "#FFFFFF" }}>
                 <span>🏪 近くの店舗を探す</span>
                 {product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") && (
-                  <span className="text-[9px] md:text-[10px] mt-0.5 opacity-70">
+                  <span className="text-[10px] mt-0.5 opacity-70">
                     ※ページ内「この商品の取扱店舗」から検索
                   </span>
                 )}
               </a>
             )}
 
-            {/* 共有（モバイル）。PCでは画像下の余白に枠付きで置くのでここには出さない */}
-            <div className="md:hidden">
-              <ShareButtons product={product} placement={placement} />
-            </div>
-
-            {/* お気に入り・公式サイト・閉じる（最下部の小リンク） */}
-            <div className="flex items-center justify-center gap-6 mt-2.5">
+            {/* お気に入り・共有・公式サイト（最下部の小リンク1行）。
+                閉じるは商品名の横の✕と背景タップで足りるのでここには置かない */}
+            <div className="flex items-center justify-center flex-wrap gap-x-5 gap-y-1 mt-3">
               {onToggleFavorite && (
                 <button
                   onClick={(e) => { e.stopPropagation(); onToggleFavorite(product.id); }}
-                  className="bg-transparent border-0 p-0 cursor-pointer font-sans text-[10px] md:text-xs"
+                  className="bg-transparent border-0 p-0 cursor-pointer font-sans text-xs"
                   style={{ color: isFavorite ? "#D4910A" : "#9B8978" }}
                 >
-                  {isFavorite ? "⭐ お気に入り済み" : "☆ お気に入りに登録"}
+                  {isFavorite ? "⭐ お気に入り済み" : "☆ お気に入り"}
                 </button>
               )}
+              <ShareButtons product={product} placement={placement} variant="link" />
               {product.sourceUrl && (
                 <a href={product.sourceUrl} target="_blank" rel="noopener noreferrer"
-                  className="no-underline font-sans text-[10px] md:text-xs" style={{ color: "#9B8978" }}>
+                  className="no-underline font-sans text-xs" style={{ color: "#9B8978" }}>
                   🔗 公式サイト
                 </a>
-              )}
-              {onClose && (
-                <button onClick={close}
-                  className="bg-transparent border-0 p-0 cursor-pointer font-sans text-[10px] md:text-xs text-brand-sub">
-                  ✕ 閉じる
-                </button>
               )}
             </div>
           </div>
@@ -520,29 +512,27 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
             🎁 ダブりなし{product.types ? `全${product.types}種` : ""}コンプセットの取扱あり
           </div>
         )}
-        <a href={rakutenSearchUrl(product.name, placement)}
-          target="_blank" rel="nofollow sponsored noopener"
-          onClick={() => trackAffiliateClick("rakuten", placement, product)}
-          className="block w-full py-3 md:py-3.5 rounded-lg font-sans text-[13px] md:text-base font-bold text-white text-center no-underline"
-          style={{
-            background: "linear-gradient(135deg, #E60000, #BF0000)",
-            boxShadow: "0 3px 0 #8C0000, 0 4px 12px rgba(191,0,0,0.3)",
-          }}>
-          {rakutenLabel}
-        </a>
-        {amazonSearchUrl(amazonQuery(product.name, product.brand)) && (
-          <a href={amazonSearchUrl(amazonQuery(product.name, product.brand))}
+        {/* 楽天とAmazonを1行に並べ、高さを半分にする（2026-12-17）。
+            縦積みの立体ボタン2つでモーダルの約4分の1を常に使っていた。
+            主役は楽天のまま（幅3:2・赤）。Amazonが出せない商品は楽天が全幅になる */}
+        <div className="flex gap-2">
+          <a href={rakutenSearchUrl(product.name, placement)}
             target="_blank" rel="nofollow sponsored noopener"
-            onClick={() => trackAffiliateClick("amazon", placement, product)}
-            className="block w-full py-3 md:py-3.5 mt-1.5 rounded-lg font-sans text-[13px] md:text-base font-bold text-center no-underline"
-            style={{
-              background: "linear-gradient(135deg, #FFA41C, #FF8F00)",
-              boxShadow: "0 3px 0 #C46A00, 0 4px 12px rgba(255,143,0,0.3)",
-              color: "#2E1A00",
-            }}>
-            📦 Amazonで探す
+            onClick={() => trackAffiliateClick("rakuten", placement, product)}
+            className="flex-[3] block py-2.5 md:py-3 rounded-lg font-sans text-[13px] md:text-base font-bold text-white text-center no-underline"
+            style={{ background: "#D60000" }}>
+            {rakutenLabel}
           </a>
-        )}
+          {amazonSearchUrl(amazonQuery(product.name, product.brand)) && (
+            <a href={amazonSearchUrl(amazonQuery(product.name, product.brand))}
+              target="_blank" rel="nofollow sponsored noopener"
+              onClick={() => trackAffiliateClick("amazon", placement, product)}
+              className="flex-[2] block py-2.5 md:py-3 rounded-lg font-sans text-[13px] md:text-base font-bold text-center no-underline"
+              style={{ background: "#FFA41C", color: "#2E1A00" }}>
+              Amazon
+            </a>
+          )}
+        </div>
       </div>
 
       <div className="w-full shrink-0" style={{ height: 10, background: zigzagBottom, backgroundSize: "16px 10px", backgroundRepeat: "repeat-x" }} />
