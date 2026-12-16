@@ -6,7 +6,9 @@
 // 競合（gacha-island）のスマホ表示を見比べると、見やすさの差は装飾ではなく情報の並べ方だった:
 //   - 画像の角に「何の商品か」のタグ
 //   - 太字の商品名（2行まで）
-//   - 発売／価格・種類／メーカーを左揃えの表で揃える（指で流しながら比べられる）
+//   - 発売／価格・種類を左揃えの表で揃える（指で流しながら比べられる）
+//     競合はメーカー行も出しているが、買う人はメーカーで選ばない（どの店のどの台かで探す）ので外した。
+//     行を減らしてカードを低くし、1画面に入る件数を増やすほうを取る（2026-12-17）
 // 見た目（配色・ロゴ）はうちのまま、この並べ方だけを取り入れる。
 // 上端の色帯（product.color）は筐体の名残として残し、一覧のリズムとブランドらしさを保つ。
 //
@@ -18,14 +20,6 @@ import NoImage from "./NoImage";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
 import { isPopular } from "../lib/popularity";
 import { genreOf, genreShortLabel } from "../lib/genre";
-
-// 「バンダイ公式」→「バンダイ」。収集元の名前をそのままメーカー名として出す
-// 長い社名は略す（カードの幅で切れるため）
-const MAKER_SHORT = { "ブシロードクリエイティブ": "ブシロード" };
-function makerOf(product) {
-  const m = (product.source || "").replace(/公式$/, "").trim();
-  return MAKER_SHORT[m] || m || "—";
-}
 
 // 画像に重ねるタグ。ブランドが分かればIP名、分からなければジャンル
 function tagOf(product) {
@@ -55,7 +49,6 @@ export default function ProductCard({ product, index, onClick, isFavorite = fals
   const rows = [
     { k: "発売", v: product.releaseWeek || "未定" },
     { k: "価格", v: priceText(product) },
-    { k: "メーカー", v: makerOf(product) },
   ];
 
   return (
@@ -133,7 +126,7 @@ export default function ProductCard({ product, index, onClick, isFavorite = fals
         </div>
       </div>
 
-      {/* 発売／価格・種類／メーカー */}
+      {/* 発売／価格・種類 */}
       <dl className="mx-2.5 mt-1.5 mb-2.5 border border-[#EFE8DE] rounded-md overflow-hidden">
         {rows.map((r) => (
           <div key={r.k} className="flex text-[11px] leading-tight border-b border-[#EFE8DE] last:border-b-0">
