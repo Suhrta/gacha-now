@@ -47,8 +47,6 @@ function OpenCapsule({ size = 52 }) {
       >
         <InstaIcon size={s * 0.46} />
       </span>
-      {/* キラキラ */}
-      <span className="absolute" style={{ left: s * 0.02, top: s * 0.1, fontSize: s * 0.22, lineHeight: 1 }}>✨</span>
       {/* 上フタ（開いて転がっている） */}
       <span
         className="absolute"

@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import Icon from "./Icon";
 
 export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) {
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -70,13 +71,13 @@ export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) 
             aria-label="検索"
             className="w-9 h-9 rounded-full flex items-center justify-center hover:bg-cream-dark transition-colors cursor-pointer bg-transparent border-none"
           >
-            <span className="text-base">🔍</span>
+            <Icon name="search" size={18} className="text-brand-text" />
           </button>
           <button
             onClick={handleFavorites}
             className="hidden md:inline-flex items-center gap-1 text-sm text-brand-sub hover:text-brand-text transition-colors cursor-pointer bg-transparent border-none px-1"
           >
-            <span>♡</span>
+            <Icon name="heart" />
             <span>お気に入り</span>
           </button>
           <button
@@ -131,7 +132,7 @@ export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) 
               onClick={handleFavorites}
               className="text-left text-sm text-brand-text bg-transparent border-none p-0 py-1 cursor-pointer"
             >
-              ♡ お気に入り
+              お気に入り
             </button>
           </div>
         </div>

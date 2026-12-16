@@ -61,7 +61,7 @@ export default function NewArrivalModal({ products, onOpenReceipt }) {
         {/* ヘッダー */}
         <div style={{ textAlign: "center", padding: "14px 16px 8px" }}>
           <div className="font-sans" style={{ fontSize: 14, color: "#E8756D", letterSpacing: 2 }}>
-            🎪 今日の注目ガチャ
+            今日の注目ガチャ
           </div>
         </div>
 
@@ -88,7 +88,6 @@ export default function NewArrivalModal({ products, onOpenReceipt }) {
         {product.description && (
           <div style={{ margin: "4px 16px 0", padding: "10px 14px", background: "#FFF4E8", borderRadius: 10, border: "1.5px solid #F0E6D6" }}>
             <div style={{ display: "flex", alignItems: "flex-start", gap: 6 }}>
-              <span style={{ fontSize: 14, flexShrink: 0 }}>💬</span>
               <div className="font-sans" style={{ fontSize: 10, color: "#6B5B4E", lineHeight: 1.7 }}>
                 {product.description}
               </div>
@@ -99,11 +98,11 @@ export default function NewArrivalModal({ products, onOpenReceipt }) {
         {/* 価格・種類 */}
         <div style={{ display: "flex", justifyContent: "center", gap: 12, padding: "10px 16px 4px" }}>
           <span className="font-sans" style={{ fontSize: 11, color: "#9B8978" }}>
-            💰 {product.price}円
+            {product.price}円
           </span>
           {product.types ? (
             <span className="font-sans" style={{ fontSize: 11, color: "#9B8978" }}>
-              🎯 全{product.types}種
+              全{product.types}種
             </span>
           ) : null}
           <span className="font-sans" style={{ fontSize: 11, color: "#9B8978" }}>

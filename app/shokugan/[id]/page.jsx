@@ -208,7 +208,6 @@ export default function ShokuganItemPage({ params }) {
                   rel="nofollow sponsored noopener noreferrer"
                   className="flex items-center gap-2 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
                 >
-                  <span className="text-lg shrink-0">📦</span>
                   <span className="text-xs font-bold text-brand-text leading-snug">
                     BOX（箱買い）を楽天で探す
                     <span className="text-brand-sub font-normal ml-1">{item.rakutenBoxCount}件</span>
@@ -222,7 +221,6 @@ export default function ShokuganItemPage({ params }) {
                 rel="nofollow sponsored noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-3 bg-white border-2 border-cream-border rounded-xl no-underline hover:border-brand-accent transition-colors"
               >
-                <span className="text-lg shrink-0">🔍</span>
                 <span className="text-xs font-bold text-brand-text leading-snug">
                   単品を楽天で探す
                   {item.rakutenCount ? (

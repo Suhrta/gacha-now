@@ -232,7 +232,7 @@ export default function ItemPage({ params }) {
               href={`/series/${s.slug}`}
               className="px-3 py-1.5 bg-white border border-cream-border rounded-full text-xs text-brand-text no-underline hover:border-brand-accent transition-colors"
             >
-              🎁 {s.name}シリーズ一覧
+              {s.name}シリーズ一覧
             </Link>
           ))}
           {releaseMonth && (

@@ -30,7 +30,7 @@ export default function ShokuganCard({ item }) {
           className="w-full aspect-square rounded-md bg-cream-dark flex items-center justify-center"
           aria-hidden="true"
         >
-          <span style={{ fontSize: 24 }}>🍬</span>
+          <span className="font-sans text-[10px] text-brand-sub">画像なし</span>
         </div>
       )}
 

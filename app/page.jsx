@@ -14,6 +14,7 @@ import { CHARACTERS } from "../data/characters";
 import { SERIES } from "../data/series";
 import { getAllReleaseMonths, formatYearMonth } from "../lib/release";
 import { getStatus, sortProducts } from "../lib/product-status";
+import Icon from "../components/Icon";
 
 // 1ページの表示件数。グリッドは 2/3/4/6 列に変化するので、
 // どの段でも行が埋まるよう 12 の倍数に揃えている（5列のときだけ端数が出る）。
@@ -122,7 +123,7 @@ const STATUS_TABS = [
   { key: "all", label: "すべて" },
   { key: "available", label: "発売中" },
   { key: "new", label: "新作" },
-  { key: "upcoming", label: "発売予定 ⭐" },
+  { key: "upcoming", label: "発売予定" },
   { key: "favorites", label: "お気に入り" },
 ];
 
@@ -299,10 +300,10 @@ export default function HomePage() {
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
             <span style={{ position: 'absolute', top: '8%',  left: '6%',  fontSize: 18, color: '#FBCFE8' }}>✦</span>
             <span style={{ position: 'absolute', top: '18%', left: '52%', fontSize: 14, color: '#FDE68A' }}>✦</span>
-            <span style={{ position: 'absolute', top: '12%', right: '4%', fontSize: 22, color: '#FCD34D' }}>✨</span>
+            <span style={{ position: 'absolute', top: '12%', right: '4%', fontSize: 22, color: '#FCD34D' }}>✦</span>
             <span style={{ position: 'absolute', bottom: '20%', left: '8%', fontSize: 16, color: '#A7F3D0' }}>✦</span>
             <span style={{ position: 'absolute', bottom: '12%', left: '40%', fontSize: 14, color: '#BFDBFE' }}>✦</span>
-            <span style={{ position: 'absolute', bottom: '30%', right: '10%', fontSize: 18, color: '#FBCFE8' }}>✨</span>
+            <span style={{ position: 'absolute', bottom: '30%', right: '10%', fontSize: 18, color: '#FBCFE8' }}>✦</span>
             <span style={{ position: 'absolute', top: '30%', left: '15%', width: 6, height: 6, borderRadius: '50%', background: '#FECACA', display: 'inline-block' }} />
             <span style={{ position: 'absolute', top: '40%', right: '20%', width: 5, height: 5, borderRadius: '50%', background: '#BFDBFE', display: 'inline-block' }} />
             <span style={{ position: 'absolute', bottom: '15%', left: '60%', width: 7, height: 7, borderRadius: '50%', background: '#FDE68A', display: 'inline-block' }} />
@@ -366,7 +367,7 @@ export default function HomePage() {
               {/* 検索バー */}
               <div className="mt-3 md:mt-4">
                 <div className="bg-white rounded-full border border-cream-border pl-3 pr-1 py-1 flex items-center gap-1.5 min-w-0">
-                  <span className="text-brand-sub shrink-0">🔍</span>
+                  <Icon name="search" className="text-brand-sub" />
                   <input
                     ref={heroSearchRef}
                     type="text"
@@ -439,7 +440,7 @@ export default function HomePage() {
 
         <div className="font-sans text-xs text-brand-sub mb-2.5 px-1 relative">
           {statusTab === "favorites"
-            ? `⭐ ${filtered.length}件のお気に入り`
+            ? `${filtered.length}件のお気に入り`
             : `${filtered.length}件 ── タップで詳しく！`
           }
         </div>
@@ -498,11 +499,11 @@ export default function HomePage() {
         {filtered.length === 0 && (
           <div className="text-center py-10 text-brand-sub font-sans text-sm leading-[2.2]">
             {statusTab === "favorites" ? (
-              <>⭐<br />お気に入りはまだないよ<br />商品をタップして⭐で登録しよう！</>
+              <>お気に入りはまだないよ<br />商品をタップして☆で登録しよう！</>
             ) : searchQuery ? (
-              <>🔍<br />「{searchQuery}」の<br />商品は見つからなかったよ</>
+              <>「{searchQuery}」の<br />商品は見つからなかったよ</>
             ) : (
-              <>🎪<br />このカテゴリの<br />商品はまだないよ</>
+              <>このカテゴリの<br />商品はまだないよ</>
             )}
           </div>
         )}
@@ -524,7 +525,6 @@ export default function HomePage() {
           onClick={() => trackHubClick("/shokugan", "/shokugan", "all")}
           className="mt-12 flex items-center gap-2 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
         >
-          <span className="text-lg shrink-0">🍬</span>
           <span className="text-xs font-bold text-brand-text leading-snug">
             食玩（ウエハース・シール付きなど）の新作もチェックする
           </span>

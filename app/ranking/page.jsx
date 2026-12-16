@@ -86,7 +86,7 @@ export default function RankingPage() {
             {UPCOMING.length >= 4 && (
               <section className="mt-10 px-1 relative z-[1]">
                 <h2 className="text-sm font-bold text-brand-text mb-3 border-l-4 border-brand-accent pl-3">
-                  👀 発売前から注目されているガチャ
+                  発売前から注目されているガチャ
                 </h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-3">
                   {UPCOMING.map((p, i) => (
@@ -122,7 +122,7 @@ export default function RankingPage() {
           </>
         ) : (
           <div className="text-center py-10 text-brand-sub font-pixel text-[11px] leading-[2.2] relative z-[1]">
-            📊<br />ランキングは<br />じゅんび中だよ
+            ランキングは<br />じゅんび中だよ
           </div>
         )}
 

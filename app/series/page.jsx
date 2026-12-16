@@ -22,7 +22,7 @@ export default function SeriesIndexPage() {
       </Link>
 
       <div className="mt-6 text-center">
-        <h1 className="font-pixel text-[14px] text-brand-accent">🎁 シリーズ特集</h1>
+        <h1 className="font-pixel text-[14px] text-brand-accent">シリーズ特集</h1>
         <p className="font-pixel text-[10px] text-brand-sub mt-2 tracking-[1px]">
           さくひんを またぐ にんき シリーズ
         </p>

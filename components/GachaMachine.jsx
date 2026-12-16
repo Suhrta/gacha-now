@@ -4,6 +4,7 @@ import NoImage from "./NoImage";
 import ProductName from "./ProductName";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
 import { isPopular } from "../lib/popularity";
+import Icon from "./Icon";
 
 export default function GachaMachine({ product, index, onClick, isFavorite = false }) {
   // HOT は GA4 実測の人気フラグ（データが無い間は従来の決め打ちブランド）
@@ -103,7 +104,7 @@ export default function GachaMachine({ product, index, onClick, isFavorite = fal
             {hot && (
               <span className="font-sans text-[10px] px-1.5 py-0.5 rounded-md animate-hot"
                 style={{ background: "#E8756D", color: "#fff", letterSpacing: 0.5 }}>
-                🔥HOT
+                HOT
               </span>
             )}
             {/* 発売週は一覧で一番見られる情報なので 12px を下回らせない。
@@ -134,7 +135,7 @@ export default function GachaMachine({ product, index, onClick, isFavorite = fal
               fontSize: 12,
               color: "#F5A623",
               filter: "drop-shadow(0 1px 2px rgba(245,166,35,0.4))",
-            }}>⭐</span>
+            }}><Icon name="star" filled /></span>
           )}
           <div style={{
             position: "relative", width: 36, height: 36,

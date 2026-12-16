@@ -82,7 +82,7 @@ export default function ReleaseMonthPage() {
 
         {items.length === 0 && (
           <div className="text-center py-10 text-brand-sub font-pixel text-[11px] leading-[2.2]">
-            😢<br />このつきの<br />しんさくは まだ ないよ
+            このつきの<br />しんさくは まだ ないよ
           </div>
         )}
 

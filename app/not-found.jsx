@@ -8,7 +8,6 @@ export const metadata = {
 export default function NotFound() {
   return (
     <div className="text-center py-24 px-4">
-      <div className="text-5xl mb-4">🎪</div>
       <div className="font-pixel text-[12px] text-brand-text mb-2">404</div>
       <p className="text-sm text-brand-sub leading-relaxed mb-6">
         お探しのページは見つかりませんでした。

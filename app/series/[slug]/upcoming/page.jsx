@@ -134,7 +134,6 @@ export default function SeriesUpcomingPage({ params }) {
           href={`/series/${series.slug}`}
           className="relative z-[1] flex items-center gap-2 mb-5 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
         >
-          <span className="text-lg shrink-0">🎰</span>
           <span className="text-xs font-bold text-brand-text leading-snug">
             いま回せる{series.name}{liveCount}件を価格・発売週つきで見る
           </span>
@@ -145,7 +144,7 @@ export default function SeriesUpcomingPage({ params }) {
         <CharacterAffiliateCTA
           name={series.name}
           intent="series_upcoming"
-          title={`📅 発売前の${series.name}を予約できるか通販で見る`}
+          title={`発売前の${series.name}を予約できるか通販で見る`}
           note="※アフィリエイトリンクです。発売前の商品はショップによって予約を受け付けていることがあります。"
         />
 
@@ -185,7 +184,6 @@ export default function SeriesUpcomingPage({ params }) {
             href={`/series/${series.slug}/history`}
             className="relative z-[1] flex items-center gap-2 mb-5 px-4 py-3 bg-white border-2 border-cream-border rounded-xl no-underline hover:border-brand-accent transition-colors"
           >
-            <span className="text-lg shrink-0">📚</span>
             <span className="text-xs font-bold text-brand-text leading-snug">
               過去に出た{series.name}の歴代一覧を見る
             </span>

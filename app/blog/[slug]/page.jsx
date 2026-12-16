@@ -113,7 +113,7 @@ function RakutenButton({ keyword, label }) {
       <span className="text-[9px] font-bold text-white px-1.5 py-0.5 rounded shrink-0" style={{ background: "#BF0000" }}>
         PR
       </span>
-      <span className="text-sm font-bold shrink-0" style={{ color: "#BF0000" }}>🛒 {label}</span>
+      <span className="text-sm font-bold shrink-0" style={{ color: "#BF0000" }}>{label}</span>
       <span className="text-sm shrink-0 ml-auto" style={{ color: "#BF0000" }}>→</span>
     </a>
   );

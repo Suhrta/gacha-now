@@ -82,11 +82,11 @@ export default async function OGImage() {
     ? "今日の新作ガチャ、ぜんぶチェック"
     : "Japan's capsule-toy release tracker";
   const monthBadge = hasJapanese
-    ? `🎪 ${currentMonth}月新作 ${thisMonthCount}件`
-    : `🎪 ${thisMonthCount} new this month`;
+    ? `${currentMonth}月新作 ${thisMonthCount}件`
+    : `${thisMonthCount} new this month`;
   const totalBadge = hasJapanese
-    ? `📦 全${totalItems}件掲載中`
-    : `📦 ${totalItems} items total`;
+    ? `全${totalItems}件掲載中`
+    : `${totalItems} items total`;
 
   const fonts = [];
   if (regular) fonts.push({ name: "NotoJP", data: regular, weight: 500, style: "normal" });

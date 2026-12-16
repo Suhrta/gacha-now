@@ -50,7 +50,7 @@ export default function OperatorPage() {
       </Link>
 
       <div className="mt-6 text-center">
-        <div className="font-pixel text-[14px] text-brand-accent">🏪 運営者情報</div>
+        <div className="font-pixel text-[14px] text-brand-accent">運営者情報</div>
         <div className="font-pixel text-[10px] text-brand-sub mt-2 tracking-[1px]">
           うんえいしゃ じょうほう
         </div>
@@ -61,7 +61,7 @@ export default function OperatorPage() {
         style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
       >
         <h2 className="font-pixel text-[12px] text-brand-accent mb-3 pb-2 border-b-2 border-dashed border-cream-border">
-          ▶ 基本情報
+          ▸ 基本情報
         </h2>
         <dl className="space-y-0">
           {rows.map((r) => (
@@ -84,7 +84,7 @@ export default function OperatorPage() {
             style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
           >
             <h2 className="font-pixel text-[11px] text-brand-accent mb-2 pb-1.5 border-b-2 border-dashed border-cream-border">
-              ▶ {s.title}
+              ▸ {s.title}
             </h2>
             <p className="font-pixel text-[10px] text-brand-text leading-[2.4]">{s.body}</p>
           </section>

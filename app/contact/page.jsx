@@ -19,7 +19,7 @@ export default function ContactPage() {
       </Link>
 
       <div className="mt-6 text-center">
-        <div className="font-pixel text-[14px] text-brand-accent">✉ お問い合わせ</div>
+        <div className="font-pixel text-[14px] text-brand-accent">お問い合わせ</div>
         <div className="font-pixel text-[10px] text-brand-sub mt-2 tracking-[1px]">
           ごいけん・ごようぼう おまちしています
         </div>
@@ -42,7 +42,7 @@ export default function ContactPage() {
           style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
         >
           <h2 className="font-pixel text-[12px] text-brand-accent mb-4 pb-2 border-b-2 border-dashed border-cream-border">
-            ▶ おといあわせフォーム
+            ▸ おといあわせフォーム
           </h2>
           <ContactForm />
         </section>
@@ -52,7 +52,7 @@ export default function ContactPage() {
           style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
         >
           <h2 className="font-pixel text-[12px] text-brand-accent mb-3 pb-2 border-b-2 border-dashed border-cream-border">
-            ▶ 画像・著作権について
+            ▸ 画像・著作権について
           </h2>
           <p className="font-pixel text-[10px] text-brand-text leading-[2.4]">
             当サイトに掲載している商品画像・名称等の著作権は各権利者に帰属します。掲載に問題がある場合は、

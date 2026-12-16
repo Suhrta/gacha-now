@@ -167,7 +167,7 @@ function StoreCard({ store }) {
           rel="noopener noreferrer"
           className="text-[11px] text-brand-accent no-underline"
         >
-          📍 Google マップで見る
+          Google マップで見る
         </a>
         {(store.officialUrl || chain) && (
           <a
@@ -193,7 +193,7 @@ function CompactStore({ store }) {
         rel="noopener noreferrer"
         className="text-xs font-bold text-brand-text no-underline hover:text-brand-accent"
       >
-        {store.name} <span className="text-[10px] text-brand-accent font-normal">📍地図</span>
+        {store.name} <span className="text-[10px] text-brand-accent font-normal">地図</span>
       </a>
       <div className="text-[11px] text-brand-sub leading-relaxed mt-0.5">
         {[store.access, store.machines, store.hours].filter(Boolean).join("・")}
@@ -291,7 +291,6 @@ export default function AreaPage({ params }) {
               href={`/release/${ym}`}
               className="flex items-center gap-2 mt-3 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
             >
-              <span className="text-lg shrink-0">🎰</span>
               <span className="text-xs font-bold text-brand-text leading-snug">
                 {formatYearMonth(ym)}発売のガチャガチャをすべて見る
               </span>

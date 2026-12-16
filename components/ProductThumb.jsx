@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
+import Icon from "./Icon";
 
 /**
  * サムネイル用の商品画像。
@@ -30,7 +31,7 @@ export default function ProductThumb({ product, alt, className = "" }) {
         className={`${className} flex items-center justify-center bg-cream-dark`}
         aria-hidden="true"
       >
-        <span style={{ fontSize: 20 }}>🔒</span>
+        <Icon name="lock" size={18} className="text-brand-sub" />
       </div>
     );
   }

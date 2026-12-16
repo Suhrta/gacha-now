@@ -98,7 +98,7 @@ export default function ContactForm() {
         className="block w-full py-3 bg-brand-accent text-white font-pixel text-[11px] rounded-lg no-underline cursor-pointer"
         style={{ boxShadow: "0 3px 0 #C5534D, 0 4px 12px #E8756D33" }}
       >
-        ✉ メールアプリで送信する
+        メールアプリで送信する
       </button>
 
       <p className="font-pixel text-[9px] text-brand-sub leading-[2] text-center">
@@ -111,7 +111,7 @@ export default function ContactForm() {
         onClick={copyEmail}
         className="flex items-center justify-center gap-2 w-full py-2.5 bg-white border-2 border-cream-border rounded-lg font-pixel text-[10px] text-brand-accent cursor-pointer"
       >
-        📧 {CONTACT_EMAIL}
+        {CONTACT_EMAIL}
         <span className="text-brand-sub">{copied ? "（コピーしました）" : "（タップでコピー）"}</span>
       </button>
     </form>

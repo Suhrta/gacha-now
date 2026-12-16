@@ -31,7 +31,7 @@ export default function CharacterAffiliateCTA({ name, intent = "character", titl
       <div className="rounded-xl border border-cream-border bg-white p-3.5">
         <div className="flex items-center justify-between mb-2">
           <h2 className="text-xs md:text-sm font-bold text-brand-text">
-            {title || `🛍️ ${name}のガチャを通販で探す`}
+            {title || `${name}のガチャを通販で探す`}
           </h2>
           <span
             className="text-[9px] leading-none px-1.5 py-0.5 rounded border border-cream-border text-brand-sub"
@@ -53,7 +53,7 @@ export default function CharacterAffiliateCTA({ name, intent = "character", titl
               boxShadow: "0 2px 0 #8C0000, 0 3px 8px rgba(191,0,0,0.25)",
             }}
           >
-            🛒 楽天市場で探す
+            楽天市場で探す
           </a>
           {amazonSearchUrl(amazonQ) && (
             <a
@@ -68,7 +68,7 @@ export default function CharacterAffiliateCTA({ name, intent = "character", titl
                 color: "#2E1A00",
               }}
             >
-              📦 Amazonで探す
+              Amazonで探す
             </a>
           )}
         </div>

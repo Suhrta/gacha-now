@@ -35,6 +35,7 @@ import products from "../data/products.json";
 import { browsableSeries, getSeriesBySlug, filterProductsBySeries, filterKinProducts } from "../data/series";
 import { getStatus, sortByNewest, sortByPopular } from "../lib/product-status";
 import { genreOf, genreCounts } from "../lib/genre";
+import Icon from "./Icon";
 
 // 近いシリーズ欄の計測。トップの hub_click と同じイベント名で、placement で区別する。
 function trackRelatedClick(from, to) {
@@ -66,18 +67,18 @@ function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLin
   const links = [];
   // 「歴代」「過去」意図のクエリは約1,270表示ある（lib/series-history.js）。
   if (series && series.history && historyTotal) {
-    links.push({ href: `/series/${slug}/history`, icon: "🗂️", label: `歴代の${name}を見る（掲載終了分ふくむ全${historyTotal}件）`, short: `歴代 全${historyTotal}件` });
+    links.push({ href: `/series/${slug}/history`, label: `歴代の${name}を見る（掲載終了分ふくむ全${historyTotal}件）`, short: `歴代 全${historyTotal}件` });
   }
   // 「発売予定」「販売予定」意図のクエリは約2,000表示ある（lib/series-upcoming.js）。
   if (series && series.upcoming && upcomingTotal) {
-    links.push({ href: `/series/${slug}/upcoming`, icon: "📅", label: `これから出る${name}を見る（発売予定${upcomingTotal}件）`, short: `発売予定 ${upcomingTotal}件` });
+    links.push({ href: `/series/${slug}/upcoming`, label: `これから出る${name}を見る（発売予定${upcomingTotal}件）`, short: `発売予定 ${upcomingTotal}件` });
   }
   // 「11月 めじるしアクセサリー」など月別クエリの答え（lib/series-month.js）。
   if (monthLineup) {
-    links.push({ href: "#this-month", anchor: true, icon: "🗓️", label: `${monthLineup.month}月発売の${name}${monthLineup.total}件を発売週ごとに見る`, short: `${monthLineup.month}月発売 ${monthLineup.total}件` });
+    links.push({ href: "#this-month", anchor: true, label: `${monthLineup.month}月発売の${name}${monthLineup.total}件を発売週ごとに見る`, short: `${monthLineup.month}月発売 ${monthLineup.total}件` });
   }
   if (series && series.guide) {
-    links.push({ href: series.guide.url, icon: "🎀", label: series.guide.label, short: "使い方・飾り方" });
+    links.push({ href: series.guide.url, label: series.guide.label, short: "使い方・飾り方" });
   }
   if (links.length === 0) return null;
 
@@ -90,7 +91,6 @@ function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLin
             const cls = "flex items-center gap-1.5 px-3 py-2.5 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors";
             const inner = (
               <>
-                <span className="shrink-0">{l.icon}</span>
                 <span className="text-[11px] font-bold text-brand-text leading-snug">{l.short}</span>
               </>
             );
@@ -109,7 +109,6 @@ function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLin
     const cls = `relative z-[1] flex items-center gap-2 ${i === links.length - 1 ? "mb-4" : "mb-3"} px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors`;
     const inner = (
       <>
-        <span className="text-lg shrink-0">{l.icon}</span>
         <span className="text-xs font-bold text-brand-text leading-snug">{l.label}</span>
         <span className="text-brand-accent text-sm shrink-0 ml-auto">{l.anchor ? "↓" : "→"}</span>
       </>
@@ -280,7 +279,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
           <div className="relative z-[1]">
             {/* 検索 */}
             <div className="bg-white rounded-full border border-cream-border pl-3 pr-1 py-1 flex items-center gap-1.5 min-w-0 mb-3">
-              <span className="text-brand-sub shrink-0">🔍</span>
+              <Icon name="search" className="text-brand-sub" />
               <input
                 type="text"
                 value={query}
@@ -370,7 +369,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
               {browse && i === 6 && showRanking && (
                 <section className="col-span-full my-2 rounded-xl px-3 pt-3 pb-2" style={{ background: "#FFF8E6", border: "1px solid #F2E2B8" }}>
                   <div className="flex items-baseline justify-between mb-2">
-                    <h2 className="m-0 text-sm font-bold text-brand-text">👑 人気TOP10</h2>
+                    <h2 className="m-0 text-sm font-bold text-brand-text">人気TOP10</h2>
                     <Link href="/ranking" className="text-xs text-brand-sub no-underline whitespace-nowrap">ランキングをもっと見る →</Link>
                   </div>
                   <div className="flex gap-2.5 overflow-x-auto pb-2" style={{ scrollbarWidth: "thin" }}>
@@ -397,13 +396,13 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
 
         {items.length === 0 && (
           <div className="text-center py-10 text-brand-sub font-pixel text-[11px] leading-[2.2]">
-            😢<br />このシリーズの<br />しんさくは まだ ないよ
+            このシリーズの<br />しんさくは まだ ないよ
           </div>
         )}
 
         {browse && items.length > 0 && shown.length === 0 && (
           <div className="text-center py-10 text-brand-sub font-sans text-sm leading-[2.2] relative z-[1]">
-            🔍<br />条件に合う{name}は見つからなかったよ<br />
+            条件に合う{name}は見つからなかったよ<br />
             <button
               onClick={resetFilters}
               className="mt-2 px-4 py-1.5 bg-white border-2 border-brand-accent rounded-full text-xs font-bold text-brand-accent cursor-pointer"

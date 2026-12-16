@@ -138,7 +138,6 @@ export default function SeriesHistoryPage({ params }) {
           href={`/series/${series.slug}`}
           className="relative z-[1] flex items-center gap-2 mb-5 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
         >
-          <span className="text-lg shrink-0">🎰</span>
           <span className="text-xs font-bold text-brand-text leading-snug">
             いま回せる{series.name}{liveCount}件を価格・発売週つきで見る
           </span>
@@ -149,7 +148,7 @@ export default function SeriesHistoryPage({ params }) {
         <CharacterAffiliateCTA
           name={series.name}
           intent="series_history"
-          title={`🛍️ 販売が終わった${series.name}を通販で探す`}
+          title={`販売が終わった${series.name}を通販で探す`}
           note="※アフィリエイトリンクです。掲載が終わった商品も、再販品や中古の出品が見つかることがあります。"
         />
 

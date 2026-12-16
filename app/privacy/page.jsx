@@ -52,7 +52,7 @@ export default function PrivacyPage() {
       </Link>
 
       <div className="mt-6 text-center">
-        <div className="font-pixel text-[10px] text-brand-accent">📋 プライバシーポリシー</div>
+        <div className="font-pixel text-[10px] text-brand-accent">プライバシーポリシー</div>
         <div className="font-pixel text-[10px] text-brand-sub mt-2">
           最終更新日: 2026年7月18日
         </div>

@@ -6,6 +6,7 @@ import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product
 import ProductName from "./ProductName";
 import ShareButtons from "./ShareButtons";
 import ExpandableText from "./ExpandableText";
+import Icon from "./Icon";
 
 // rakuten-links.json はコンプセットバッジ表示にのみ使うため遅延読み込みする
 // （初回レシート表示時に非同期チャンクとして取得。初期バンドルには含めない）
@@ -403,7 +404,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               <div className="rounded-lg overflow-hidden mb-2">
                 <div className="w-full flex items-center justify-center" style={{ aspectRatio: "1/1", background: "#FFF8F0" }}>
                   <div className="text-center px-2">
-                    <span style={{ fontSize: 36 }}>🔒</span>
+                    <Icon name="lock" size={28} className="text-brand-sub" />
                     <div className="font-sans text-[10px] md:text-xs text-brand-sub mt-1.5 leading-[1.7]">
                       画像は公式サイトで<br/>ご確認ください
                     </div>
@@ -495,21 +496,21 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                   className="bg-transparent border-0 p-0 cursor-pointer font-sans text-xs"
                   style={{ color: isFavorite ? "#D4910A" : "#9B8978" }}
                 >
-                  {isFavorite ? "⭐ お気に入り済み" : "☆ お気に入り"}
+                  <Icon name="star" filled={isFavorite} className="mr-1" />{isFavorite ? "お気に入り済み" : "お気に入り"}
                 </button>
               )}
               {shopUrl && (
                 <a href={shopUrl} target="_blank" rel="noopener noreferrer"
                   title={product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") ? "ページ内「この商品の取扱店舗」から検索" : undefined}
                   className="no-underline font-sans text-xs" style={{ color: "#4F7F61" }}>
-                  🏪 店舗を探す
+                  <Icon name="store" className="mr-1" />店舗を探す
                 </a>
               )}
               <ShareButtons product={product} placement={placement} variant="link" />
               {officialUrl && (
                 <a href={officialUrl} target="_blank" rel="noopener noreferrer"
                   className="no-underline font-sans text-xs" style={{ color: "#9B8978" }}>
-                  🔗 公式サイト
+                  <Icon name="external" className="mr-1" />公式サイト
                 </a>
               )}
             </div>
@@ -522,7 +523,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
       <div className="w-full shrink-0 px-4 pt-2.5 pb-3 md:px-6" style={{ borderTop: "1px solid #EEE7DD" }}>
         {compset && (
           <div className="font-sans text-[11px] md:text-xs text-center mb-1.5" style={{ color: "#B45309" }}>
-            🎁 ダブりなし{product.types ? `全${product.types}種` : ""}コンプセットの取扱あり
+            ダブりなし{product.types ? `全${product.types}種` : ""}コンプセットの取扱あり
           </div>
         )}
         {/* 楽天とAmazonを1行に並べ、高さを半分にする（2026-12-17）。

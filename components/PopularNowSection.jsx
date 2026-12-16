@@ -18,7 +18,7 @@ export default function PopularNowSection({
   excludeIds = [],
   excludeBrandSlug = null,
   limit = 8,
-  title = "🔥 いま買える人気ガチャ",
+  title = "いま買える人気ガチャ",
   className = "px-1 mt-10 relative z-[1]",
   gridClass = "grid-cols-2 md:grid-cols-4 lg:grid-cols-8",
 }) {

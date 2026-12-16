@@ -1,3 +1,4 @@
+import Icon from "./Icon";
 /**
  * 画像がない / 読み込めなかった場合の共通プレースホルダ。
  *
@@ -12,7 +13,7 @@ export default function NoImage({ emojiSize = 36, background = "#FFF8F0" }) {
       style={{ aspectRatio: "1/1", background }}
     >
       <div className="text-center px-2">
-        <span style={{ fontSize: emojiSize }}>🔒</span>
+        <Icon name="lock" size={emojiSize * 0.8} className="text-brand-sub" />
         <div className="font-sans text-[10px] md:text-xs text-brand-sub mt-1.5 leading-[1.7]">
           画像は公式サイトで
           <br />

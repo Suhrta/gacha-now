@@ -21,6 +21,7 @@ import NoImage from "./NoImage";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
 import { isPopular } from "../lib/popularity";
 import { genreOf, genreShortLabel } from "../lib/genre";
+import Icon from "./Icon";
 
 // 画像に重ねるタグ。ブランドが分かればIP名、分からなければジャンル
 function tagOf(product) {
@@ -133,12 +134,12 @@ export default function ProductCard({ product, index, onClick, href, onNavigate,
             className="absolute top-1.5 left-1.5 font-sans text-[10px] font-bold px-1.5 py-0.5 rounded-md"
             style={{ background: "#E8756D", color: "#fff" }}
           >
-            🔥HOT
+            HOT
           </span>
         )}
         {isFavorite && (
           <span className="absolute bottom-1.5 right-1.5 text-sm" style={{ filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.25))" }}>
-            ⭐
+            <Icon name="star" filled style={{ color: "#F5A623" }} />
           </span>
         )}
       </div>

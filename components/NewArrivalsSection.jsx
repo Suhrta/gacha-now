@@ -7,7 +7,7 @@ export default function NewArrivalsSection({
   excludeIds = [],
   excludeBrandSlug = null,
   limit = 6,
-  title = "🆕 新着ガチャ情報",
+  title = "新着ガチャ情報",
   className = "px-1 mt-10 relative z-[1]",
   gridClass = "grid-cols-2 md:grid-cols-3 lg:grid-cols-6",
 }) {

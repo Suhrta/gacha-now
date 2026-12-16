@@ -74,7 +74,6 @@ export default function BrandPage() {
             href="#archive"
             className="relative z-[1] flex items-center gap-2 mb-3 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
           >
-            <span className="text-lg shrink-0">🗂️</span>
             <span className="text-xs font-bold text-brand-text leading-snug">
               これまでに出た{brandName}のガチャ{ipArchive.total}件を見る
             </span>
@@ -103,7 +102,7 @@ export default function BrandPage() {
 
         {brandProducts.length === 0 && !ipArchive && (
           <div className="text-center py-10 text-brand-sub font-pixel text-[11px] leading-[2.2]">
-            😢<br />この ブランドの<br />しんさくは まだ ないよ
+            この ブランドの<br />しんさくは まだ ないよ
           </div>
         )}
 

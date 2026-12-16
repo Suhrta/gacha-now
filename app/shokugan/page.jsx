@@ -172,7 +172,6 @@ export default function ShokuganPage() {
           href="/"
           className="relative z-[1] flex items-center gap-2 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
         >
-          <span className="text-lg shrink-0">🎰</span>
           <span className="text-xs font-bold text-brand-text leading-snug">
             ガチャガチャの新作もチェックする
           </span>
