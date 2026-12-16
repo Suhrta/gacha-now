@@ -1,22 +1,37 @@
 "use client";
 // シリーズ詳細ページの本体（旧 app/series/[slug]/page.jsx）。
 //
-// クライアント側に置いているのは商品カードの開閉（ReceiptPaper）のためだけ。
+// クライアント側に置いているのは商品カードの開閉（ReceiptPaper）と、
+// browse シリーズの絞り込み（状態・ジャンル・並び替え・検索）のため。
 // 構造化データは app/series/[slug]/page.jsx（サーバー側）が出す。
 // もともと layout.jsx が出していたが、layout は /series/[slug]/history にも
 // 適用されるため、歴代ページに「シリーズの新作ItemList」と
 // 「シリーズページを現在地とするパンくず」が混入していた。
-import { Fragment, useState } from "react";
+//
+// ── 2026-12-16: browse シリーズ（いまは めじるし だけ）をトップ並みにした ──
+// /series/mejirushi はGoogleからのクリックの約7割を受けるサイトの本体だが、
+// ファーストビューが「とは？」と歴代・発売予定・今月・飾り方の導線カード4枚で埋まり、
+// 商品が出てくるのはその後だった。絞り込みも無かった。
+// そこで browse のときは:
+//   上: 検索・状態タブ（すべて／今月の新作／発売予定／発売中）・ジャンル・並び替え → 一覧
+//   下: 今月発売の週別・歴代などへの導線（小さいボタン列）・とは？・近いシリーズ・解説
+// 導線は消していない（ページ内のリンクとして残る）ので、歴代・発売予定ページへの内部リンクは変わらない。
+// ジャンルはブランドを6つに束ねたもの（lib/genre.js に、ブランドで絞らない理由）。
+// 状態の判定と並びはトップと同じもの（lib/product-status.js）。
+import { Fragment, useMemo, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import GachaMachine from "./GachaMachine";
 import ReceiptPaper from "./ReceiptPaper";
 import Footer from "./Footer";
 import Breadcrumb from "./Breadcrumb";
+import FilterTabs from "./FilterTabs";
 import AdUnit, { useInFeedGrid } from "./AdUnit";
 import { HubLead, HubDetails } from "./HubInfo";
 import products from "../data/products.json";
 import { browsableSeries, getSeriesBySlug, filterProductsBySeries } from "../data/series";
+import { getStatus, sortByNewest, sortByPopular } from "../lib/product-status";
+import { genreOf, genreCounts } from "../lib/genre";
 
 // 近いシリーズ欄の計測。トップの hub_click と同じイベント名で、placement で区別する。
 function trackRelatedClick(from, to) {
@@ -28,15 +43,134 @@ function trackRelatedClick(from, to) {
   });
 }
 
+// 絞り込みが実際に使われているかの計測。使われないUIならファーストビューから外すため
+function trackFilter(slug, kind, value) {
+  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  window.gtag("event", "series_filter", { series: slug, kind, value });
+}
+
+const STATUS_TABS = [
+  { key: "all", label: "すべて" },
+  { key: "new", label: "今月の新作" },
+  { key: "upcoming", label: "発売予定" },
+  { key: "available", label: "発売中" },
+];
+
+const ALL_GENRES = "すべて";
+
+// 歴代・発売予定・今月・飾り方への導線。browse では一覧の下に小さく並べる。
+function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLineup, compact }) {
+  const links = [];
+  // 「歴代」「過去」意図のクエリは約1,270表示ある（lib/series-history.js）。
+  if (series && series.history && historyTotal) {
+    links.push({ href: `/series/${slug}/history`, icon: "🗂️", label: `歴代の${name}を見る（掲載終了分ふくむ全${historyTotal}件）`, short: `歴代 全${historyTotal}件` });
+  }
+  // 「発売予定」「販売予定」意図のクエリは約2,000表示ある（lib/series-upcoming.js）。
+  if (series && series.upcoming && upcomingTotal) {
+    links.push({ href: `/series/${slug}/upcoming`, icon: "📅", label: `これから出る${name}を見る（発売予定${upcomingTotal}件）`, short: `発売予定 ${upcomingTotal}件` });
+  }
+  // 「11月 めじるしアクセサリー」など月別クエリの答え（lib/series-month.js）。
+  if (monthLineup) {
+    links.push({ href: "#this-month", anchor: true, icon: "🗓️", label: `${monthLineup.month}月発売の${name}${monthLineup.total}件を発売週ごとに見る`, short: `${monthLineup.month}月発売 ${monthLineup.total}件` });
+  }
+  if (series && series.guide) {
+    links.push({ href: series.guide.url, icon: "🎀", label: series.guide.label, short: "使い方・飾り方" });
+  }
+  if (links.length === 0) return null;
+
+  if (compact) {
+    return (
+      <nav aria-label={`${name}のほかの一覧`} className="relative z-[1] mt-6">
+        <h2 className="text-sm font-bold text-brand-text mb-2 px-1">{name}をもっと見る</h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-2">
+          {links.map((l) => {
+            const cls = "flex items-center gap-1.5 px-3 py-2.5 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors";
+            const inner = (
+              <>
+                <span className="shrink-0">{l.icon}</span>
+                <span className="text-[11px] font-bold text-brand-text leading-snug">{l.short}</span>
+              </>
+            );
+            return l.anchor ? (
+              <a key={l.href} href={l.href} title={l.label} className={cls}>{inner}</a>
+            ) : (
+              <Link key={l.href} href={l.href} title={l.label} className={cls}>{inner}</Link>
+            );
+          })}
+        </div>
+      </nav>
+    );
+  }
+
+  return links.map((l, i) => {
+    const cls = `relative z-[1] flex items-center gap-2 ${i === links.length - 1 ? "mb-4" : "mb-3"} px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors`;
+    const inner = (
+      <>
+        <span className="text-lg shrink-0">{l.icon}</span>
+        <span className="text-xs font-bold text-brand-text leading-snug">{l.label}</span>
+        <span className="text-brand-accent text-sm shrink-0 ml-auto">{l.anchor ? "↓" : "→"}</span>
+      </>
+    );
+    return l.anchor ? (
+      <a key={l.href} href={l.href} className={cls}>{inner}</a>
+    ) : (
+      <Link key={l.href} href={l.href} className={cls}>{inner}</Link>
+    );
+  });
+}
+
+function MonthLineup({ name, monthLineup }) {
+  if (!monthLineup) return null;
+  return (
+    <section
+      id="this-month"
+      className="relative z-[1] mt-6 bg-white rounded-xl border-2 border-cream-border p-4 scroll-mt-4"
+    >
+      <h2 className="text-sm font-bold text-brand-text mb-1">
+        {monthLineup.month}月発売の{name}（{monthLineup.total}件）
+      </h2>
+      <p className="text-[11px] text-brand-sub leading-relaxed mb-3">
+        {monthLineup.month}月に発売される{name}を、メーカー公表の発売週ごとにまとめています。
+        店舗への入荷は前後することがあります。
+      </p>
+      {monthLineup.groups.map((g) => (
+        <div key={g.timing} className="mb-3 last:mb-0">
+          <h3 className="text-xs font-bold text-brand-text mb-1">
+            {monthLineup.month}月 {g.timing}
+            <span className="text-brand-sub font-normal ml-2">{g.items.length}件</span>
+          </h3>
+          <ul>
+            {g.items.map((p) => (
+              <li key={p.id} className="text-[11px] leading-relaxed py-0.5 border-b border-dotted border-cream-border last:border-b-0">
+                <Link href={`/item/${p.id}`} className="text-brand-text no-underline hover:text-brand-accent">
+                  {p.name}
+                </Link>
+                {typeof p.price === "number" && p.price > 0 ? (
+                  <span className="text-brand-sub ml-1">¥{p.price}</span>
+                ) : null}
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  );
+}
+
 export default function SeriesDetail({ historyTotal = null, upcomingTotal = null, monthLineup = null }) {
   const { slug } = useParams();
   const [selected, setSelected] = useState(null);
+  const [statusTab, setStatusTab] = useState("all");
+  const [genre, setGenre] = useState(ALL_GENRES);
+  const [sort, setSort] = useState("new");
+  const [query, setQuery] = useState("");
   const { isBandAt, firstBandAt } = useInFeedGrid();
 
   const series = getSeriesBySlug(slug);
   const items = series ? filterProductsBySeries(products, series) : [];
   const name = series ? series.name : decodeURIComponent(slug);
   const intro = series ? series.intro : null;
+  const browse = !!(series && series.browse);
   const others = browsableSeries().filter((s) => s.slug !== slug);
   const related = series && series.related
     ? series.related
@@ -45,6 +179,39 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
         .map((s) => ({ ...s, count: filterProductsBySeries(products, s).length }))
         .filter((s) => s.count > 0)
     : [];
+
+  // ジャンルのタブは「ラベル（件数）」の文字列で持つ（FilterTabs が文字列で選択を管理するため）
+  const genreTabs = useMemo(() => (browse ? genreCounts(items) : []), [browse, items.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  const genreTabLabels = [ALL_GENRES, ...genreTabs.map((g) => `${g.label}（${g.count}）`)];
+  const genreKeyOfLabel = (label) => {
+    const i = genreTabLabels.indexOf(label) - 1;
+    return i >= 0 ? genreTabs[i].key : null;
+  };
+
+  const statusCounts = useMemo(() => {
+    const c = { all: items.length, new: 0, upcoming: 0, available: 0 };
+    if (browse) items.forEach((p) => { c[getStatus(p)] += 1; });
+    return c;
+  }, [browse, items.length]); // eslint-disable-line react-hooks/exhaustive-deps
+  const visibleStatusTabs = STATUS_TABS.filter((t) => t.key === "all" || statusCounts[t.key] > 0);
+
+  let shown = items;
+  if (browse) {
+    if (statusTab !== "all") shown = shown.filter((p) => getStatus(p) === statusTab);
+    const gk = genreKeyOfLabel(genre);
+    if (gk) shown = shown.filter((p) => genreOf(p) === gk);
+    const q = query.trim().toLowerCase();
+    if (q) shown = shown.filter((p) => p.name.toLowerCase().includes(q) || (p.brand || "").toLowerCase().includes(q));
+    shown = sort === "popular" ? sortByPopular(shown) : sortByNewest(shown);
+  }
+
+  const resetFilters = () => {
+    setStatusTab("all");
+    setGenre(ALL_GENRES);
+    setQuery("");
+  };
+
+  const linkProps = { slug, series, name, historyTotal, upcomingTotal, monthLineup };
 
   return (
     <>
@@ -66,69 +233,94 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
 
         <Breadcrumb items={[{ name: "ホーム", href: "/" }, { name: "シリーズ特集", href: "/series" }, { name: name }]} />
 
-        <HubLead name={name} items={items} intro={intro} />
+        {browse ? (
+          <div className="relative z-[1]">
+            {/* 検索 */}
+            <div className="bg-white rounded-full border border-cream-border pl-3 pr-1 py-1 flex items-center gap-1.5 min-w-0 mb-3">
+              <span className="text-brand-sub shrink-0">🔍</span>
+              <input
+                type="text"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                onBlur={() => query.trim() && trackFilter(slug, "search", query.trim())}
+                placeholder={`${name}をキャラ名でさがす`}
+                className="flex-1 min-w-0 bg-transparent outline-none text-sm text-brand-text py-1.5"
+                style={{ border: "none" }}
+              />
+              {query && (
+                <button
+                  onClick={() => setQuery("")}
+                  className="text-brand-sub cursor-pointer bg-transparent border-none px-2 shrink-0"
+                  aria-label="検索クリア"
+                >
+                  ✕
+                </button>
+              )}
+            </div>
 
-        {/* 「歴代」「過去」意図のクエリは約1,270表示ある（lib/series-history.js）。
-            このページは掲載中しか出していないので、専用ページへ明示的に送る。 */}
-        {series && series.history && historyTotal ? (
-          <Link
-            href={`/series/${slug}/history`}
-            className="relative z-[1] flex items-center gap-2 mb-3 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
-          >
-            <span className="text-lg shrink-0">🗂️</span>
-            <span className="text-xs font-bold text-brand-text leading-snug">
-              歴代の{name}を見る（掲載終了分ふくむ全{historyTotal}件）
-            </span>
-            <span className="text-brand-accent text-sm shrink-0 ml-auto">→</span>
-          </Link>
-        ) : null}
+            {/* 状態タブ（トップと同じ判定） */}
+            <div className="flex flex-nowrap gap-1 overflow-x-auto overflow-y-hidden touch-pan-x mb-3 border-b border-cream-border">
+              {visibleStatusTabs.map((tab) => {
+                const active = statusTab === tab.key;
+                return (
+                  <button
+                    key={tab.key}
+                    onClick={() => { setStatusTab(tab.key); trackFilter(slug, "status", tab.key); }}
+                    className={`shrink-0 px-3 py-2.5 text-sm whitespace-nowrap transition-colors cursor-pointer bg-transparent border-b-2 -mb-px ${
+                      active
+                        ? "text-brand-text font-bold border-brand-accent"
+                        : "text-brand-sub hover:text-brand-text border-transparent"
+                    }`}
+                  >
+                    {tab.label}
+                    <span className="ml-1 text-[11px] font-normal text-brand-sub">{statusCounts[tab.key]}</span>
+                  </button>
+                );
+              })}
+            </div>
 
-        {/* 「発売予定」「販売予定」意図のクエリは約2,000表示ある（lib/series-upcoming.js）。
-            このページは発売済みと発売前を混ぜているので、専用ページへ明示的に送る。 */}
-        {series && series.upcoming && upcomingTotal ? (
-          <Link
-            href={`/series/${slug}/upcoming`}
-            className="relative z-[1] flex items-center gap-2 mb-3 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
-          >
-            <span className="text-lg shrink-0">📅</span>
-            <span className="text-xs font-bold text-brand-text leading-snug">
-              これから出る{name}を見る（発売予定{upcomingTotal}件）
-            </span>
-            <span className="text-brand-accent text-sm shrink-0 ml-auto">→</span>
-          </Link>
-        ) : null}
+            {/* ジャンル */}
+            {genreTabs.length > 1 && (
+              <div className="mb-2">
+                <FilterTabs
+                  brands={genreTabLabels}
+                  selected={genre}
+                  onSelect={(g) => { setGenre(g); trackFilter(slug, "genre", genreKeyOfLabel(g) || "all"); }}
+                />
+              </div>
+            )}
 
-        {/* 「11月 めじるしアクセサリー」など月別クエリの答え（lib/series-month.js）。
-            一覧の上に40件並べると商品グリッドが押し下がるので、本体は一覧の下に置いてここから飛ばす */}
-        {monthLineup ? (
-          <a
-            href="#this-month"
-            className="relative z-[1] flex items-center gap-2 mb-3 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
-          >
-            <span className="text-lg shrink-0">🗓️</span>
-            <span className="text-xs font-bold text-brand-text leading-snug">
-              {monthLineup.month}月発売の{name}{monthLineup.total}件を発売週ごとに見る
-            </span>
-            <span className="text-brand-accent text-sm shrink-0 ml-auto">↓</span>
-          </a>
-        ) : null}
-
-        {series && series.guide && (
-          <Link
-            href={series.guide.url}
-            className="relative z-[1] flex items-center gap-2 mb-4 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
-          >
-            <span className="text-lg shrink-0">🎀</span>
-            <span className="text-xs font-bold text-brand-text leading-snug">{series.guide.label}</span>
-            <span className="text-brand-accent text-sm shrink-0 ml-auto">→</span>
-          </Link>
+            {/* 件数と並び替え */}
+            <div className="flex items-center justify-between gap-2 mb-2.5 px-1">
+              <div className="font-sans text-xs text-brand-sub">{shown.length}件 ── タップで詳しく！</div>
+              <div className="flex shrink-0 rounded-full border border-cream-border bg-white overflow-hidden" role="group" aria-label="並び替え">
+                {[{ key: "new", label: "新着順" }, { key: "popular", label: "人気順" }].map((o) => (
+                  <button
+                    key={o.key}
+                    onClick={() => { setSort(o.key); trackFilter(slug, "sort", o.key); }}
+                    aria-pressed={sort === o.key}
+                    className={`px-3 py-1 text-[11px] cursor-pointer border-none transition-colors ${
+                      sort === o.key ? "bg-brand-accent text-white font-bold" : "bg-transparent text-brand-sub"
+                    }`}
+                  >
+                    {o.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        ) : (
+          <>
+            <HubLead name={name} items={items} intro={intro} />
+            <SeriesLinks {...linkProps} />
+            <div className="font-pixel text-[10px] text-brand-sub mb-2.5 px-1 relative">{items.length}けん</div>
+          </>
         )}
 
-        <div className="font-pixel text-[10px] text-brand-sub mb-2.5 px-1 relative">{items.length}けん</div>
-
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3 relative z-[1]">
-          {items.map((p, i) => (
-            <Fragment key={p.id}>
+          {shown.map((p, i) => (
+            // browse は絞り込みで中身が入れ替わるので、トップと同じく位置で持つ（app/page.jsx に理由）
+            <Fragment key={browse ? i : p.id}>
               {isBandAt(i) && <AdUnit name="inFeed" className="col-span-full my-2" insClass="min-h-[280px] md:min-h-[120px]" />}
               <GachaMachine product={p} index={i} onClick={setSelected} />
             </Fragment>
@@ -141,8 +333,30 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
           </div>
         )}
 
+        {browse && items.length > 0 && shown.length === 0 && (
+          <div className="text-center py-10 text-brand-sub font-sans text-sm leading-[2.2] relative z-[1]">
+            🔍<br />条件に合う{name}は見つからなかったよ<br />
+            <button
+              onClick={resetFilters}
+              className="mt-2 px-4 py-1.5 bg-white border-2 border-brand-accent rounded-full text-xs font-bold text-brand-accent cursor-pointer"
+            >
+              絞り込みを解除する
+            </button>
+          </div>
+        )}
+
         {/* 掲載が少なくて帯を挟む行が無いページ。ここだけグリッドの直下に落とす */}
-        {items.length > 0 && items.length <= firstBandAt && <AdUnit name="inFeed" />}
+        {shown.length > 0 && shown.length <= firstBandAt && <AdUnit name="inFeed" />}
+
+        {browse && (
+          <>
+            <SeriesLinks {...linkProps} compact />
+            <MonthLineup name={name} monthLineup={monthLineup} />
+            <div className="mt-6">
+              <HubLead name={name} items={items} intro={intro} />
+            </div>
+          </>
+        )}
 
         {related.length > 0 && (
           <section className="relative z-[1] mt-6">
@@ -169,40 +383,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
           </section>
         )}
 
-        {monthLineup ? (
-          <section
-            id="this-month"
-            className="relative z-[1] mt-6 bg-white rounded-xl border-2 border-cream-border p-4 scroll-mt-4"
-          >
-            <h2 className="text-sm font-bold text-brand-text mb-1">
-              {monthLineup.month}月発売の{name}（{monthLineup.total}件）
-            </h2>
-            <p className="text-[11px] text-brand-sub leading-relaxed mb-3">
-              {monthLineup.month}月に発売される{name}を、メーカー公表の発売週ごとにまとめています。
-              店舗への入荷は前後することがあります。
-            </p>
-            {monthLineup.groups.map((g) => (
-              <div key={g.timing} className="mb-3 last:mb-0">
-                <h3 className="text-xs font-bold text-brand-text mb-1">
-                  {monthLineup.month}月 {g.timing}
-                  <span className="text-brand-sub font-normal ml-2">{g.items.length}件</span>
-                </h3>
-                <ul>
-                  {g.items.map((p) => (
-                    <li key={p.id} className="text-[11px] leading-relaxed py-0.5 border-b border-dotted border-cream-border last:border-b-0">
-                      <Link href={`/item/${p.id}`} className="text-brand-text no-underline hover:text-brand-accent">
-                        {p.name}
-                      </Link>
-                      {typeof p.price === "number" && p.price > 0 ? (
-                        <span className="text-brand-sub ml-1">¥{p.price}</span>
-                      ) : null}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </section>
-        ) : null}
+        {!browse && <MonthLineup name={name} monthLineup={monthLineup} />}
 
         <HubDetails name={name} items={items} intro={intro} extraFaq={series ? series.faq : null} />
 
