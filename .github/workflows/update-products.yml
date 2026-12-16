@@ -1,6 +1,6 @@
 # .github/workflows/update-products.yml
 #
-# 毎日 8時・12時・17時（日本時間）に:
+# 毎日 9時・18時（日本時間）に cron-job.org から workflow_dispatch で起動される:
 # 1. バンダイ・タカトミ公式サイトからガチャ新作情報を収集
 # 2. データを整形・更新
 # 3. AI紹介文を生成（新着のみ）
@@ -18,13 +18,11 @@ concurrency:
   cancel-in-progress: false
 
 on:
-  schedule:
-    # 毎日 23:00 UTC = 日本時間 8:00
-    - cron: '0 23 * * *'
-    # 毎日 3:00 UTC = 日本時間 12:00
-    - cron: '0 3 * * *'
-    # 毎日 8:00 UTC = 日本時間 17:00
-    - cron: '0 8 * * *'
+  # 起動は外部の cron-job.org だけ（フォルダ gachanow: gacha-now-update 9:00 / gacha-now-update3 18:00 JST、
+  # どちらも GitHub API の workflow_dispatch を叩く）。
+  # 2026-12-17: 以前は GitHub の schedule（8・12・17時）も残っていて1日5回走り、毎回 Discord 通知が鳴っていた。
+  # GitHub の cron は1〜4時間遅れて発火し時刻が当てにならないので、時刻どおりに動く cron-job.org に一本化した。
+  # 回数を増やすときは cron-job.org 側にジョブを足す（ここに schedule を戻すと二重起動に戻る）。
   workflow_dispatch:
 
 jobs:
