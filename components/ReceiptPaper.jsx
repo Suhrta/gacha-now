@@ -539,8 +539,9 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   );
 
   if (isPage) {
+    // 商品ページでは下に続く通販枠・関連ガチャ（max-w-2xl px-4）と左右の端をそろえる
     return (
-      <div className="max-w-[480px] md:max-w-[680px] lg:max-w-[760px] mx-auto py-6 px-3 flex flex-col items-center" style={{ filter: "drop-shadow(0 2px 10px rgba(74,55,40,0.10))" }}>
+      <div className="max-w-[480px] md:max-w-2xl mx-auto py-6 px-4 w-full flex flex-col items-center" style={{ filter: "drop-shadow(0 2px 10px rgba(74,55,40,0.10))" }}>
         {receiptContent}
       </div>
     );

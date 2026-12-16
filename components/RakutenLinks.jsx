@@ -59,8 +59,8 @@ export default function RakutenLinks({ product, links }) {
             onClick={() => track("compset", links.compset.q)}
             className="block w-full py-3 md:py-3.5 rounded-lg font-sans text-[13px] md:text-base font-bold text-white text-center no-underline"
             style={{
-              background: "linear-gradient(135deg, #E60000, #BF0000)",
-              boxShadow: "0 3px 0 #8C0000, 0 4px 12px rgba(191,0,0,0.3)",
+              // レシートの購入ボタンと同じフラットな塗りにそろえる（2026-12-17）
+              background: "#D60000",
             }}
           >
             🎁 {typesLabel}コンプセットを探す
@@ -81,8 +81,7 @@ export default function RakutenLinks({ product, links }) {
             onClick={() => track("compset", amazonCompsetQuery, "amazon")}
             className="block w-full py-3 md:py-3.5 mt-2 rounded-lg font-sans text-[13px] md:text-base font-bold text-center no-underline"
             style={{
-              background: "linear-gradient(135deg, #FFA41C, #FF8F00)",
-              boxShadow: "0 3px 0 #C46A00, 0 4px 12px rgba(255,143,0,0.3)",
+              background: "#FFA41C",
               color: "#2E1A00",
             }}
           >
