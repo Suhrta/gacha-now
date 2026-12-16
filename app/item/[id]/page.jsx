@@ -261,6 +261,8 @@ export default function ItemPage({ params }) {
           <AdUnit name="pageBottom" />
         </div>
       )}
+      {/* スマホの購入固定バー（RakutenLinks）にページ末尾が隠れないための余白 */}
+      <div className="h-16 md:hidden" aria-hidden="true" />
     </>
   );
 }
