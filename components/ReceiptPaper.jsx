@@ -354,6 +354,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   );
 
   // 商品ページでは商品名を h1 にする（2026-12-17 まで商品ページに h1 が無かった）
+  // スマホ用とPC用の商品名は両方HTMLに入る（CSSで片方を隠す）ので、h1 はスマホ側の1つだけにする
   const NameTag = isPage ? "h1" : "div";
 
   // モバイル: タイトル横に✕（縦スペース節約）
@@ -370,12 +371,12 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   const nameRowDesktop = (
     <div className="mb-2">
       {closeBtn && <div className="flex justify-end">{closeBtn}</div>}
-      <NameTag
+      <div
         className={`m-0 font-sans font-bold text-brand-text leading-snug ${isPage ? "text-xl" : "text-base"} ${onClose ? "mt-1" : ""}`}
         style={clampStyle}
       >
         <ProductName name={product.name} />
-      </NameTag>
+      </div>
     </div>
   );
 
