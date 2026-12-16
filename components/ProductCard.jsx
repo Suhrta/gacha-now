@@ -16,6 +16,7 @@
 // GachaMachine にあった入場アニメーション（index×70ms遅れて表示）は入れない。
 // 先頭の数枚まで遅れて出るので、そのぶんLCPが遅くなっていた。
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import NoImage from "./NoImage";
 import { thumbSources, bandaiSrcSet } from "../lib/images";
 import { isPopular } from "../lib/popularity";
@@ -37,7 +38,12 @@ function priceText(product) {
   return price || types || "—";
 }
 
-export default function ProductCard({ product, index, onClick, isFavorite = false }) {
+// href を渡すと商品ページへのリンク（<a>）になる。渡さなければ従来どおり onClick でポップアップを開く。
+// 2026-12-17: めじるしページはリンクにした（一覧から商品ページへのリンクが無く、検索エンジンから見て
+// 商品ページが孤立していた・ユーザーもポップアップより商品ページを好んだ）。
+// prefetch はしない: 一覧には140件以上並ぶので、画面に入るたびに先読みすると Vercel のリクエスト数が跳ねる
+// （[[vercel-edge-requests-limit]]）。
+export default function ProductCard({ product, index, onClick, href, onNavigate, isFavorite = false }) {
   const hot = isPopular(product);
   const [imgStep, setImgStep] = useState(0);
   // 別商品が同じ枠に再利用されたら壊れ判定を持ち越さない
@@ -51,6 +57,23 @@ export default function ProductCard({ product, index, onClick, isFavorite = fals
     { k: "価格", v: priceText(product) },
   ];
 
+  const cardClass = "block w-full text-left bg-white rounded-xl overflow-hidden cursor-pointer transition-transform active:scale-[0.98] no-underline";
+  const cardStyle = {
+    border: "1px solid #E9E2D8",
+    borderTop: `4px solid ${color}`,
+    boxShadow: "0 2px 8px rgba(74,55,40,0.07)",
+    WebkitTapHighlightColor: "transparent",
+  };
+  const body = renderBody();
+
+  if (href) {
+    return (
+      <Link href={href} prefetch={false} onClick={() => onNavigate && onNavigate(product)} className={cardClass} style={cardStyle}>
+        {body}
+      </Link>
+    );
+  }
+
   return (
     // <button> の中に <dl>/<div> は置けないので、div にボタンの役割を持たせる
     <div
@@ -63,14 +86,16 @@ export default function ProductCard({ product, index, onClick, isFavorite = fals
           onClick(product);
         }
       }}
-      className="block w-full text-left bg-white rounded-xl overflow-hidden cursor-pointer transition-transform active:scale-[0.98]"
-      style={{
-        border: "1px solid #E9E2D8",
-        borderTop: `4px solid ${color}`,
-        boxShadow: "0 2px 8px rgba(74,55,40,0.07)",
-        WebkitTapHighlightColor: "transparent",
-      }}
+      className={cardClass}
+      style={cardStyle}
     >
+      {body}
+    </div>
+  );
+
+  function renderBody() {
+    return (
+      <>
       {/* 画像＋タグ */}
       <div className="relative bg-[#F9FAFB]">
         {imgSrc ? (
@@ -135,6 +160,7 @@ export default function ProductCard({ product, index, onClick, isFavorite = fals
           </div>
         ))}
       </dl>
-    </div>
-  );
+      </>
+    );
+  }
 }

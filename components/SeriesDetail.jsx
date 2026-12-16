@@ -18,7 +18,7 @@
 // 導線は消していない（ページ内のリンクとして残る）ので、歴代・発売予定ページへの内部リンクは変わらない。
 // ジャンルはブランドを6つに束ねたもの（lib/genre.js に、ブランドで絞らない理由）。
 // 状態の判定と並びはトップと同じもの（lib/product-status.js）。
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import GachaMachine from "./GachaMachine";
@@ -166,6 +166,37 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
   const [sort, setSort] = useState("new");
   const [query, setQuery] = useState("");
   const { isBandAt, firstBandAt } = useInFeedGrid();
+
+  // browse のカードは商品ページへのリンク。商品ページから戻ったとき、絞り込みとスクロール位置を
+  // 元に戻す（戻ると一覧が初期状態で組み直され、ブラウザの位置復元だけでは別の商品の位置になるため）。
+  // カードを押した瞬間の状態を sessionStorage に置き、次にこのページが開いたときに1回だけ使う。
+  const restoreKey = `series-browse:${slug}`;
+  const pendingScroll = useRef(null);
+  const saveBrowseState = () => {
+    try {
+      sessionStorage.setItem(restoreKey, JSON.stringify({ statusTab, genre, sort, query, y: window.scrollY, t: Date.now() }));
+    } catch {}
+  };
+  useEffect(() => {
+    let saved = null;
+    try {
+      saved = JSON.parse(sessionStorage.getItem(restoreKey) || "null");
+      sessionStorage.removeItem(restoreKey);
+    } catch {}
+    if (!saved || Date.now() - saved.t > 30 * 60 * 1000) return;
+    setStatusTab(saved.statusTab || "all");
+    setGenre(saved.genre || ALL_GENRES);
+    setSort(saved.sort || "new");
+    setQuery(saved.query || "");
+    pendingScroll.current = saved.y || 0;
+  }, [restoreKey]);
+  useEffect(() => {
+    if (pendingScroll.current == null) return;
+    const y = pendingScroll.current;
+    pendingScroll.current = null;
+    // 絞り込みを反映した一覧が描かれてから戻す
+    requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, y)));
+  });
 
   const series = getSeriesBySlug(slug);
   const items = series ? filterProductsBySeries(products, series) : [];
@@ -328,7 +359,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
             <Fragment key={browse ? i : p.id}>
               {isBandAt(i) && <AdUnit name="inFeed" className="col-span-full my-2" insClass="min-h-[280px] md:min-h-[120px]" />}
               {browse
-                ? <ProductCard product={p} index={i} onClick={setSelected} />
+                ? <ProductCard product={p} index={i} href={`/item/${p.id}`} onNavigate={saveBrowseState} />
                 : <GachaMachine product={p} index={i} onClick={setSelected} />}
             </Fragment>
           ))}
@@ -364,7 +395,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
             <p className="text-[11px] text-brand-sub leading-relaxed mb-2.5 px-1">{series.kin.note}</p>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-3">
               {kinItems.map((p, i) => (
-                <ProductCard key={p.id} product={p} index={i} onClick={setSelected} />
+                <ProductCard key={p.id} product={p} index={i} href={`/item/${p.id}`} onNavigate={saveBrowseState} />
               ))}
             </div>
           </section>
