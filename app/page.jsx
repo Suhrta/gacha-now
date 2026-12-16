@@ -7,6 +7,7 @@ import ReceiptPaper from "../components/ReceiptPaper";
 import Footer from "../components/Footer";
 import FilterTabs from "../components/FilterTabs";
 import InstaCapsule from "../components/InstaCapsule";
+import FloatingNav from "../components/FloatingNav";
 import AdUnit, { useInFeedGrid } from "../components/AdUnit";
 import products from "../data/products.json";
 import { CHARACTERS } from "../data/characters";
@@ -283,14 +284,15 @@ export default function HomePage() {
     <>
       <Header onSearchClick={handleHeaderSearchClick} onFavoritesClick={handleHeaderFavoritesClick} onNewClick={handleHeaderNewClick} />
 
+      <FloatingNav nextMonth={NEXT_MONTH} />
       <main
-        className="pt-6 pb-12 relative flex-1"
+        className="pt-3 md:pt-6 pb-12 relative flex-1"
         onTouchStart={handleTouchStart}
         onTouchEnd={handleTouchEnd}
       >
         {/* ヒーローセクション */}
         <section
-          className="rounded-3xl p-5 md:px-10 md:pt-8 md:pb-6 relative overflow-hidden"
+          className="rounded-3xl px-4 pt-4 pb-4 md:px-10 md:pt-8 md:pb-6 relative overflow-hidden"
           style={{ background: "linear-gradient(135deg, #FFF9F5 0%, #FFFFFF 40%, #F8FAFE 100%)" }}
         >
           {/* 装飾スパークル */}
@@ -312,13 +314,13 @@ export default function HomePage() {
               {/* コピー（モバイルは小さい画像と横並び） */}
               <div className="flex items-center gap-3">
                 <div className="flex-1 min-w-0">
-                  <h1 className="text-3xl md:text-4xl lg:text-5xl font-black text-brand-text leading-tight break-keep">
-                    ガチャガチャ<br />
+                  <h1 className="text-[22px] md:text-4xl lg:text-5xl font-black text-brand-text leading-tight break-keep">
+                    ガチャガチャ<br className="hidden md:inline" />
                     新作・最新情報<br />
                     ぜんぶ<span className="text-brand-accent">チェック</span>
                   </h1>
-                  <p className="mt-3 text-sm md:text-base text-brand-sub leading-relaxed">
-                    <span className="md:hidden">新作・発売中・発売予定の<br />ガチャガチャ最新情報を毎日更新！</span>
+                  <p className="mt-1.5 md:mt-3 text-xs md:text-base text-brand-sub leading-relaxed">
+                    <span className="md:hidden">新作・発売予定を毎日更新！</span>
                     <span className="hidden md:inline">
                       新作・発売中・発売予定のガチャガチャ最新情報を毎日更新でまとめてチェック。<br />
                       お気に入りを見つけて、ガチャライフをもっと楽しく！
@@ -329,7 +331,7 @@ export default function HomePage() {
                 <img
                   src="/icons/hero-gacha-machine.png"
                   alt="ガチャマシン"
-                  className="block md:hidden max-w-[100px] w-full animate-float shrink-0 pointer-events-none"
+                  className="block md:hidden w-[64px] animate-float shrink-0 pointer-events-none"
                 />
               </div>
 
@@ -362,7 +364,7 @@ export default function HomePage() {
               </div>
 
               {/* 検索バー */}
-              <div className="mt-4">
+              <div className="mt-3 md:mt-4">
                 <div className="bg-white rounded-full border border-cream-border pl-3 pr-1 py-1 flex items-center gap-1.5 min-w-0">
                   <span className="text-brand-sub shrink-0">🔍</span>
                   <input
@@ -390,39 +392,8 @@ export default function HomePage() {
                     検索
                   </button>
                 </div>
-                <div className="flex flex-wrap md:flex-nowrap gap-2 mt-4">
-                  <Link
-                    href="/series"
-                    className="flex-1 md:flex-none inline-flex whitespace-nowrap items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 border-brand-accent rounded-full text-sm md:text-base font-bold text-brand-accent no-underline hover:bg-brand-accent hover:text-white transition-colors"
-                    style={{ boxShadow: "0 3px 0 #E8756D33, 0 4px 12px rgba(232,117,109,0.15)" }}
-                  >
-                    🎁 シリーズ特集<span className="hidden md:inline">をみる</span>
-                    <span>→</span>
-                  </Link>
-                  {/* 翌月新作への導線（シリーズ特集と同列） */}
-                  {NEXT_MONTH && (
-                    <Link
-                      href={`/release/${NEXT_MONTH}`}
-                      className="flex-1 md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 border-brand-purple rounded-full text-sm md:text-base font-bold text-brand-purple no-underline transition-colors"
-                      style={{ boxShadow: "0 3px 0 #8B7EC833, 0 4px 12px rgba(139,126,200,0.15)" }}
-                    >
-                      {Number(NEXT_MONTH.split("-")[1])}月<span className="hidden md:inline">発売</span>の新作
-                      <span>→</span>
-                    </Link>
-                  )}
-                  {/* 人気ランキング（/ranking）への入口。スマホは3つ横並びだと窮屈なので2段目に1本で出す */}
-                  <Link
-                    href="/ranking"
-                    className="basis-full md:basis-auto md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2 md:py-2.5 bg-white border-2 rounded-full text-sm md:text-base font-bold no-underline transition-colors"
-                    style={{ borderColor: "#D4A017", color: "#B8860B", boxShadow: "0 3px 0 #D4A01733, 0 4px 12px rgba(212,160,23,0.15)" }}
-                  >
-                    👑 人気ランキング
-                    <span>→</span>
-                  </Link>
-                </div>
-
-                {/* モバイル: インスタ紹介カプセル */}
-                <InstaCapsule variant="mobile" />
+                {/* シリーズ特集・翌月の新作・人気ランキングへのボタンは右下の追従ボタン（FloatingNav）へ移した。
+                    スマホのインスタ紹介もここから外した（フッターにリンクあり）。商品一覧を1画面目に近づけるため（2026-12-17） */}
               </div>
             </div>
 
