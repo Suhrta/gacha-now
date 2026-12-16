@@ -23,6 +23,8 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import GachaMachine from "./GachaMachine";
 import ProductCard from "./ProductCard";
+import ProductThumb from "./ProductThumb";
+import { rankByClicks } from "../lib/popularity";
 import ReceiptPaper from "./ReceiptPaper";
 import Footer from "./Footer";
 import Breadcrumb from "./Breadcrumb";
@@ -204,6 +206,8 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
   const intro = series ? series.intro : null;
   const browse = !!(series && series.browse);
   const kinItems = browse ? sortByNewest(filterKinProducts(products, series)) : [];
+  // めじるしの人気TOP10（直近14日の通販クリック数。/ranking と同じ指標）。5件未満なら出さない
+  const rankTop = browse ? rankByClicks(items, { limit: 10 }) : [];
   const others = browsableSeries().filter((s) => s.slug !== slug);
   const related = series && series.related
     ? series.related
@@ -237,6 +241,9 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
     if (q) shown = shown.filter((p) => p.name.toLowerCase().includes(q) || (p.brand || "").toLowerCase().includes(q));
     shown = sort === "popular" ? sortByPopular(shown) : sortByNewest(shown);
   }
+
+  // 人気TOP10は「何も絞っていない一覧」でだけ出す（絞り込み中に別の商品が割り込むと邪魔）
+  const showRanking = browse && rankTop.length >= 5 && statusTab === "all" && genre === ALL_GENRES && !query.trim();
 
   const resetFilters = () => {
     setStatusTab("all");
@@ -358,6 +365,29 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
             // browse は絞り込みで中身が入れ替わるので、トップと同じく位置で持つ（app/page.jsx に理由）
             <Fragment key={browse ? i : p.id}>
               {isBandAt(i) && <AdUnit name="inFeed" className="col-span-full my-2" insClass="min-h-[280px] md:min-h-[120px]" />}
+              {/* 人気TOP10。絞り込み・検索をしていないときだけ、一覧の7件目の前（スマホで3段目）に横スクロールで出す。
+                  一覧の頭に置くと最初の商品が押し下がる（12/16に約550px→300pxへ上げた）ので避けた */}
+              {browse && i === 6 && showRanking && (
+                <section className="col-span-full my-2 rounded-xl px-3 pt-3 pb-2" style={{ background: "#FFF8E6", border: "1px solid #F2E2B8" }}>
+                  <div className="flex items-baseline justify-between mb-2">
+                    <h2 className="m-0 text-sm font-bold text-brand-text">👑 {name}人気ランキング</h2>
+                    <Link href="/ranking" className="text-xs text-brand-sub no-underline">全ジャンルのランキング →</Link>
+                  </div>
+                  <div className="flex gap-2.5 overflow-x-auto pb-2" style={{ scrollbarWidth: "thin" }}>
+                    {rankTop.map((p, r) => (
+                      <Link key={p.id} href={`/item/${p.id}`} prefetch={false} onClick={saveBrowseState}
+                        className="relative shrink-0 w-[108px] no-underline">
+                        <span className="absolute -top-1 -left-1 z-[2] min-w-[22px] h-[22px] px-1 flex items-center justify-center rounded-full text-[11px] font-bold"
+                          style={{ background: ["#E0A100", "#9AA3AD", "#B87333"][r] || "#FFFFFF", color: r < 3 ? "#fff" : "#6B5B4E", border: r < 3 ? "none" : "1px solid #E5DCCB" }}>
+                          {r + 1}
+                        </span>
+                        <ProductThumb product={p} className="w-full aspect-square object-cover rounded-lg bg-cream-dark" />
+                        <div className="mt-1 text-[11px] font-bold text-brand-text leading-snug line-clamp-2">{p.name}</div>
+                      </Link>
+                    ))}
+                  </div>
+                </section>
+              )}
               {browse
                 ? <ProductCard product={p} index={i} href={`/item/${p.id}`} onNavigate={saveBrowseState} />
                 : <GachaMachine product={p} index={i} onClick={setSelected} />}

@@ -34,6 +34,13 @@ export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) 
           >
             新作
           </button>
+          {/* /ranking は11/29に作ったがどこからもリンクが無かった（2026-12-17 追加）。新作の次に置く */}
+          <Link
+            href="/ranking"
+            className="text-sm text-brand-sub hover:text-brand-text transition-colors no-underline"
+          >
+            人気ランキング
+          </Link>
           <Link
             href="/blog"
             className="text-sm text-brand-sub hover:text-brand-text transition-colors no-underline"
@@ -92,6 +99,13 @@ export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) 
             >
               新作
             </button>
+            <Link
+              href="/ranking"
+              className="text-sm text-brand-text no-underline py-1"
+              onClick={() => setDrawerOpen(false)}
+            >
+              人気ランキング
+            </Link>
             <Link
               href="/blog"
               className="text-sm text-brand-text no-underline py-1"

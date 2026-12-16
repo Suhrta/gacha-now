@@ -410,6 +410,15 @@ export default function HomePage() {
                       <span>→</span>
                     </Link>
                   )}
+                  {/* 人気ランキング（/ranking）への入口。スマホは3つ並ぶので短く「人気」 */}
+                  <Link
+                    href="/ranking"
+                    className="flex-1 md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 rounded-full text-sm md:text-base font-bold no-underline transition-colors"
+                    style={{ borderColor: "#D4A017", color: "#B8860B", boxShadow: "0 3px 0 #D4A01733, 0 4px 12px rgba(212,160,23,0.15)" }}
+                  >
+                    👑 人気<span className="hidden md:inline">ランキング</span>
+                    <span>→</span>
+                  </Link>
                 </div>
 
                 {/* モバイル: インスタ紹介カプセル */}
