@@ -370,8 +370,8 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
               {browse && i === 6 && showRanking && (
                 <section className="col-span-full my-2 rounded-xl px-3 pt-3 pb-2" style={{ background: "#FFF8E6", border: "1px solid #F2E2B8" }}>
                   <div className="flex items-baseline justify-between mb-2">
-                    <h2 className="m-0 text-sm font-bold text-brand-text">👑 {name}人気ランキング</h2>
-                    <Link href="/ranking" className="text-xs text-brand-sub no-underline">全ジャンルのランキング →</Link>
+                    <h2 className="m-0 text-sm font-bold text-brand-text">👑 人気TOP10</h2>
+                    <Link href="/ranking" className="text-xs text-brand-sub no-underline whitespace-nowrap">ランキングをもっと見る →</Link>
                   </div>
                   <div className="flex gap-2.5 overflow-x-auto pb-2" style={{ scrollbarWidth: "thin" }}>
                     {rankTop.map((p, r) => (

@@ -390,7 +390,7 @@ export default function HomePage() {
                     検索
                   </button>
                 </div>
-                <div className="flex gap-2 mt-4">
+                <div className="flex flex-wrap md:flex-nowrap gap-2 mt-4">
                   <Link
                     href="/series"
                     className="flex-1 md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 border-brand-accent rounded-full text-sm md:text-base font-bold text-brand-accent no-underline hover:bg-brand-accent hover:text-white transition-colors"
@@ -410,13 +410,13 @@ export default function HomePage() {
                       <span>→</span>
                     </Link>
                   )}
-                  {/* 人気ランキング（/ranking）への入口。スマホは3つ並ぶので短く「人気」 */}
+                  {/* 人気ランキング（/ranking）への入口。スマホは3つ横並びだと窮屈なので2段目に1本で出す */}
                   <Link
                     href="/ranking"
-                    className="flex-1 md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2.5 bg-white border-2 rounded-full text-sm md:text-base font-bold no-underline transition-colors"
+                    className="basis-full md:basis-auto md:flex-none inline-flex items-center justify-center gap-1.5 md:gap-2 px-3 md:px-5 py-2 md:py-2.5 bg-white border-2 rounded-full text-sm md:text-base font-bold no-underline transition-colors"
                     style={{ borderColor: "#D4A017", color: "#B8860B", boxShadow: "0 3px 0 #D4A01733, 0 4px 12px rgba(212,160,23,0.15)" }}
                   >
-                    👑 人気<span className="hidden md:inline">ランキング</span>
+                    👑 人気ランキング
                     <span>→</span>
                   </Link>
                 </div>
