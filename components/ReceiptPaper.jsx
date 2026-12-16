@@ -408,19 +408,19 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
             {/* 商品名（デスクトップ・✕は上段） */}
             <div className="hidden md:block">{nameRowDesktop}</div>
 
-            {/* 要点（発売・価格と種類・サイズ・対象年齢）を画像の直下に。
+            {/* 要点（発売・価格と種類・サイズ）を画像の直下に。
                 2026-12-17: 以前は紹介文の下に10pxの縦リストで置いていて、開いた最初の画面に価格しか入らなかった。
                 買うか決めるための情報なので、紹介文より先に、読める大きさで出す。
-                サイズ・対象年齢は収集元の公式ページから取れた商品だけ（scripts/official-info.js） */}
+                サイズは収集元の公式ページから取れた商品だけ（scripts/official-info.js）。
+                対象年齢は出さない（ガチャはほぼ全部15才以上で、選ぶ材料にならない）。項目は2〜3個なので1行に並べる */}
             {(() => {
               const facts = [
                 { l: "発売", v: product.releaseWeek || "未定" },
                 { l: "価格", v: [product.price ? `¥${product.price}` : null, product.types ? `全${product.types}種` : null].filter(Boolean).join(" / ") || "—" },
                 ...(product.size ? [{ l: "サイズ", v: product.size }] : []),
-                ...(product.ageRating ? [{ l: "対象年齢", v: product.ageRating }] : []),
               ];
               return (
-                <dl className="grid grid-cols-2 gap-x-4 m-0 mb-3 py-1" style={{ borderTop: "1px solid #EEE7DD", borderBottom: "1px solid #EEE7DD" }}>
+                <dl className={`grid ${facts.length === 3 ? "grid-cols-3" : "grid-cols-2"} gap-x-3 m-0 mb-3 py-1`} style={{ borderTop: "1px solid #EEE7DD", borderBottom: "1px solid #EEE7DD" }}>
                   {facts.map((r) => (
                     <div key={r.l} className="py-1.5">
                       <dt className="font-sans text-[10px] md:text-[11px]" style={{ color: "#A39382" }}>{r.l}</dt>
