@@ -1,23 +1,28 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import Icon from "./Icon";
 
-export default function Header({ onSearchClick, onFavoritesClick, onNewClick }) {
-  const [drawerOpen, setDrawerOpen] = useState(false);
+// 全ページ共通の上部バー（2026-12-17 までは TOP にしか無かった）。RootLayout で出す。
+// 検索・お気に入り・新作は TOP の一覧を操作するボタンなので、
+//   TOP にいるとき: "gn-header" イベントを投げて TOP（app/page.jsx）に処理させる
+//   ほかのページ:   /?open=search|favorites|new へ移動し、TOP が読み込み時に開く
+export const HEADER_EVENT = "gn-header";
 
-  const handleSearch = () => {
+export default function Header() {
+  const [drawerOpen, setDrawerOpen] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
+
+  const act = (action) => {
     setDrawerOpen(false);
-    onSearchClick?.();
+    if (pathname === "/") window.dispatchEvent(new CustomEvent(HEADER_EVENT, { detail: action }));
+    else router.push(`/?open=${action}`);
   };
-  const handleFavorites = () => {
-    setDrawerOpen(false);
-    onFavoritesClick?.();
-  };
-  const handleNew = () => {
-    setDrawerOpen(false);
-    onNewClick?.();
-  };
+  const handleSearch = () => act("search");
+  const handleFavorites = () => act("favorites");
+  const handleNew = () => act("new");
 
   return (
     <header className="sticky top-0 z-50 bg-white border-b border-cream-border">

@@ -8,9 +8,6 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <div className="px-4 py-6 max-w-[380px] mx-auto">
-      <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
-        ← トップにもどる
-      </Link>
 
       <div className="mt-6 text-center">
         <div className="font-pixel text-[14px] text-brand-accent animate-float">ガチャなう</div>
@@ -76,13 +73,6 @@ export default function AboutPage() {
             → 運営者情報を見る
           </Link>
         </section>
-      </div>
-
-      <div className="mt-8 text-center">
-        <Link href="/" className="inline-block px-6 py-3 bg-brand-accent text-white font-pixel text-[11px] rounded-lg no-underline"
-          style={{ boxShadow: "0 3px 0 #C5534D, 0 4px 12px #E8756D33" }}>
-          ← トップにもどる
-        </Link>
       </div>
     </div>
   );

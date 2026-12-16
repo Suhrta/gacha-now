@@ -19,9 +19,6 @@ export default function ReleaseIndexPage() {
 
   return (
     <div className="px-4 py-6 max-w-2xl mx-auto">
-      <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
-        ← トップにもどる
-      </Link>
 
       <div className="mt-6 text-center">
         <h1 className="font-pixel text-[14px] text-brand-accent">発売月から探す</h1>
@@ -46,16 +43,6 @@ export default function ReleaseIndexPage() {
             <div className="text-[10px] text-brand-sub mt-1">{counts[m] || 0}件</div>
           </Link>
         ))}
-      </div>
-
-      <div className="mt-8 text-center">
-        <Link
-          href="/"
-          className="inline-block px-6 py-3 bg-brand-accent text-white font-pixel text-[11px] rounded-lg no-underline"
-          style={{ boxShadow: "0 3px 0 #C5534D, 0 4px 12px #E8756D33" }}
-        >
-          ← トップにもどる
-        </Link>
       </div>
     </div>
   );

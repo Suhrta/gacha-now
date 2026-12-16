@@ -1,6 +1,7 @@
 import Script from "next/script";
 import products from "../data/products.json";
 import { DATA_UPDATED } from "../lib/site-meta";
+import Header from "../components/Header";
 import "./globals.css";
 
 // 検索語と完全一致する語を先頭に、鮮度（年月）を切れずに見える位置に置く。
@@ -127,6 +128,7 @@ export default function RootLayout({ children }) {
             }),
           }}
         />
+        <Header />
         <div className="max-w-site mx-auto relative px-4 min-h-screen flex flex-col">
           {children}
         </div>

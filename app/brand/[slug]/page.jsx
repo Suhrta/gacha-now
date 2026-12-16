@@ -42,9 +42,6 @@ export default function BrandPage() {
   return (
     <>
       <header className="bg-cream border-b-2 border-cream-border px-4 pt-4 pb-3">
-        <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
-          ← トップにもどる
-        </Link>
         <div className="text-center mt-2">
           <h1 className="animate-float">
             <span className="block font-pixel text-[12px] text-brand-accent">{brandName}</span>

@@ -42,12 +42,6 @@ const sections = [
 export default function OperatorPage() {
   return (
     <div className="px-4 py-6 max-w-[380px] mx-auto">
-      <Link
-        href="/"
-        className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors"
-      >
-        ← トップにもどる
-      </Link>
 
       <div className="mt-6 text-center">
         <div className="font-pixel text-[14px] text-brand-accent">運営者情報</div>
@@ -97,16 +91,6 @@ export default function OperatorPage() {
         </Link>
         <Link href="/privacy" className="font-pixel text-[10px] text-brand-accent no-underline">
           → プライバシーポリシー
-        </Link>
-      </div>
-
-      <div className="mt-8 text-center">
-        <Link
-          href="/"
-          className="inline-block px-6 py-3 bg-brand-accent text-white font-pixel text-[11px] rounded-lg no-underline"
-          style={{ boxShadow: "0 3px 0 #C5534D, 0 4px 12px #E8756D33" }}
-        >
-          ← トップにもどる
         </Link>
       </div>
     </div>

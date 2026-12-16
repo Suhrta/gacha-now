@@ -22,9 +22,6 @@ export default function SeriesIndexPage() {
 
   return (
     <div className="px-4 py-6 w-full max-w-4xl mx-auto min-w-0">
-      <Link href="/" className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors">
-        ← トップにもどる
-      </Link>
 
       <div className="mt-6 text-center">
         <h1 className="font-pixel text-[14px] text-brand-accent">シリーズ特集</h1>
@@ -55,16 +52,6 @@ export default function SeriesIndexPage() {
             </div>
           </section>
         ))}
-      </div>
-
-      <div className="mt-8 text-center">
-        <Link
-          href="/"
-          className="inline-block px-6 py-3 bg-brand-accent text-white font-pixel text-[11px] rounded-lg no-underline"
-          style={{ boxShadow: "0 3px 0 #C5534D, 0 4px 12px #E8756D33" }}
-        >
-          ← トップにもどる
-        </Link>
       </div>
     </div>
   );

@@ -1,7 +1,7 @@
 "use client";
 import { Fragment, useState, useEffect, useRef, useCallback } from "react";
 import Link from "next/link";
-import Header from "../components/Header";
+import { HEADER_EVENT } from "../components/Header";
 import GachaMachine from "../components/GachaMachine";
 import ReceiptPaper from "../components/ReceiptPaper";
 import Footer from "../components/Footer";
@@ -189,6 +189,24 @@ export default function HomePage() {
     setStatusTab("new");
   }, []);
 
+  // 上部バー（components/Header.jsx・RootLayout）からの操作。
+  // TOP にいるときはイベントで、ほかのページからは /?open=... で届く
+  useEffect(() => {
+    const run = (action) => {
+      if (action === "search") handleHeaderSearchClick();
+      else if (action === "favorites") handleHeaderFavoritesClick();
+      else if (action === "new") handleHeaderNewClick();
+    };
+    const onEvent = (e) => run(e.detail);
+    window.addEventListener(HEADER_EVENT, onEvent);
+    const open = new URLSearchParams(window.location.search).get("open");
+    if (open) {
+      run(open);
+      window.history.replaceState(null, "", "/");
+    }
+    return () => window.removeEventListener(HEADER_EVENT, onEvent);
+  }, [handleHeaderSearchClick, handleHeaderFavoritesClick, handleHeaderNewClick]);
+
   useEffect(() => {
     const mq = window.matchMedia(DESKTOP_QUERY);
     const apply = () => setPerPage(mq.matches ? ITEMS_PER_PAGE : ITEMS_PER_PAGE_MOBILE);
@@ -283,7 +301,6 @@ export default function HomePage() {
 
   return (
     <>
-      <Header onSearchClick={handleHeaderSearchClick} onFavoritesClick={handleHeaderFavoritesClick} onNewClick={handleHeaderNewClick} />
 
       <FloatingNav nextMonth={NEXT_MONTH} />
       <main
