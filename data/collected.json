@@ -7269,7 +7269,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "いきもの大図鑑",
-    "types": null
+    "types": 6
   },
   {
     "title": "HG PROJECT R.E.D.",
@@ -7365,7 +7365,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "どうぶつの森",
-    "types": null
+    "types": 9
   },
   {
     "title": "【CAP'in GALLERY】VIRUSWEETS figure collection ～Fruit Parlor～",
@@ -7557,7 +7557,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ウルトラマン",
-    "types": null
+    "types": 4
   },
   {
     "title": "ちびまる子ちゃん＆クレヨンしんちゃん めじるしアクセサリー",
@@ -8633,6 +8633,19 @@
     "types": 4
   },
   {
+    "title": "でふぉラバ! TVアニメ「ヒカルの碁」キーホルダー",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909719",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909719_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909719_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "その他",
+    "types": 6
+  },
+  {
     "title": "サンリオキャラクターズ 星色天使チャーム2",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910593",
     "source": "タカラトミーアーツ公式",
@@ -8685,6 +8698,32 @@
     "types": 5
   },
   {
+    "title": "ホビーガチャ ワイルド・スピード×2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y083822",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y083822_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y083822_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 28日週",
+    "brand": "ワイルド・スピード",
+    "types": 4
+  },
+  {
+    "title": "家庭教師ヒットマンREBORN! ボンゴレリングコレクション",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y096204",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y096204_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y096204_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 28日週",
+    "brand": "家庭教師ヒットマンREBORN!",
+    "types": 7
+  },
+  {
     "title": "MOOMIN ミニチュアランプ　Part4",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906657",
     "source": "タカラトミーアーツ公式",
@@ -8693,7 +8732,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y906657_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 28日週",
     "brand": "ムーミン",
     "types": 4
   },
@@ -8706,7 +8745,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y909290_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 28日週",
     "brand": "その他",
     "types": 5
   },
@@ -8719,22 +8758,9 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y909313_b.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 28日週",
     "brand": "きかんしゃトーマス",
     "types": 6
-  },
-  {
-    "title": "肩ズンFig. ズートピア　ガラパーティ編",
-    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909344",
-    "source": "タカラトミーアーツ公式",
-    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg"
-    ],
-    "price": 400,
-    "releaseWeek": "2026年12月",
-    "brand": "ディズニー",
-    "types": 4
   },
   {
     "title": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-",
@@ -8745,7 +8771,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y912917_b.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 28日週",
     "brand": "その他",
     "types": 6
   },
@@ -8758,7 +8784,7 @@
       "https://www.takaratomy-arts.co.jp/upfiles/products/Y913686_b.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2026年12月",
+    "releaseWeek": "2026年12月 28日週",
     "brand": "その他",
     "types": 4
   },
@@ -13636,5 +13662,1107 @@
     "releaseWeek": "2026年12月 下旬",
     "brand": "その他",
     "types": 4
+  },
+  {
+    "title": "ころんとシリーズ サモエドアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/826",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_261109_samoedo_appealcharm_dp_ol_3b1fda2b2d.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_261109_samoedo_appealcharm_dp_ol_3b1fda2b2d.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 4
+  },
+  {
+    "title": "カメレオン アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/825",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_261109_chameleon_appealcharm_dp_ol_0dbd53f4e8.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_261109_chameleon_appealcharm_dp_ol_0dbd53f4e8.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 9
+  },
+  {
+    "title": "いちごのアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/821",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_DP_72dpi_0bc922e3e6.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_DP_72dpi_0bc922e3e6.jpg"
+    ],
+    "price": 200,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "カバアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/816",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_261130_kaba_appealcharm_dp_ol_23d725ffa0.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_261130_kaba_appealcharm_dp_ol_23d725ffa0.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "雪の結晶アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/813",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_yukinokessho_DP_s_ea07e36bba.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_yukinokessho_DP_s_ea07e36bba.jpg"
+    ],
+    "price": 200,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": 8
+  },
+  {
+    "title": "ハシビロコウアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/812",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/hasibirokouapirucharm_DP_b298b7df8f.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/hasibirokouapirucharm_DP_b298b7df8f.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "文鳥アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/811",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_buntyou_appealcharm_dp_6b12050974.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_buntyou_appealcharm_dp_6b12050974.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "シャカシャカ哺乳瓶アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/802",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_honyubinapirucharm_DP_30f9c1de78.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_honyubinapirucharm_DP_30f9c1de78.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "ころんとシリーズ ビションフリーゼ アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/801",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_korontobichon_DP_e3e232a027.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_korontobichon_DP_e3e232a027.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": 4
+  },
+  {
+    "title": "のびする猫 アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/799",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_nobisuruneko_appealcham_DP_da3d0fa39c.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_nobisuruneko_appealcham_DP_da3d0fa39c.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "バナナインコ アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/798",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_DP_OL_s_61dde9dc3f.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_DP_OL_s_61dde9dc3f.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "麻辣湯アピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/784",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_CP_DP_72dpi_dec25259de.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_CP_DP_72dpi_dec25259de.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年9月",
+    "brand": "その他",
+    "types": 5
+  },
+  {
+    "title": "ウーパールーパーアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/781",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_Axolotl_appealcharm_dp_2a965e4a4b.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_Axolotl_appealcharm_dp_2a965e4a4b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": 4
+  },
+  {
+    "title": "子ウシアピる チャーム",
+    "url": "https://tarlin-capsule.jp/product/772",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_koushiapirucharm_DP_b3c0c5e980.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_koushiapirucharm_DP_b3c0c5e980.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年8月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "楽器アピる チャーム",
+    "url": "https://tarlin-capsule.jp/product/766",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_gakkiappealcharm_dp_bba38d6889.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_gakkiappealcharm_dp_bba38d6889.jpg"
+    ],
+    "price": 200,
+    "releaseWeek": "2026年7月",
+    "brand": "その他",
+    "types": 15
+  },
+  {
+    "title": "てるてるにゃんこアピるチャーム",
+    "url": "https://tarlin-capsule.jp/product/747",
+    "source": "ターリン公式",
+    "imageUrl": "https://tarlin-capsule.jp/uploads/large_teruterunyanko_DP_c20647bc70.jpg",
+    "images": [
+      "https://tarlin-capsule.jp/uploads/large_teruterunyanko_DP_c20647bc70.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年6月",
+    "brand": "その他",
+    "types": 6
+  },
+  {
+    "title": "ちびひよこちゃん マーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/12/07/13462/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1A20017_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1A20017_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "ちぃたん⭐︎ 2連アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/12/07/13452/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30231AA_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30231AA_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年11月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "995 アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/11/10/13348/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30226_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30226_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "THE DOG THE CAT 2連アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/11/10/13344/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30223_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30223_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "ほのぼの アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/11/10/13353/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30224_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30224_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年10月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "くれよんのくろくん おなまえアクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/10/07/13148/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30217_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30217_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年9月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "ガナディ アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/10/07/13137/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30216_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30216_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年9月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "しずくちゃん 【再販】アクリルマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/09/08/12965/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30215_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30215_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年8月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "ぷよぷよ 【再販】マスコットマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/09/08/12962/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L40236_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L40236_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年8月",
+    "brand": "ぷよぷよ",
+    "types": null
+  },
+  {
+    "title": "イロトリドリのアヒルちゃんマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/08/06/12720/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1A20016_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1A20016_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年7月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "スポンジ・ボブ 2連オーロラマーカーチャーム",
+    "url": "https://www.peanuts-club.co.jp/2026/08/06/12722/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30207_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L30207_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年7月",
+    "brand": "スポンジ・ボブ",
+    "types": null
+  },
+  {
+    "title": "ごリラックス めじるしソフビボトルキャップ",
+    "url": "https://www.peanuts-club.co.jp/2026/08/06/12698/",
+    "source": "ピーナッツクラブ公式",
+    "imageUrl": "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L40223_1.jpg",
+    "images": [
+      "https://www.peanuts-club.co.jp/peanuts2024/wp-content/uploads/AP1L40223_1.jpg"
+    ],
+    "price": null,
+    "releaseWeek": "2026年7月",
+    "brand": "その他",
+    "types": null
+  },
+  {
+    "title": "HUNTER×HUNTER すわらせ隊 キメラアント編",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770130409000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130409/hunter_suwarasekimera_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130409/hunter_suwarasekimera_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130409/hunter_suwarasekimera_page2_900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年5月 下旬",
+    "brand": "HUNTER×HUNTER",
+    "types": 4,
+    "size": "約3～5cm",
+    "lineup": [
+      "ネテロ",
+      "キルア",
+      "イカルゴ",
+      "シャウアプフ＆モントゥトゥユピー"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770130409.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "もちにゃみ めじるしアクセサリー2",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770171396000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770171396/mochinyami_mejirushi2_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770171396/mochinyami_mejirushi2_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770171396/mochinyami_mejirushi2_page900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約2.4cm",
+    "lineup": [
+      "寝そべりにゃみ",
+      "大泣きにゃみ",
+      "すねにゃみ",
+      "ハートにゃみ",
+      "宇宙にゃみ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770171396.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "HGゴジラ ゴジラ×メガギラス G消滅作戦",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582769936104000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769936104/hggodzilla_megaguirus_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769936104/hggodzilla_megaguirus_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769936104/hggodzilla_megaguirus_page900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "ゴジラ",
+    "types": 4,
+    "size": "約8.5cm",
+    "lineup": [
+      "ゴジラ(2000)",
+      "メガギラス",
+      "ゴジラ(1992)",
+      "ゼロ式機獣 Gブレイカー"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769936104.html",
+    "preorderDeadline": "2026-12-24"
+  },
+  {
+    "title": "モンチッチ 手作りおやつチャーム #しぼりクッキー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770149470000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149470/monchhichi_oyatsu_cookie_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149470/monchhichi_oyatsu_cookie_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149470/monchhichi_oyatsu_cookie_page900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "モンチッチ",
+    "types": 5,
+    "size": "約4.5cm",
+    "lineup": [
+      "モンチッチ",
+      "モンチッチ(抹茶)",
+      "モンチッチ(桜)",
+      "チムたん",
+      "ベビチッチ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770149470.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "機動警察パトレイバー まちぼうけ パトレイバーの場合",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770076660000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076660/pato_machiboke_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076660/pato_machiboke_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076660/pato_machiboke_page900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "まちぼうけ",
+    "types": 4,
+    "size": "全高：約3.5cm",
+    "lineup": [
+      "98式AV イングラム1号機",
+      "98式AV イングラム2号機",
+      "98式AV イングラム3号機",
+      "TYPE-J9 グリフォン"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770076660.html",
+    "preorderDeadline": "2026-12-10"
+  },
+  {
+    "title": "D.Gray-man めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770095531000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095531/dgrayman_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095531/dgrayman_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095531/dgrayman_mejirushi_page.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約3cm",
+    "lineup": [
+      "アレン・ウォーカー",
+      "神田ユウ",
+      "ラビ",
+      "リナリー・リー",
+      "ティムキャンピー"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095531.html",
+    "preorderDeadline": "2026-12-16"
+  },
+  {
+    "title": "まちぼうけ 聖闘士星矢２",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122282000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122282/seiya_machiboke2_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122282/seiya_machiboke2_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122282/seiya_machiboke2_page_900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "まちぼうけ",
+    "types": 4,
+    "size": "全高約4cm",
+    "lineup": [
+      "ジェミニサガ",
+      "キャンサーデスマスク",
+      "バルゴシャカ",
+      "ピスケスアフロディーテ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122282.html",
+    "preorderDeadline": "2026-12-22"
+  },
+  {
+    "title": "涼宮ハルヒの憂鬱 ならぶんです。",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582769828720000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769828720/haruhi_narabundesu_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769828720/haruhi_narabundesu_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769828720/haruhi_narabundesu_page_2_900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約4.5cm",
+    "lineup": [
+      "涼宮ハルヒ",
+      "朝比奈みくる",
+      "長門有希",
+      "キョン",
+      "古泉一樹"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769828720.html",
+    "preorderDeadline": "2026-12-24"
+  },
+  {
+    "title": "機動戦士ガンにゃむ 01",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582769892318000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769892318/gunnyam_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769892318/gunnyam_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769892318/gunnyam_page_2_900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "ガンダム",
+    "types": 4,
+    "size": "約5.0cm",
+    "lineup": [
+      "ガンダム",
+      "ガンダムF91",
+      "ウイングガンダムゼロ EW",
+      "フリーダムガンダム"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769892318.html",
+    "preorderDeadline": "2026-12-13"
+  },
+  {
+    "title": "クレヨンしんちゃん 『映画クレヨンしんちゃん 嵐を呼ぶ 栄光のヤキニクロード』 あそーと",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140354000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140354/shinchan_yakinikuassort_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140354/shinchan_yakinikuassort_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140354/shinchan_yakinikuassort_page.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "クレヨンしんちゃん",
+    "types": 11,
+    "size": "A賞：約4.5~6cm",
+    "lineup": [
+      "A賞：ミニフィギュア トラックの男～あんたに夢中ver.～",
+      "A賞：ミニフィギュア ひろし～ヒッチハイクver.～",
+      "A賞：ミニフィギュア みさえ～ヒッチハイクver.～",
+      "B賞：フェイスマグネット ひろし～劇画ver.～",
+      "B賞：フェイスマグネット みさえ～劇画ver.～",
+      "B賞：フェイスマグネット しんのすけ～劇画ver.～",
+      "B賞：フェイスマグネット ひまわり～劇画ver.～",
+      "C賞：めじるしアクセサリー シロ",
+      "C賞：めじるしアクセサリー ひまわり＆しんのすけ",
+      "C賞：ふらっとめじるしアクセサリー 指名手配ポスター",
+      "C賞：ふらっとめじるしアクセサリー 映画ポスター"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770140354.html",
+    "preorderDeadline": "2026-12-07"
+  },
+  {
+    "title": "TAMA Miniature Collection",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4570118196248000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118196248/tama_miniature_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118196248/tama_miniature_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118196248/tama_miniature_page900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "バスドラム：約5cm",
+    "lineup": [
+      "Bass Drum & Pedal",
+      "High Tom & Low Tom & Ride Cymbal & Stands",
+      "Hi-Hat & Snare Drum",
+      "Floor Tom & Throne",
+      "Crash Cymbals & Combination Stands & Sticks"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4570118196248.html",
+    "preorderDeadline": "2026-12-07"
+  },
+  {
+    "title": "Epiphone Miniature Collection",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770055283000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055283/epiphone_miniature_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055283/epiphone_miniature_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055283/epiphone_miniature_page_2_900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約8~8.5cm",
+    "lineup": [
+      "Epiphone Casino,Vintage Sunburst",
+      "Epiphone Riviera,Royal Tan",
+      "Epiphone Crestwood Custom,Polaris White",
+      "Epiphone USA Coronet,Vintage Cherry",
+      "Epiphone Masterbilt Texan,Antique Natural Aged"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770055283.html",
+    "preorderDeadline": "2026-12-07"
+  },
+  {
+    "title": "VOX Miniature Collection",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770055290000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055290/vox_miniature_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055290/vox_miniature_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770055290/vox_miniature_page900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 4,
+    "size": "AC30HWR2X/MINI SUPERBEETLE：約4~6cm",
+    "lineup": [
+      "AC30HWR2X",
+      "MINI SUPERBEETLE",
+      "THE V222 VOX MARK Ⅵ & Vox Real McCoy Wah",
+      "THE VOX PHANTOM Ⅵ & Vox Real McCoy Wah Limited"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770055290.html",
+    "preorderDeadline": "2026-12-07"
+  },
+  {
+    "title": "リンクトラベラーズ レジスタンスセレクション SIDE:C",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4570117937446000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570117937446/LT_resistance_SIDEC_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570117937446/LT_resistance_SIDEC_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570117937446/LT_resistance_SIDEC_page_900.jpg"
+    ],
+    "price": 2000,
+    "releaseWeek": "2027年6月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約80mm（フィギュアサイズ）",
+    "lineup": [
+      "レジスタンスA",
+      "レジスタンスB",
+      "レジスタンスC",
+      "レジスタンスD",
+      "スレイプニル（アナザーカラーA）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4570117937446.html",
+    "preorderDeadline": "2027-03-02"
+  },
+  {
+    "title": "リンクトラベラーズ レジスタンスセレクション SIDE:G",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770231311000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770231311/LT_resistance_SIDEG_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770231311/LT_resistance_SIDEG_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770231311/LT_resistance_SIDEG_page_900.jpg"
+    ],
+    "price": 2000,
+    "releaseWeek": "2027年6月 下旬",
+    "brand": "その他",
+    "types": 5,
+    "size": "約80mm（フィギュアサイズ）",
+    "lineup": [
+      "レジスタンスE",
+      "レジスタンスF",
+      "レジスタンスG",
+      "レジスタンスH",
+      "スレイプニル（アナザーカラーB）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770231311.html",
+    "preorderDeadline": "2027-03-02"
+  },
+  {
+    "title": "【フラットガシャポン】DEATH NOTE ネイル＆マルチシールコレクション",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140859000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140859/deathnote_nailseal_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140859/deathnote_nailseal_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140859/deathnote_nailseal_page_900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "DEATH NOTE",
+    "types": 5,
+    "size": "約10cm×10cm",
+    "lineup": [
+      "夜神 月",
+      "夜神 月＆リューク",
+      "L",
+      "弥 海砂",
+      "ニア＆メロ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770140859.html",
+    "preorderDeadline": "2026-12-24"
+  },
+  {
+    "title": "よつばと！ まちぼうけ ～よつばの場合～",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770095180000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095180/yotsuba_machiboke_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095180/yotsuba_machiboke_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095180/yotsuba_machiboke_page_900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "まちぼうけ",
+    "types": 5,
+    "size": "約4cm",
+    "lineup": [
+      "①どくしょ",
+      "②せいざ",
+      "③おにぎり",
+      "④ばたんきゅー",
+      "⑤ねぶくろ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095180.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "DUAL FACE KAMEN RIDER vol.2",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071603000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071603/dualface_kamen2_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071603/dualface_kamen2_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071603/dualface_kamen2_page_900.jpg"
+    ],
+    "price": 1000,
+    "releaseWeek": "2027年2月 下旬",
+    "brand": "仮面ライダー",
+    "types": 3,
+    "size": "約70mm",
+    "lineup": [
+      "『劇場版 仮面ライダー555 パラダイス・ロスト』",
+      "『仮面ライダーキバ』EP45",
+      "『仮面ライダーガヴ』EP17"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770071603.html",
+    "preorderDeadline": "2026-11-29"
+  },
+  {
+    "title": "僕のヒーローアカデミア めじるしアクセサリー アニマルver.2",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140927000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140927/hiroaka_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140927/hiroaka_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140927/hiroaka_mejirushi_page2_900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "ヒロアカ",
+    "types": 9,
+    "size": "約2.5cm",
+    "lineup": [
+      "緑谷出久",
+      "爆豪勝己",
+      "麗日お茶子",
+      "飯田天哉",
+      "轟焦凍",
+      "相澤消太",
+      "死柄木弔",
+      "荼毘",
+      "トガヒミコ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770140927.html",
+    "preorderDeadline": "2026-12-03"
+  },
+  {
+    "title": "忍たま乱太郎 マルチクロスコレクション ～かけつけ！おたすけ隊の段～",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770069426000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069426/nintama_cloth_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069426/nintama_cloth_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069426/nintama_cloth_page900.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 15,
+    "size": "A賞：約120cm×約42cm",
+    "lineup": [
+      "A賞 ビッグマルチクロス 土井半助",
+      "A賞 ビッグマルチクロス 山田利吉",
+      "A賞 ビッグマルチクロス 雑渡昆奈門",
+      "B賞 A2マルチクロス 猪名寺乱太郎",
+      "B賞 A2マルチクロス 摂津のきり丸",
+      "B賞 A2マルチクロス 福富しんべヱ",
+      "B賞 A2マルチクロス 土井半助",
+      "B賞 A2マルチクロス 山田利吉",
+      "B賞 A2マルチクロス 雑渡昆奈門",
+      "B賞 A2マルチクロス 潮江文次郎",
+      "B賞 A2マルチクロス 立花仙蔵",
+      "B賞 A2マルチクロス 中在家長次",
+      "B賞 A2マルチクロス 七松小平太",
+      "B賞 A2マルチクロス 食満留三郎",
+      "B賞 A2マルチクロス 善法寺伊作"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770069426.html",
+    "preorderDeadline": "2026-12-22"
+  },
+  {
+    "title": "仮面ライダーパステルへんしん めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770141245000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770141245/kamenpastel_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770141245/kamenpastel_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770141245/kamenpastel_mejirushi_page.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "仮面ライダー",
+    "types": 6,
+    "size": "約3cm",
+    "lineup": [
+      "仮面ライダー電王",
+      "仮面ライダーW",
+      "仮面ライダーオーズ",
+      "仮面ライダーエグゼイド",
+      "仮面ライダービルド",
+      "仮面ライダーガヴ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770141245.html",
+    "preorderDeadline": "2026-11-29"
+  },
+  {
+    "title": "いきもの大図鑑プレミアム リーフィーシードラゴン リバイスドブルー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770184341000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_main1.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_main1.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_page_900.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_main3.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184341/ikimono_dragonblue_main4.jpg"
+    ],
+    "price": 4950,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "いきもの大図鑑",
+    "types": 1,
+    "size": "全長：約200mm",
+    "lineup": [
+      "リーフィーシードラゴン（リバイスドブルー）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770184341.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "いきもの大図鑑プレミアム リーフィーシードラゴン リバイスドイエロー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770184358000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_main1.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_main1.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_page_900.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_main3.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770184358/ikimono_dragonyellow_main4.jpg"
+    ],
+    "price": 4950,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "いきもの大図鑑",
+    "types": 1,
+    "size": "全長：約200mm",
+    "lineup": [
+      "リーフィーシードラゴン（リバイスドイエロー）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770184358.html",
+    "preorderDeadline": "2026-12-23"
+  },
+  {
+    "title": "TVアニメ『家庭教師ヒットマンREBORN!』 めじるしアクセサリー標的2",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770071375000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071375/reborn_mejirushi2_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071375/reborn_mejirushi2_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770071375/reborn_mejirushi2_page_2_900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年2月 下旬",
+    "brand": "家庭教師ヒットマンREBORN!",
+    "types": 6,
+    "size": "約3cm",
+    "lineup": [
+      "笹川了平",
+      "クローム髑髏",
+      "六道骸(10年後)",
+      "XANXUS(10年後)",
+      "S・スクアーロ(10年後)",
+      "フラン"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770071375.html",
+    "preorderDeadline": "2026-11-23"
+  },
+  {
+    "title": "機動戦士ガンダム ならぶんです。ジム",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122671000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122671/gundam_gm_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122671/gundam_gm_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122671/gundam_gm_page900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "ガンダム",
+    "types": 5,
+    "size": "約5.0cm",
+    "lineup": [
+      "ジム(A)",
+      "ジム(B)",
+      "ジム(C)",
+      "ジムⅡ",
+      "ジムⅢ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122671.html",
+    "preorderDeadline": "2026-11-24"
+  },
+  {
+    "title": "ART IN GASHAPON GIRLS VIGNETTE COLLECTION -LITTLE FRAGMENTS-",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122893000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main1.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main1.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_page2_900.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main3.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main4.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main5.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122893/girlsvignette_main6.jpg"
+    ],
+    "price": 1500,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 3,
+    "size": "全高：約110ｰ120mm",
+    "lineup": [
+      "みならいウイッチーTHE GRAT PUMPKIN-(ザグレートパンプキン)",
+      "CLEANER(クリーナー)",
+      "Phantom(ファントム)"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122893.html",
+    "preorderDeadline": "2026-12-20"
+  },
+  {
+    "title": "ケロロ軍曹☆ ちびケロめじるしアクセサリー～ねこにへんしんであります～",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770149944000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149944/chibikero_nekomejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149944/chibikero_nekomejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149944/chibikero_nekomejirushi_page900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年4月 下旬",
+    "brand": "ケロロ軍曹",
+    "types": 5,
+    "size": "約3cm",
+    "lineup": [
+      "ちびケロ",
+      "ちびギロ",
+      "ちびゼロ",
+      "ちびクル",
+      "タママ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770149944.html",
+    "preorderDeadline": "2026-11-24"
+  },
+  {
+    "title": "BE@RBRICK めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770150070000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770150070/bearbrick_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770150070/bearbrick_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770150070/bearbrick_mejirushi_page900.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年2月 下旬",
+    "brand": "BE@RBRICK",
+    "types": 9,
+    "size": "フィギュアサイズ：全高約3.5cm",
+    "lineup": [
+      "RED",
+      "BLUE",
+      "YELLOW",
+      "GREEN",
+      "PINK",
+      "ORANGE",
+      "PURPLE",
+      "WHITE",
+      "BLACK"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770150070.html",
+    "preorderDeadline": "2026-11-23"
+  },
+  {
+    "title": "機動戦士ガンダム MOBILE SUIT ENSEMBLE PREMIUM 01",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770122640000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122640/gundam_msepremium01_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122640/gundam_msepremium01_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122640/gundam_msepremium01_page_3_900.jpg"
+    ],
+    "price": 1000,
+    "releaseWeek": "2027年1月 下旬",
+    "brand": "ガンダム",
+    "types": 3,
+    "size": "約70mm(ズゴック)",
+    "lineup": [
+      "インフィニットジャスティスガンダム弐式",
+      "インフィニットジャスティスガンダム弐式(クリアカラーVer.)",
+      "ズゴック(SEED FREEDOM Ver.)"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122640.html",
+    "preorderDeadline": "2026-11-17"
+  },
+  {
+    "title": "まいにちみーちゃん めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129311000",
+    "source": "バンダイ予約",
+    "imageUrl": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770129311/meechan_mejirushi_main2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770129311/meechan_mejirushi_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770129311/meechan_mejirushi_page2_900.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年3月 下旬",
+    "brand": "その他",
+    "types": 6,
+    "size": "本体：約2.8cm",
+    "lineup": [
+      "みーちゃん",
+      "ごうきゅう",
+      "あかちゃん",
+      "どやっ",
+      "ろうどう",
+      "イチロー"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770129311.html",
+    "preorderDeadline": "2026-11-25"
   }
 ]

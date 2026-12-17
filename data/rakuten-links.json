@@ -4360,11 +4360,15 @@
     }
   },
   "gacha-04bf088a": {
-    "sig": "きかんしゃトーマス クリッカーマスコット|6|r",
-    "checkedAt": 1797293246019,
+    "sig": "きかんしゃトーマス クリッカーマスコット|6|p",
+    "checkedAt": 1797466217791,
     "compset": {
       "q": "きかんしゃトーマス ガチャ コンプ",
-      "count": 52
+      "count": 50
+    },
+    "preorder": {
+      "q": "きかんしゃトーマス ガチャ 予約",
+      "count": 9
     }
   },
   "fig--1164f767": {
@@ -4400,11 +4404,15 @@
     }
   },
   "-movie-item-collection-deluxe-1654830c": {
-    "sig": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-|6|r",
-    "checkedAt": 1797293246019,
+    "sig": "アイアンマン -MOVIE ITEM COLLECTION DELUXE-|6|p",
+    "checkedAt": 1797466217791,
     "compset": {
       "q": "アイアンマン ガチャ コンプ",
       "count": 5
+    },
+    "preorder": {
+      "q": "アイアンマン 予約",
+      "count": 149
     }
   },
   "gacha-4b2b3682": {
@@ -4452,10 +4460,14 @@
     }
   },
   "moomin-part4-3e2a7ead": {
-    "sig": "MOOMIN ミニチュアランプ　Part4|4|r",
-    "checkedAt": 1797293246019,
+    "sig": "MOOMIN ミニチュアランプ　Part4|4|p",
+    "checkedAt": 1797466217791,
     "compset": {
       "q": "MOOMIN ミニチュアランプ Part4 セット",
+      "count": 3
+    },
+    "preorder": {
+      "q": "MOOMIN ミニチュアランプ Part4 予約",
       "count": 3
     }
   },
@@ -6112,8 +6124,8 @@
     }
   },
   "gacha-675ed248": {
-    "sig": "ガチャ 黒ひげ危機一発 みんなで勝負!!|4|r",
-    "checkedAt": 1796615990269
+    "sig": "ガチャ 黒ひげ危機一発 みんなで勝負!!|4|p",
+    "checkedAt": 1797466217791
   },
   "gacha-3f2c5290": {
     "sig": "ハイキュー!!　みあげてすたぁマスコット 音駒高校|4|p",
@@ -6224,11 +6236,15 @@
     }
   },
   "gacha-5451ec9e": {
-    "sig": "コールマン ランタンコレクション|5|r",
-    "checkedAt": 1796801073235,
+    "sig": "コールマン ランタンコレクション|5|p",
+    "checkedAt": 1797466217791,
     "compset": {
-      "q": "コールマン ランタンコレクション セット",
-      "count": 4
+      "q": "コールマン ガチャ コンプ",
+      "count": 5
+    },
+    "preorder": {
+      "q": "コールマン 予約",
+      "count": 45
     }
   },
   "gacha-2fbb185d": {
@@ -6585,6 +6601,478 @@
     "compset": {
       "q": "肩ズンFig. ガチャ コンプ",
       "count": 297
+    }
+  },
+  "-tv-24aa7952": {
+    "sig": "でふぉラバ! TVアニメ「ヒカルの碁」キーホルダー|6|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "でふぉラバ! ガチャ コンプ",
+      "count": 42
+    },
+    "preorder": {
+      "q": "でふぉラバ! ガチャ 予約",
+      "count": 5
+    }
+  },
+  "gacha-294a3ea3": {
+    "sig": "ホビーガチャ ワイルド・スピード×2|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ホビーガチャ ガチャ コンプ",
+      "count": 39
+    },
+    "preorder": {
+      "q": "ホビーガチャ ガチャ 予約",
+      "count": 12
+    }
+  },
+  "reborn--19911ff3": {
+    "sig": "家庭教師ヒットマンREBORN! ボンゴレリングコレクション|7|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "家庭教師ヒットマンREBORN! ボンゴレリングコレクション コンプ",
+      "count": 3
+    },
+    "preorder": {
+      "q": "家庭教師ヒットマンREBORN! ボンゴレリングコレクション 予約",
+      "count": 3
+    }
+  },
+  "gacha-5676268b": {
+    "sig": "ころんとシリーズ サモエドアピるチャーム|4|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ころんとシリーズ サモエドアピるチャーム コンプ",
+      "count": 4
+    }
+  },
+  "gacha-5db3b599": {
+    "sig": "カメレオン アピるチャーム|9|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "カメレオン ガチャ コンプ",
+      "count": 9
+    }
+  },
+  "gacha-5a98ac87": {
+    "sig": "いちごのアピるチャーム|5|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-1bf16bed": {
+    "sig": "カバアピるチャーム|5|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "カバアピるチャーム コンプ",
+      "count": 4
+    }
+  },
+  "gacha-5fb90431": {
+    "sig": "雪の結晶アピるチャーム|8|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-7d82d187": {
+    "sig": "ハシビロコウアピるチャーム|5|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-48b1cd21": {
+    "sig": "文鳥アピるチャーム|6|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-047b05fe": {
+    "sig": "シャカシャカ哺乳瓶アピるチャーム|6|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-211bb35f": {
+    "sig": "ころんとシリーズ ビションフリーゼ アピるチャーム|4|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ころんとシリーズ ガチャ コンプ",
+      "count": 4
+    }
+  },
+  "gacha-3b43e98e": {
+    "sig": "のびする猫 アピるチャーム|6|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "のびする猫 アピるチャーム コンプ",
+      "count": 5
+    }
+  },
+  "gacha-37f519f3": {
+    "sig": "バナナインコ アピるチャーム|6|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "アピるチャーム ガチャ コンプ",
+      "count": 43
+    }
+  },
+  "gacha-39ca97a5": {
+    "sig": "麻辣湯アピるチャーム|5|r",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "麻辣湯アピるチャーム コンプ",
+      "count": 4
+    }
+  },
+  "gacha-2afdb858": {
+    "sig": "ウーパールーパーアピるチャーム|4|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-2ed81272": {
+    "sig": "子ウシアピる チャーム|6|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-609faeb7": {
+    "sig": "楽器アピる チャーム|15|r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-66935447": {
+    "sig": "ちびひよこちゃん マーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-79438849": {
+    "sig": "ちぃたん⭐︎ 2連アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "995--4f4a90b8": {
+    "sig": "995 アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "the-dog-the-cat-2-26b931b2": {
+    "sig": "THE DOG THE CAT 2連アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-49c980ee": {
+    "sig": "ほのぼの アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-4fca6ce8": {
+    "sig": "くれよんのくろくん おなまえアクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-5043e0cc": {
+    "sig": "ガナディ アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-38601b35": {
+    "sig": "しずくちゃん 【再販】アクリルマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-4c7d9266": {
+    "sig": "ぷよぷよ 【再販】マスコットマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-259a66a7": {
+    "sig": "イロトリドリのアヒルちゃんマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-2b1d7872": {
+    "sig": "スポンジ・ボブ 2連オーロラマーカーチャーム||r",
+    "checkedAt": 1797466217791
+  },
+  "gacha-47d68be3": {
+    "sig": "ごリラックス めじるしソフビボトルキャップ||r",
+    "checkedAt": 1797466217791
+  },
+  "hunterhunter--62aa104b": {
+    "sig": "HUNTER×HUNTER すわらせ隊 キメラアント編|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "すわらせ隊 ガチャ コンプ",
+      "count": 23
+    },
+    "preorder": {
+      "q": "キメラアント編 予約",
+      "count": 4
+    }
+  },
+  "gacha-3e099b80": {
+    "sig": "もちにゃみ めじるしアクセサリー2|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "hg-g-49921c95": {
+    "sig": "HGゴジラ ゴジラ×メガギラス G消滅作戦|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "HGゴジラ ガチャ コンプ",
+      "count": 4
+    }
+  },
+  "gacha-1d8486d0": {
+    "sig": "モンチッチ 手作りおやつチャーム #しぼりクッキー|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "モンチッチ ガチャ コンプ",
+      "count": 204
+    },
+    "preorder": {
+      "q": "モンチッチ ガチャ 予約",
+      "count": 37
+    }
+  },
+  "gacha-2c3bdbf3": {
+    "sig": "機動警察パトレイバー まちぼうけ パトレイバーの場合|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "まちぼうけ ガチャ コンプ",
+      "count": 110
+    },
+    "preorder": {
+      "q": "まちぼうけ ガチャ 予約",
+      "count": 16
+    }
+  },
+  "dgrayman--02e86a9a": {
+    "sig": "D.Gray-man めじるしアクセサリー|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "gacha-2a6da926": {
+    "sig": "まちぼうけ 聖闘士星矢２|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "まちぼうけ ガチャ コンプ",
+      "count": 110
+    },
+    "preorder": {
+      "q": "まちぼうけ ガチャ 予約",
+      "count": 16
+    }
+  },
+  "gacha-55111f2b": {
+    "sig": "涼宮ハルヒの憂鬱 ならぶんです。|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ならぶんです。 ガチャ コンプ",
+      "count": 52
+    },
+    "preorder": {
+      "q": "涼宮ハルヒの憂鬱 予約",
+      "count": 40
+    }
+  },
+  "-01-309e9dcb": {
+    "sig": "機動戦士ガンにゃむ 01|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ガンダム ガチャ コンプ",
+      "count": 79
+    },
+    "preorder": {
+      "q": "ガンダム ガチャ 予約",
+      "count": 13
+    }
+  },
+  "gacha-68114827": {
+    "sig": "クレヨンしんちゃん 『映画クレヨンしんちゃん 嵐を呼ぶ 栄光のヤキニクロード』 あそーと|11|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "クレヨンしんちゃん ガチャ コンプ",
+      "count": 53
+    },
+    "preorder": {
+      "q": "クレヨンしんちゃん ガチャ 予約",
+      "count": 10
+    }
+  },
+  "tama-miniature-collection-7449fe0d": {
+    "sig": "TAMA Miniature Collection|5|p",
+    "checkedAt": 1797466217791
+  },
+  "epiphone-miniature-collection-358103f6": {
+    "sig": "Epiphone Miniature Collection|5|p",
+    "checkedAt": 1797466217791
+  },
+  "vox-miniature-collection-60dbd2a9": {
+    "sig": "VOX Miniature Collection|4|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "VOX Miniature Collection コンプ",
+      "count": 51
+    },
+    "preorder": {
+      "q": "VOX Miniature Collection 予約",
+      "count": 77
+    }
+  },
+  "-sidec-42c7708a": {
+    "sig": "リンクトラベラーズ レジスタンスセレクション SIDE:C|5|r",
+    "checkedAt": 1797466217791
+  },
+  "-sideg-5ac78f04": {
+    "sig": "リンクトラベラーズ レジスタンスセレクション SIDE:G|5|r",
+    "checkedAt": 1797466217791
+  },
+  "death-note--703744ad": {
+    "sig": "【フラットガシャポン】DEATH NOTE ネイル＆マルチシールコレクション|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "フラットガシャポン ガチャ コンプ",
+      "count": 5
+    },
+    "preorder": {
+      "q": "ネイル 予約",
+      "count": 11834
+    }
+  },
+  "gacha-6e27aca5": {
+    "sig": "よつばと！ まちぼうけ ～よつばの場合～|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "よつばと ガチャ コンプ",
+      "count": 7
+    },
+    "preorder": {
+      "q": "よつばと ガチャ 予約",
+      "count": 7
+    }
+  },
+  "dual-face-kamen-rider-vol2-00c0adfe": {
+    "sig": "DUAL FACE KAMEN RIDER vol.2|3|p",
+    "checkedAt": 1797466217791
+  },
+  "-ver2-2d05830c": {
+    "sig": "僕のヒーローアカデミア めじるしアクセサリー アニマルver.2|9|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "gacha-47184fc1": {
+    "sig": "忍たま乱太郎 マルチクロスコレクション ～かけつけ！おたすけ隊の段～|15|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "忍たま乱太郎 ガチャ コンプ",
+      "count": 55
+    },
+    "preorder": {
+      "q": "忍たま乱太郎 ガチャ 予約",
+      "count": 5
+    }
+  },
+  "gacha-2e9fcbd1": {
+    "sig": "仮面ライダーパステルへんしん めじるしアクセサリー|6|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "gacha-4cda671f": {
+    "sig": "いきもの大図鑑プレミアム リーフィーシードラゴン リバイスドブルー|1|p",
+    "checkedAt": 1797466217791,
+    "preorder": {
+      "q": "リーフィーシードラゴン 予約",
+      "count": 11
+    }
+  },
+  "gacha-215a0b01": {
+    "sig": "いきもの大図鑑プレミアム リーフィーシードラゴン リバイスドイエロー|1|p",
+    "checkedAt": 1797466217791,
+    "preorder": {
+      "q": "リーフィーシードラゴン 予約",
+      "count": 11
+    }
+  },
+  "tvreborn-2-4b250bc4": {
+    "sig": "TVアニメ『家庭教師ヒットマンREBORN!』 めじるしアクセサリー標的2|6|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "gacha-66e5009a": {
+    "sig": "機動戦士ガンダム ならぶんです。ジム|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "ガンダム ガチャ コンプ",
+      "count": 79
+    },
+    "preorder": {
+      "q": "ガンダム ガチャ 予約",
+      "count": 13
+    }
+  },
+  "art-in-gashapon-girls-vignette-6dc8f5b1": {
+    "sig": "ART IN GASHAPON GIRLS VIGNETTE COLLECTION -LITTLE FRAGMENTS-|3|p",
+    "checkedAt": 1797466217791
+  },
+  "gacha-72e77e73": {
+    "sig": "ケロロ軍曹☆ ちびケロめじるしアクセサリー～ねこにへんしんであります～|5|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "berbrick--6e1f626a": {
+    "sig": "BE@RBRICK めじるしアクセサリー|9|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
+    }
+  },
+  "-mobile-suit-ensemble-premium--78628e8c": {
+    "sig": "機動戦士ガンダム MOBILE SUIT ENSEMBLE PREMIUM 01|3|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "機動戦士ガンダム MOBILE SUIT ENSEMBLE PREMIUM 01 セット",
+      "count": 15
+    },
+    "preorder": {
+      "q": "ガンダム ガチャ 予約",
+      "count": 13
+    }
+  },
+  "gacha-54dac4fc": {
+    "sig": "まいにちみーちゃん めじるしアクセサリー|6|p",
+    "checkedAt": 1797466217791,
+    "compset": {
+      "q": "めじるしアクセサリー ガチャ コンプ",
+      "count": 785
+    },
+    "preorder": {
+      "q": "めじるしアクセサリー ガチャ 予約",
+      "count": 158
     }
   }
 }
