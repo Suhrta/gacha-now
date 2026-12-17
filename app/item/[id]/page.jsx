@@ -11,7 +11,7 @@ import products from "../../../data/products.json";
 import rakutenLinks from "../../../data/rakuten-links.json";
 import { charactersForProduct } from "../../../data/characters";
 import { seriesForProduct } from "../../../data/series";
-import { isReleased, getReleaseYearMonth, formatYearMonth } from "../../../lib/release";
+import { isReleased, getReleaseYearMonth, formatYearMonth, releaseLabel } from "../../../lib/release";
 import { isLowValueProduct } from "../../../lib/quality";
 
 // ビルド時には1件も作らず、初回アクセス時に生成してキャッシュする（ISR）。
@@ -49,7 +49,8 @@ export function generateMetadata({ params }) {
   const lowValue = isLowValueProduct(product);
   // 発売済みは過去の週表記だと「古い情報」に見えCTRが落ちるため「発売中」に切り替える
   const released = isReleased(product);
-  const releaseTag = released ? "発売中" : `${product.releaseWeek}発売`;
+  // 来年の発売は年を付ける（12月に「3月 下旬発売」だと今年の3月にも読める）
+  const releaseTag = released ? "発売中" : `${releaseLabel(product)}発売`;
   // 汎用テンプレより実際の商品紹介文の方がSERPで訴求できるため優先して使う
   const descLead = product.description
     ? clampToSentence(product.description, 80)
@@ -261,8 +262,9 @@ export default function ItemPage({ params }) {
           <AdUnit name="pageBottom" />
         </div>
       )}
-      {/* スマホの購入固定バー（RakutenLinks）にページ末尾が隠れないための余白 */}
-      <div className="h-16 md:hidden" aria-hidden="true" />
+      {/* スマホの購入固定バー（RakutenLinks）にページ末尾が隠れないための余白。
+          バーは iPhone の下端の余白（safe-area）のぶん高くなるので、それも足す（2026-12-18） */}
+      <div className="md:hidden" style={{ height: "calc(4.5rem + env(safe-area-inset-bottom))" }} aria-hidden="true" />
     </>
   );
 }

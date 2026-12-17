@@ -7,6 +7,8 @@ import ProductName from "./ProductName";
 import ShareButtons from "./ShareButtons";
 import ExpandableText from "./ExpandableText";
 import Icon from "./Icon";
+import ReleaseBadge from "./ReleaseBadge";
+import { releaseLabel, releaseBadge } from "../lib/release";
 
 // rakuten-links.json はコンプセットバッジ表示にのみ使うため遅延読み込みする
 // （初回レシート表示時に非同期チャンクとして取得。初期バンドルには含めない）
@@ -427,7 +429,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 対象年齢は出さない（ガチャはほぼ全部15才以上で、選ぶ材料にならない）。項目は2〜3個なので1行に並べる */}
             {(() => {
               const facts = [
-                { l: "発売", v: product.releaseWeek || "未定", sub: preorderOpen ? `予約は${preorderDeadlineLabel(product)}まで` : null },
+                { l: "発売", v: releaseLabel(product), badge: releaseBadge(product), sub: preorderOpen ? `予約は${preorderDeadlineLabel(product)}まで` : null },
                 { l: "価格", v: [product.price ? `¥${product.price}` : null, product.types ? `全${product.types}種` : null].filter(Boolean).join(" / ") || "—" },
                 ...(product.size ? [{ l: "サイズ", v: product.size }] : []),
               ];
@@ -436,7 +438,10 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                   {facts.map((r) => (
                     <div key={r.l} className="py-1.5">
                       <dt className="font-sans text-[10px] md:text-[11px]" style={{ color: "#A39382" }}>{r.l}</dt>
-                      <dd className="m-0 font-sans text-sm font-bold text-brand-text leading-snug">{r.v}</dd>
+                      <dd className="m-0 font-sans text-sm font-bold text-brand-text leading-snug">
+                        {r.v}
+                        {r.badge && <ReleaseBadge label={r.badge} className="ml-1.5 align-[2px]" />}
+                      </dd>
                       {r.sub && <dd className="m-0 font-sans text-[11px] font-bold" style={{ color: "#B45309" }}>{r.sub}</dd>}
                     </div>
                   ))}
@@ -487,6 +492,18 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
               </div>
             )}
 
+            {/* 商品ページでは「店舗を探す」をボタンにする（2026-12-18）。
+                小リンク行の12pxの文字で、すぐ下の通販欄（PR）より目立たず見落とされていた。
+                ガチャは店頭で回すものなので、通販より先にこちらを出す */}
+            {isPage && shopUrl && (
+              <a href={shopUrl} target="_blank" rel="noopener noreferrer"
+                title={product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") ? "ページ内「この商品の取扱店舗」から検索" : undefined}
+                className="flex items-center justify-center gap-1.5 mt-3 py-2.5 rounded-lg font-sans text-[13px] font-bold no-underline"
+                style={{ border: "1.5px solid #4F7F61", color: "#4F7F61", background: "#FFFFFF" }}>
+                <Icon name="store" />置いているお店を探す
+              </a>
+            )}
+
             {/* お気に入り・店舗・共有・公式サイト（最下部の小リンク1行）。店舗検索も独立ボタンをやめてここへ。
                 閉じるは商品名の横の✕と背景タップで足りるのでここには置かない */}
             <div className="flex items-center justify-center flex-wrap gap-x-5 gap-y-1 mt-3">
@@ -499,7 +516,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                   <Icon name="star" filled={isFavorite} className="mr-1" />{isFavorite ? "お気に入り済み" : "お気に入り"}
                 </button>
               )}
-              {shopUrl && (
+              {!isPage && shopUrl && (
                 <a href={shopUrl} target="_blank" rel="noopener noreferrer"
                   title={product.sourceUrl && product.sourceUrl.includes("takaratomy-arts.co.jp") ? "ページ内「この商品の取扱店舗」から検索" : undefined}
                   className="no-underline font-sans text-xs" style={{ color: "#4F7F61" }}>

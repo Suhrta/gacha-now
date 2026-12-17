@@ -17,12 +17,14 @@
 //   下: 今月発売の週別・歴代などへの導線（小さいボタン列）・とは？・近いシリーズ・解説
 // 導線は消していない（ページ内のリンクとして残る）ので、歴代・発売予定ページへの内部リンクは変わらない。
 // ジャンルはブランドを6つに束ねたもの（lib/genre.js に、ブランドで絞らない理由）。
-// 状態の判定と並びはトップと同じもの（lib/product-status.js）。
+// 並びはトップと同じもの（lib/product-status.js）。状態タブの判定は 2026-12-18 から
+// 下の matchesStatus（発売予定ページ・下の「発売予定 N件」と同じ isReleased）に揃えた。
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
 import GachaMachine from "./GachaMachine";
 import ProductCard from "./ProductCard";
+import ReleaseBadge from "./ReleaseBadge";
 import ProductThumb from "./ProductThumb";
 import { rankByClicks } from "../lib/popularity";
 import ReceiptPaper from "./ReceiptPaper";
@@ -33,8 +35,10 @@ import AdUnit, { useInFeedGrid } from "./AdUnit";
 import { HubLead, HubDetails } from "./HubInfo";
 import products from "../data/products.json";
 import { browsableSeries, getSeriesBySlug, filterProductsBySeries, filterKinProducts } from "../data/series";
-import { getStatus, sortByNewest, sortByPopular } from "../lib/product-status";
+import { sortByNewest, sortByPopular } from "../lib/product-status";
 import { genreOf, genreCounts } from "../lib/genre";
+import { isReleased, getReleaseYearMonth, releaseLabel, releaseBadge } from "../lib/release";
+import { stripLeadingNote } from "../lib/hub-info";
 import Icon from "./Icon";
 
 // 近いシリーズ欄の計測。トップの hub_click と同じイベント名で、placement で区別する。
@@ -62,6 +66,39 @@ const STATUS_TABS = [
 
 const ALL_GENRES = "すべて";
 
+// 状態タブの判定（browse のみ）。
+// 以前はトップと同じ getStatus（月で3つに分ける）を使っていて、「発売予定」タブ（来月以降）と
+// 一覧下の「発売予定 N件」・/series/[slug]/upcoming（まだ売り場に無いもの＝今月の発売前も含む）で
+// 件数が食い違っていた。ここでは「発売予定」「発売中」を isReleased で二分し、
+// 「今月の新作」は今月発売のもの（発売前・発売済みの両方）とする。今月分は2つのタブに重なる。
+function thisMonthYm() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}`;
+}
+function matchesStatus(p, key) {
+  if (key === "upcoming") return !isReleased(p);
+  if (key === "available") return isReleased(p);
+  if (key === "new") return getReleaseYearMonth(p) === thisMonthYm();
+  return true;
+}
+
+// 新着順のときに一覧を区切る発売時期。sortByNewest の並び（今月 → 来月以降 → 未定 → 発売済み）で
+// 同じ時期が連続するので、前のカードとキーが変わったところに見出しを入れる。
+function releaseGroupOf(p) {
+  const rw = p.releaseWeek || "未定";
+  if (rw === "発売中") return { key: "available", label: "発売中" };
+  const ym = getReleaseYearMonth(p);
+  if (!ym) return { key: "undated", label: "発売時期 未定" };
+  return { key: `${ym}|${rw}`, label: releaseLabel(p), badge: releaseBadge(p) };
+}
+
+// カードに出す名前。シリーズ名（めじるしアクセサリー）はページの文脈で分かるので「めじるし」に縮め、
+// 頭の【限定再販】などの但し書きも落とす。2行に収まらず「アニマルver.3」のような
+// 見分けるための部分が切れていた（2026-12-18）。全文は商品ページと画像の alt にある。
+function cardName(name) {
+  return stripLeadingNote(name).replace(/めじるしアクセサリー/g, "めじるし").replace(/\s{2,}/g, " ").trim();
+}
+
 // 歴代・発売予定・今月・飾り方への導線。browse では一覧の下に小さく並べる。
 function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLineup, compact }) {
   const links = [];
@@ -71,7 +108,7 @@ function SeriesLinks({ slug, series, name, historyTotal, upcomingTotal, monthLin
   }
   // 「発売予定」「販売予定」意図のクエリは約2,000表示ある（lib/series-upcoming.js）。
   if (series && series.upcoming && upcomingTotal) {
-    links.push({ href: `/series/${slug}/upcoming`, label: `これから出る${name}を見る（発売予定${upcomingTotal}件）`, short: `発売予定 ${upcomingTotal}件` });
+    links.push({ href: `/series/${slug}/upcoming`, label: `これから出る${name}を見る（発売予定${upcomingTotal}件）`, short: `発売予定 ${upcomingTotal}件を時期別に` });
   }
   // 「11月 めじるしアクセサリー」など月別クエリの答え（lib/series-month.js）。
   if (monthLineup) {
@@ -226,14 +263,14 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
 
   const statusCounts = useMemo(() => {
     const c = { all: items.length, new: 0, upcoming: 0, available: 0 };
-    if (browse) items.forEach((p) => { c[getStatus(p)] += 1; });
+    if (browse) items.forEach((p) => { ["new", "upcoming", "available"].forEach((k) => { if (matchesStatus(p, k)) c[k] += 1; }); });
     return c;
   }, [browse, items.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const visibleStatusTabs = STATUS_TABS.filter((t) => t.key === "all" || statusCounts[t.key] > 0);
 
   let shown = items;
   if (browse) {
-    if (statusTab !== "all") shown = shown.filter((p) => getStatus(p) === statusTab);
+    if (statusTab !== "all") shown = shown.filter((p) => matchesStatus(p, statusTab));
     const gk = genreKeyOfLabel(genre);
     if (gk) shown = shown.filter((p) => genreOf(p) === gk);
     const q = query.trim().toLowerCase();
@@ -241,8 +278,16 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
     shown = sort === "popular" ? sortByPopular(shown) : sortByNewest(shown);
   }
 
+  const filtering = statusTab !== "all" || genre !== ALL_GENRES || !!query.trim();
   // 人気TOP10は「何も絞っていない一覧」でだけ出す（絞り込み中に別の商品が割り込むと邪魔）
-  const showRanking = browse && rankTop.length >= 5 && statusTab === "all" && genre === ALL_GENRES && !query.trim();
+  const showRanking = browse && rankTop.length >= 5 && !filtering;
+  // 他メーカー欄も絞り込みには連動しないので、絞り込み中は出さない（結果が46件増えたように見えていた）
+  const showKin = kinItems.length > 0 && !filtering;
+
+  // 発売時期の見出し（新着順のときだけ。人気順では時期が入り混じるので付けない）
+  const groups = browse && sort === "new" ? shown.map(releaseGroupOf) : null;
+  const groupCounts = {};
+  if (groups) groups.forEach((g) => { groupCounts[g.key] = (groupCounts[g.key] || 0) + 1; });
 
   const resetFilters = () => {
     setStatusTab("all");
@@ -384,8 +429,15 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
                   </div>
                 </section>
               )}
+              {groups && (i === 0 || groups[i].key !== groups[i - 1].key) && (
+                <h2 className="col-span-full flex items-center gap-2 m-0 mt-2 first:mt-0 px-1 pb-1 text-sm font-bold text-brand-text border-b border-cream-border">
+                  {groups[i].label}
+                  {groups[i].badge && <ReleaseBadge label={groups[i].badge} />}
+                  <span className="text-[11px] font-normal text-brand-sub">{groupCounts[groups[i].key]}件</span>
+                </h2>
+              )}
               {browse
-                ? <ProductCard product={p} index={i} href={`/item/${p.id}`} onNavigate={saveBrowseState} />
+                ? <ProductCard product={p} index={i} href={`/item/${p.id}`} onNavigate={saveBrowseState} displayName={cardName(p.name)} />
                 : <GachaMachine product={p} index={i} onClick={setSelected} />}
             </Fragment>
           ))}
@@ -413,7 +465,7 @@ export default function SeriesDetail({ historyTotal = null, upcomingTotal = null
         {shown.length > 0 && shown.length <= firstBandAt && <AdUnit name="inFeed" />}
 
         {/* 他メーカーの同じ種類のチャーム（data/series.js の kin に理由） */}
-        {kinItems.length > 0 && (
+        {showKin && (
           <section id="kin" className="relative z-[1] mt-8 scroll-mt-4">
             <h2 className="text-sm font-bold text-brand-text mb-1 px-1">
               {series.kin.title}（{kinItems.length}件）

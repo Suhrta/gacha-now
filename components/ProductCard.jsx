@@ -22,6 +22,9 @@ import { thumbSources, bandaiSrcSet } from "../lib/images";
 import { isPopular } from "../lib/popularity";
 import { genreOf, genreShortLabel } from "../lib/genre";
 import Icon from "./Icon";
+import { releaseLabel, releaseBadge } from "../lib/release";
+import ReleaseBadge from "./ReleaseBadge";
+
 
 // 画像に重ねるタグ。ブランドが分かればIP名、分からなければジャンル
 function tagOf(product) {
@@ -44,7 +47,8 @@ function priceText(product) {
 // 商品ページが孤立していた・ユーザーもポップアップより商品ページを好んだ）。
 // prefetch はしない: 一覧には140件以上並ぶので、画面に入るたびに先読みすると Vercel のリクエスト数が跳ねる
 // （[[vercel-edge-requests-limit]]）。
-export default function ProductCard({ product, index, onClick, href, onNavigate, isFavorite = false }) {
+// displayName: カードに出す名前（シリーズページでシリーズ名を縮めたもの）。無ければ商品名そのまま。
+export default function ProductCard({ product, index, onClick, href, onNavigate, isFavorite = false, displayName }) {
   const hot = isPopular(product);
   const [imgStep, setImgStep] = useState(0);
   // 別商品が同じ枠に再利用されたら壊れ判定を持ち越さない
@@ -54,7 +58,7 @@ export default function ProductCard({ product, index, onClick, href, onNavigate,
   const color = product.color || "#E8756D";
 
   const rows = [
-    { k: "発売", v: product.releaseWeek || "未定" },
+    { k: "発売", v: releaseLabel(product) },
     { k: "価格", v: priceText(product) },
   ];
 
@@ -137,6 +141,9 @@ export default function ProductCard({ product, index, onClick, href, onNavigate,
             HOT
           </span>
         )}
+        {releaseBadge(product) && (
+          <ReleaseBadge label={releaseBadge(product)} className="absolute bottom-1.5 left-1.5" />
+        )}
         {isFavorite && (
           <span className="absolute bottom-1.5 right-1.5 text-sm" style={{ filter: "drop-shadow(0 1px 2px rgba(0,0,0,0.25))" }}>
             <Icon name="star" filled style={{ color: "#F5A623" }} />
@@ -148,7 +155,7 @@ export default function ProductCard({ product, index, onClick, href, onNavigate,
       <div className="px-2.5 pt-2">
         <div className="font-sans text-[13px] font-bold text-brand-text leading-snug line-clamp-2" style={{ minHeight: "2.75em" }}>
           {/* ProductName（区切りごとの inline-block）は中で折り返した行が line-clamp に数えられず3行以上はみ出すので、素の文字列で出す */}
-          {product.name}
+          {displayName || product.name}
         </div>
       </div>
 
