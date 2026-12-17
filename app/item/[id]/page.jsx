@@ -200,7 +200,7 @@ export default function ItemPage({ params }) {
                     {shortName(p.name)}
                   </div>
                   <div className="text-[11px] text-brand-sub mt-1">
-                    {p.releaseWeek || "発売日未定"} ・ ¥{p.price}{p.types ? ` / 全${p.types}種` : ""}
+                    {p.releaseWeek ? releaseLabel(p) : "発売日未定"} ・ ¥{p.price}{p.types ? ` / 全${p.types}種` : ""}
                   </div>
                 </div>
               </Link>

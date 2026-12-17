@@ -151,9 +151,12 @@ export default function ProductCard({ product, index, onClick, href, onNavigate,
         )}
       </div>
 
-      {/* 商品名（2行で揃えて、カードの高さを一定にする） */}
+      {/* 商品名（3行で揃えて、カードの高さを一定にする）。
+          2026-12-18: 13pxの2行だと、スマホ幅（カード幅163px）でめじるし161件中41件が切れ、
+          「アニマルver.2」のような見分けるための部分が消えていた。12pxの3行なら0件（実測）。
+          カードは1枚あたり約14px高くなる */}
       <div className="px-2.5 pt-2">
-        <div className="font-sans text-[13px] font-bold text-brand-text leading-snug line-clamp-2" style={{ minHeight: "2.75em" }}>
+        <div className="font-sans text-[12px] font-bold text-brand-text leading-snug line-clamp-3" style={{ minHeight: "4.125em" }}>
           {/* ProductName（区切りごとの inline-block）は中で折り返した行が line-clamp に数えられず3行以上はみ出すので、素の文字列で出す */}
           {displayName || product.name}
         </div>
