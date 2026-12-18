@@ -1,5 +1,736 @@
 [
   {
+    "id": "gacha-20a522f0",
+    "name": "ちいかわ マカロンミラーチャーム",
+    "brand": "ちいかわ",
+    "brandSlug": "chiikawa",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "12月 第4週",
+    "color": "#4FC3F7",
+    "hot": true,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262124_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770055139000",
+    "source": "バンダイ公式",
+    "collectedAt": "2026-12-18T09:10:21.199Z",
+    "officialDescription": "ちいかわたちがマカロン風のミラーチャームに。本物のマカロンみたいな質感がポイントです。※本商品は、初回発売後、複数回の出荷を予定しております。",
+    "ageRating": "15才以上",
+    "description": "人気キャラクター「ちいかわ」をモチーフにしたカプセルトイ「ちいかわ マカロンミラーチャーム」です。バンダイより展開され、価格は1回400円、全4種のラインナップとなっています。発売は12月第4週を予定しています。"
+  },
+  {
+    "id": "fig-vol2-04ec7091",
+    "name": "肩ズンFig. 劇場版『チェンソーマン レゼ篇』Vol.2",
+    "brand": "チェンソーマン",
+    "brandSlug": "chainsawman",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "12月 21日週",
+    "color": "#B71C1C",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906947_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906947_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906947",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2026-12-18T09:10:21.199Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が特徴の「肩ズンFig.」シリーズに、劇場版『チェンソーマン レゼ篇』の第2弾が登場。ころんとした手のひらサイズで、キャラクターの個性に合わせたポーズにも注目です。本体サイズは約4.6cm。ラインナップは　デンジ　レゼ　早川アキ　天使の悪魔　ポチタ　の全5種。",
+    "size": "約4.6cm",
+    "description": "人気ダークファンタジー「チェンソーマン」より、キャラクターが肩に寄りかかる姿を立体化した肩ズンFig.シリーズに、劇場版『レゼ篇』を題材にしたVol.2が登場します。全5種のラインナップで、1回400円で楽しめるカプセルトイとしてタカラトミーアーツより12月21日週に発売予定です。",
+    "thumb": "https://gachaimg.com/thumb/fig-vol2-04ec7091.webp"
+  },
+  {
+    "id": "gacha-1f268310",
+    "name": "マジカルステッキねこじゃらし４",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://kitan.jp/wp-content/uploads/2026/09/nekostick4_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/09/nekostick4_DP.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://kitan.jp/products/nekostick4/",
+    "source": "キタンクラブ公式",
+    "collectedAt": "2026-12-18T09:10:21.200Z",
+    "officialDescription": "猫と楽しく遊べる「マジカルステッキねこじゃらし」に、第4弾が登場します！猫好き社員が、猫と暮らす目線からこだわって考案した本シリーズ。今回も、猫が音や視覚で楽しめる素材をふんだんに使用し、思う存分遊べる仕様に仕上げました。 狩猟本能をくすぐる天然の羽をはじめ、振るとカシャカシャ音が鳴り、キラキラと光るオーロラフィルム、猫ちゃんの視線を引きつけるサテンリボンなど、気まぐれな猫ちゃんの興味を引く要素をたっぷり詰め込んでいます。 さらに、ステッキ部分にはハート型のジュエルや金メッキの王冠、リボンなど、見ているだけでも楽しくなるかわいいモチーフを散りばめました。 組み立て式で、ステッキ部分は全長約１６cm、ねこじゃらし部分は約２０cmと大ボリューム。しっかり遊べるサイズ感も魅力です。 そして、猫ちゃんとたっぷり遊んだあとは、付属の埋め込みパーツをはめ込むことで、ねこじゃらしから魔法のステッキに変身！ねこじゃらしとして遊ぶだけでなく、玩具や観賞用としてもお楽しみいただけます。 見ているだけでも気分が明るくなる全4色をラインナップ。4色並べて飾れば、メルヘンな雰囲気も楽しめます。 猫好きの方はもちろん、魔法少女アイテムが好きな方にもおすすめの、かわいさと遊び心を詰め込んだアイテムです。 ラインナップは「 レモンアクア 、ピンクブルー 、モモミント 、オレンジパープル 」の全4種。",
+    "lineup": [
+      "レモンアクア",
+      "ピンクブルー",
+      "モモミント",
+      "オレンジパープル"
+    ],
+    "thumb": "https://gachaimg.com/thumb/gacha-1f268310.webp"
+  },
+  {
+    "id": "aip-vol6-219d1b8c",
+    "name": "AIP ムーミン Vol.6",
+    "brand": "ムーミン",
+    "brandSlug": "moomin",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "発売中",
+    "color": "#b899e5",
+    "hot": false,
+    "img": "https://kitan.jp/wp-content/uploads/2026/06/AIP_Moomin6_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/06/AIP_Moomin6_DP.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://kitan.jp/products/aip_moomin6/",
+    "source": "キタンクラブ公式",
+    "collectedAt": "2026-12-18T09:10:21.200Z",
+    "officialDescription": "キタンクラブが展開する「ART IN THE POCKET ムーミン」シリーズに、第 6 弾が登場します︕ “ポケットに入るアート”をテーマに展開する本シリーズ、今回もムーミン谷の仲間たちを高品質なフィギュアでお届けします。 なかでも注目なのは今回初立体化となる「じゃこうねずみ」です。小説「ムーミン谷の彗星」の挿絵で使用されている印象的な姿を元に制作しました。手に持ったケーキやスプーン、毛並みなど細かい部分までしっかりと作り込みつつ、水部分にはクリアパーツを使用するなど小さいながらも非常に見どころの多いフィギュアになっています。 他にも帽子の装飾まで細かく再現した人気キャラクターの「スナフキン」、全身の毛を丁寧に制作した「スティンキー」、さらに「フィリフヨンカ」は、Vol.5の「フィリフヨンカのこどもたち」と親子で並べることでムーミン谷の世界観がさらに広がります。 広く知られるメインキャラクターから立体化の機会が少ないキャラクターまで、シリーズを通して収集していただくことであなたのお部屋にも小さなムーミン谷が広がります。 ラインナップは「 スナフキン 、フィリフヨンカ 、スティンキー 、じゃこうねずみ 」の全4種。",
+    "lineup": [
+      "スナフキン",
+      "フィリフヨンカ",
+      "スティンキー",
+      "じゃこうねずみ"
+    ],
+    "description": "世界中で親しまれるムーミンをモチーフにしたカプセルトイ「AIP ムーミン Vol.6」がキタンクラブより発売中です。1回500円で、全4種がラインナップされています。ガチャガチャ専門店や量販店の筐体で手に入れることができます。",
+    "thumb": "https://gachaimg.com/thumb/aip-vol6-219d1b8c.webp"
+  },
+  {
+    "id": "-ver-2654ebf1",
+    "name": "魔法少女まどか☆マギカ　ソウルジェムマルチケース 穢れver.",
+    "brand": "まどか☆マギカ",
+    "brandSlug": "madoka",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "5月 上旬",
+    "color": "#e5da99",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15103721/madomagi_soulgem_kegare_POP.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/15103721/madomagi_soulgem_kegare_POP.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10341/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "officialDescription": "魔法少女まどか☆マギカより、ソウルジェムマルチケース 穢れver.が登場！",
+    "description": "ブシロードクリエイティブから、人気アニメ「まどか☆マギカ」を題材にしたカプセルトイ「ソウルジェムマルチケース 穢れver.」が登場します。1回500円で全5種のラインナップとなっており、5月上旬の発売が予定されています。",
+    "thumb": "https://gachaimg.com/thumb/-ver-2654ebf1.webp"
+  },
+  {
+    "id": "gacha-3db1eaa5",
+    "name": "機動戦士ガンダム まちぼうけ ガンダムキャラの場合１",
+    "brand": "ガンダム",
+    "brandSlug": "gundam",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "4月 下旬",
+    "color": "#78909C",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131260/gundam_machiboke_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131260/gundam_machiboke_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131260/gundam_machiboke_page900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131260000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約3.5cm",
+    "lineup": [
+      "アムロ・レイ",
+      "セイラ・マス",
+      "シャア・アズナブル",
+      "ランバ・ラル"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131260.html",
+    "preorderDeadline": "2027-01-03",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "多くのファンに親しまれるガンダムシリーズから、「機動戦士ガンダム まちぼうけ ガンダムキャラの場合１」がカプセルトイとして登場します。全4種がラインナップされ、価格は1回400円です。バンダイより予約が開始されており、発売は4月下旬を予定しています。"
+  },
+  {
+    "id": "gacha-0bda1ff5",
+    "name": "ドズル社 ぎゅーこっと",
+    "brand": "ドズル社",
+    "brandSlug": "dozle",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#9e99e5",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770026641/dozle_gyucot_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770026641/dozle_gyucot_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770026641/dozle_gyucot_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770026641000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約4cm",
+    "lineup": [
+      "ドズル＆ビッグボス",
+      "ぼんじゅうる＆グラサンバード",
+      "おんりー＆いなりー",
+      "おらふくん＆雪だるまくん",
+      "おおはらMEN＆MENフクロウ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770026641.html",
+    "preorderDeadline": "2026-10-25",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "人気グループ「ドズル社」をモチーフにしたカプセルトイ「ぎゅーこっと」がバンダイより登場します。1回500円で全5種がラインナップされており、2025年1月下旬の発売が予定されています。ガチャガチャ専門店や各種取扱店での展開が予定されており、予約を通じて入手できる商品です。"
+  },
+  {
+    "id": "gacha-64f46ad8",
+    "name": "牧場物語 歴代ウシさん めじるしアクセサリー",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 6,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770094787/bokumono_ushi_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770094787/bokumono_ushi_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770094787/bokumono_ushi_mejirushi_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770094787000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約3cm",
+    "lineup": [
+      "ウシさん（1996）",
+      "ウシさん（1999）",
+      "ウシさん（2008）",
+      "ウシさん（2012）",
+      "ウシさん（2023）",
+      "ウシさん（2025）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770094787.html",
+    "preorderDeadline": "2026-10-04",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+  },
+  {
+    "id": "gacha-09ed0c56",
+    "name": "転生したらスライムだった件 めじるしアクセサリー",
+    "brand": "転スラ",
+    "brandSlug": "tensura",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "2月 下旬",
+    "color": "#4FC3F7",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095432/tensura_mejirushi_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095432/tensura_mejirushi_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095432/tensura_mejirushi_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095432000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約3cm",
+    "lineup": [
+      "リムル",
+      "リムル（スライム）",
+      "シズ",
+      "ヴェルドラ",
+      "ランガ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095432.html",
+    "preorderDeadline": "2026-09-30",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "人気アニメ「転生したらスライムだった件」のキャラクターをモチーフにした、バッグの持ち手などに付けられるラバー製のめじるしアクセサリーがカプセルトイに登場します。価格は1回400円で、全5種のラインナップです。発売は2月下旬を予定しており、バンダイより展開されます。"
+  },
+  {
+    "id": "gacha-705581cc",
+    "name": "忍たま乱太郎 ふわふわぬいバッジ",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 11,
+    "releaseWeek": "2月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095548/nintama_fuwanui_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095548/nintama_fuwanui_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095548/nintama_fuwanui_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095548000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約5cm",
+    "lineup": [
+      "猪名寺乱太郎",
+      "摂津のきり丸",
+      "福富しんべヱ",
+      "潮江文次郎",
+      "立花仙蔵",
+      "中在家長次",
+      "七松小平太",
+      "善法寺伊作",
+      "食満留三郎",
+      "土井半助",
+      "山田利吉"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095548.html",
+    "preorderDeadline": "2026-10-20",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+  },
+  {
+    "id": "gacha-32f34088",
+    "name": "ハイキュー!! おてのりーず！",
+    "brand": "ハイキュー",
+    "brandSlug": "haikyu",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#d5e599",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069389/haikyu_otenorizu_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069389/haikyu_otenorizu_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069389/haikyu_otenorizu_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770069389000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約4cm",
+    "lineup": [
+      "日向 翔陽",
+      "影山 飛雄",
+      "孤爪 研磨",
+      "宮 侑",
+      "星海 光来"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770069389.html",
+    "preorderDeadline": "2026-09-27",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "人気バレーボール漫画「ハイキュー!!」のキャラクターをモチーフにしたカプセルトイ「おてのりーず！」がバンダイより登場します。1回400円で、全5種のラインナップとなっています。発売時期は1月下旬を予定しています。"
+  },
+  {
+    "id": "gacha-6da38ac6",
+    "name": "ハズビン・ホテルへようこそ カプセルラバーマスコット2",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 12,
+    "releaseWeek": "発売中",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076714/hazbin_crm2_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076714/hazbin_crm2_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770076714/hazbin_crm2_page_2_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770076714000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約6cm",
+    "lineup": [
+      "ヴォックス",
+      "ヴァレンティノ",
+      "ヴェルベット",
+      "ロージー",
+      "バクスター",
+      "アダム",
+      "リュート",
+      "セラ",
+      "エミリー",
+      "ヴォックス＆アラスター",
+      "ヴァレンティノ＆ヴォックス",
+      "エンジェル＆ハスク"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770076714.html",
+    "preorderDeadline": "2026-09-28",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+  },
+  {
+    "id": "-30-2-42b1a3c7",
+    "name": "『テイルズ オブ』シリーズ30周年 ミニチュアパッケージチャーム2",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 7,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131352/tales_mpc2_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131352/tales_mpc2_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770131352/tales_mpc2_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770131352000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "PS：約32mm",
+    "lineup": [
+      "テイルズ オブ エターニア",
+      "テイルズ オブ デスティニー2",
+      "テイルズ オブ リバース",
+      "テイルズ オブ レジェンディア",
+      "テイルズ オブ グレイセス エフ",
+      "テイルズ オブ エクシリア2",
+      "テイルズ オブ ゼスティリア"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131352.html",
+    "preorderDeadline": "2026-10-25",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+  },
+  {
+    "id": "gacha-01c735ac",
+    "name": "ケロロ軍曹☆ フェイスぬいぐるみ",
+    "brand": "ケロロ軍曹",
+    "brandSlug": "keroro",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5999f",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095272/keroro_facenui_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095272/keroro_facenui_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095272/keroro_facenui_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095272000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約8cm",
+    "lineup": [
+      "①ケロロ軍曹",
+      "②タママ二等兵",
+      "③ギロロ伍長",
+      "④クルル曹長",
+      "⑤ドロロ兵長"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095272.html",
+    "preorderDeadline": "2026-09-24",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "長年親しまれているコミカルなSFギャグ作品「ケロロ軍曹」を題材にしたカプセルトイが登場します。商品名は「ケロロ軍曹☆ フェイスぬいぐるみ」で、全5種のラインナップです。価格は1回500円で、バンダイ予約による展開となっており、発売時期は1月下旬を予定しています。"
+  },
+  {
+    "id": "gacha-634036cc",
+    "name": "ウルトラマン ブルマァクソフビ風 ミニチュアフィギュア",
+    "brand": "ウルトラマン",
+    "brandSlug": "ultraman",
+    "price": 800,
+    "types": 6,
+    "releaseWeek": "1月 下旬",
+    "color": "#E57373",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770027778/ultraman_bullmark_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770027778/ultraman_bullmark_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770027778/ultraman_bullmark_page2.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770027778000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約8.7cm",
+    "lineup": [
+      "ウルトラマン（シルバー）",
+      "ウルトラマン（ゴールド）",
+      "バルタン星人（オレンジ）",
+      "バルタン星人（グリーン）",
+      "ゼットン（ブルー）",
+      "ゼットン（ピンク）"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770027778.html",
+    "preorderDeadline": "2026-10-19",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "特撮ヒーロー「ウルトラマン」をモチーフにしたカプセルトイで、往年のブルマァクソフビを思わせる風合いに仕上げたミニチュアフィギュアです。全6種がラインナップされ、1回800円で楽しめます。バンダイより1月下旬の発売が予定されています。"
+  },
+  {
+    "id": "-q-posket-3-18b48551",
+    "name": "プリキュアオールスターズ Q posket ミニチュアコレクション3",
+    "brand": "プリキュア",
+    "brandSlug": "precure",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "1月 下旬",
+    "color": "#F48FB1",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770081701/precureall_qpos3_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770081701/precureall_qpos3_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770081701/precureall_qpos3_page_2_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770081701000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "パッケージ：約5cm",
+    "lineup": [
+      "キュアピーチ",
+      "キュアベリー",
+      "キュアパイン",
+      "キュアパッション"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770081701.html",
+    "preorderDeadline": "2026-09-29",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "バンダイのQ posketをミニチュア化したラインから、プリキュアオールスターズをテーマにしたカプセルトイが登場します。「プリキュアオールスターズ Q posketミニチュアコレクション3」は全4種で、1回500円のガチャガチャとして展開されます。発売時期は1月下旬が予定されています。"
+  },
+  {
+    "id": "gacha-6f4e2fdb",
+    "name": "黒子のバスケ ねむらせ隊2",
+    "brand": "黒子のバスケ",
+    "brandSlug": "kuroko",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "2月 下旬",
+    "color": "#99e5cc",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_main2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_page2_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095005000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約5cm",
+    "lineup": [
+      "赤司征十郎（エンペラーアイver.）",
+      "黒子テツヤ（テツヤ2号ver.）",
+      "青峰大輝",
+      "紫原敦",
+      "赤司征十郎"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095005.html",
+    "preorderDeadline": "2026-09-23",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "バスケットボール漫画として人気の「黒子のバスケ」を題材にしたカプセルトイ「黒子のバスケ ねむらせ隊2」がバンダイより登場します。全5種のラインナップで、1回400円で楽しめます。発売は2月下旬を予定しており、店頭のガチャガチャコーナーでの展開が待たれる商品です。"
+  },
+  {
+    "id": "-13--3b1676cf",
+    "name": "いきもの大図鑑 くわがた13 樹皮台座（小）セット",
+    "brand": "いきもの大図鑑",
+    "brandSlug": "ikimono",
+    "price": 650,
+    "types": 7,
+    "releaseWeek": "発売中",
+    "color": "#AED581",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main1.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main1.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_page_900.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main3.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main4.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main5.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095647/ikimono_kuwagata13_main6.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095647000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "本体：約80ｰ120mm",
+    "lineup": [
+      "アカヘリエンマゴミムシ（グリーン個体）",
+      "アルキデスヒラタクワガタ（長歯）",
+      "アルキデスヒラタクワガタ（短歯）",
+      "ヤエヤママルバネクワガタ",
+      "パプアキンイロクワガタ（グリーン）",
+      "パプアキンイロクワガタ（パープル）",
+      "アカヘリエンマゴミムシ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095647.html",
+    "preorderDeadline": "2026-10-20",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "生きものの生態をリアルに再現する人気シリーズ「いきもの大図鑑」から、カプセルトイ「くわがた13 樹皮台座（小）セット」が登場しています。全7種がラインナップされ、価格は1回650円です。現在販売中で、店頭のガチャガチャ機から購入できます。"
+  },
+  {
+    "id": "gacha-1ae28435",
+    "name": "サンリオキャラクターズ おひなさまフィギュア",
+    "brand": "サンリオ",
+    "brandSlug": "sanrio",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#F06292",
+    "hot": true,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770070750/sanrio_ohina_main_1200.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770070750/sanrio_ohina_main_1200.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770070750/sanrio_ohina_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770070750000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "本体：約3.1～4.2cm",
+    "lineup": [
+      "ディアダニエル",
+      "ハローキティ",
+      "マイメロディ",
+      "マイスウィートピアノ",
+      "クロミ"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770070750.html",
+    "preorderDeadline": "2026-09-24",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "世界中で親しまれるサンリオのキャラクターたちが、おひなさまの姿になったフィギュアがカプセルトイに登場します。全5種のラインナップで、1回の価格は400円です。バンダイより1月下旬に発売が予定されています。"
+  },
+  {
+    "id": "gacha-196c314e",
+    "name": "はしもとみおのウルトラ怪獣彫ってみた。04",
+    "brand": "ウルトラマン",
+    "brandSlug": "ultraman",
+    "price": 800,
+    "types": 4,
+    "releaseWeek": "1月 下旬",
+    "color": "#E57373",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main1_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main1_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_page_900.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main3.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main4.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main5.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770122886/hashimio_ultra04_main6.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770122886000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "全長：約86mmｰ93mm",
+    "lineup": [
+      "ガボラ",
+      "ぺスター",
+      "ジャミラ",
+      "ミクラス"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122886.html",
+    "preorderDeadline": "2026-10-28",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "特撮作品「ウルトラマン」に登場する怪獣をモチーフにしたカプセルトイ「はしもとみおのウルトラ怪獣彫ってみた。04」です。1回800円で全4種がラインナップされ、2025年1月下旬の発売をバンダイが予定しています。"
+  },
+  {
+    "id": "neighborhood-x-medicom-toy-min-1d10a2b2",
+    "name": "NEIGHBORHOOD x MEDICOM TOY MINIATURE COLLECTION",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130270/NBH_medicom_toy_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130270/NBH_medicom_toy_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770130270/NBH_medicom_toy_page.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770130270000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約5cm～6.5cm",
+    "lineup": [
+      "RED",
+      "WEENY",
+      "SHADOW",
+      "ZOOTH",
+      "WU"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770130270.html",
+    "preorderDeadline": "2026-09-24",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+  },
+  {
+    "id": "gacha-20ac38f4",
+    "name": "モンチッチ モノトーンマスコット",
+    "brand": "モンチッチ",
+    "brandSlug": "monchhichi",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b099",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149463/monchhichi_monotone_main.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149463/monchhichi_monotone_main.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770149463/monchhichi_monotone_page_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770149463000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約2.9cm～3.8cm",
+    "lineup": [
+      "モンチッチくん",
+      "モンチッチちゃん（BLACK×WHITE）",
+      "モンチッチちゃん（WHITE）",
+      "ベビチッチ",
+      "チムたん"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770149463.html",
+    "preorderDeadline": "2026-09-24",
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "長年親しまれているキャラクター、モンチッチをモノトーンカラーでまとめたマスコットがカプセルトイに登場します。バンダイより発売され、価格は1回300円、全5種がラインナップされます。発売時期は1月下旬を予定しています。"
+  },
+  {
+    "id": "gacha-326fba91",
+    "name": "たまごっち ブリスターパッケージコレクション",
+    "brand": "たまごっち",
+    "brandSlug": "tamagotchi",
+    "price": 400,
+    "types": 6,
+    "releaseWeek": "1月 下旬",
+    "color": "#81D4FA",
+    "hot": true,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769928444/tamagotchi_blisterpack_main_1200.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582769928444/tamagotchi_blisterpack_main_1200.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769928444000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-18T09:10:21.201Z",
+    "size": "約5.3cm",
+    "lineup": [
+      "①まめっち",
+      "②めめっち",
+      "③ふらわっち",
+      "④くちぱっち",
+      "⑤まるっち",
+      "⑥いちごっち"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769928444.html",
+    "preorderDeadline": "2026-09-24",
+    "officialDescription": "たまごっちたちがブリスターパッケージ入りのミニチュアになって登場！中身は立体のフィギュア★ボールチェーン付で好きな場所に着けられます♪",
+    "ageRating": "15才以上",
+    "description": "育成シミュレーションとして長く親しまれているたまごっちが、カプセルトイのラインナップに登場します。商品名は「たまごっち ブリスターパッケージコレクション」で、全6種から1回400円で展開されます。発売はバンダイより1月下旬を予定しています。"
+  },
+  {
     "id": "gacha-15ab520c",
     "name": "アニメ「ぼっち・ざ・ろっく！」　ゆめぬい",
     "brand": "ぼっち・ざ・ろっく",
@@ -18,7 +749,7 @@
     "source": "ブシロードクリエイティブ公式",
     "collectedAt": "2026-12-18T00:07:35.423Z",
     "officialDescription": "「ゆめみるまなざし」をコンセプトにしたぬいぐるみシリーズ【ゆめぬい】に、アニメ「ぼっち・ざ・ろっく！」が登場！",
-    "description": "バンド活動を描いた人気アニメ「ぼっち・ざ・ろっく！」のゆめぬいが、カプセルトイとして登場します。価格は1回500円で、全5種がラインナップされています。発売時期は12月下旬を予定しており、ガチャガチャとして展開される予定です。",
+    "description": "バンド活動を描いた人気アニメ「ぼっち・ざ・ろっく！」のゆめぬいが、カプセルトイとして登場します。1回500円で全5種がラインナップされ、ブシロードクリエイティブより12月下旬の発売が予定されています。",
     "thumb": "https://gachaimg.com/thumb/gacha-15ab520c.webp"
   },
   {
@@ -83,7 +814,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770026566.html",
     "preorderDeadline": "2026-10-29",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気ゲーム「ペルソナ5 ザ・ロイヤル」のキャラクターをモチーフにした「まちぼうけ」シリーズ第2弾がカプセルトイに登場します。バンダイより予約受付中で、全5種のラインナップが1回400円で展開されます。発売時期は2月下旬を予定しています。"
+    "description": "バンダイより、人気ゲーム「ペルソナ5 ザ・ロイヤル」のまちぼうけシリーズ第2弾がカプセルトイとして登場します。まちぼうけはキャラクターをモチーフにしたシリーズとして展開されており、今回も全5種のラインナップです。価格は1回400円で、2月下旬の発売が予定されています。"
   },
   {
     "id": "gacha-5da18496",
@@ -146,7 +877,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122558.html",
     "preorderDeadline": "2026-10-26",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気アニメ「ケロロ軍曹」をモチーフにしたカプセルトイが登場します。商品名は「ケロロ軍曹☆ ラバー付ビーズチャーム」で、全5種のラインナップです。価格は1回400円で、バンダイより予約受付中です。発売時期は2月下旬を予定しています。"
+    "description": "長年親しまれているギャグ漫画「ケロロ軍曹」をモチーフにしたカプセルトイが登場します。商品名は「ケロロ軍曹☆ ラバー付ビーズチャーム」で、バンダイ予約による展開です。価格は1回400円で、全5種がラインナップされます。発売時期は2月下旬が予定されています。"
   },
   {
     "id": "gacha-4d3924ab",
@@ -180,7 +911,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4570118184931.html",
     "preorderDeadline": "2026-10-26",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気の「お文具といっしょ」から、おでんをテーマにしたマスコットフィギュアがカプセルトイに登場します。全7種のラインナップで、1回300円で楽しめます。発売は2月下旬を予定しており、バンダイより予約受付が行われています。"
+    "description": "人気の「お文具といっしょ」から、おでんをモチーフにしたマスコットフィギュアがカプセルトイに登場します。全7種のラインナップで、1回の価格は300円です。発売時期は2月下旬が予定されています。"
   },
   {
     "id": "gacha-796f3d96",
@@ -243,7 +974,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095609.html",
     "preorderDeadline": "2026-11-05",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "魔女見習いの少女たちの成長を描いたアニメ「おジャ魔女どれみ」より、ジェリーデコバンドがカプセルトイに登場します。全5種のラインナップで、価格は1回300円です。バンダイより予約受付中で、発売時期は1月下旬を予定しています。"
+    "description": "魔法少女たちの日常を描いた人気アニメ「おジャ魔女どれみ」から、ジェリーデコバンドがカプセルトイに登場します。バンダイより1回300円で、全5種がラインナップされる予定です。発売時期は1月下旬を予定しており、「ガチャなう」では詳細情報が決まり次第お伝えしていきます。"
   },
   {
     "id": "gacha-0aadfd7f",
@@ -568,7 +1299,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770054880.html",
     "preorderDeadline": "2026-10-26",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "少女漫画としても人気の高い「カードキャプターさくら」から、SLEEPマスコットチャームがカプセルトイに登場します。バンダイより1月下旬の発売が予定されており、全4種のラインナップです。価格は1回500円となっています。"
+    "description": "幅広い世代に親しまれてきた「カードキャプターさくら」から、SLEEPマスコットチャームがカプセルトイに登場します。バンダイ予約によるラインナップで、全4種、価格は1回500円です。発売時期は1月下旬を予定しています。"
   },
   {
     "id": "gacha-20347356",
@@ -667,7 +1398,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095067.html",
     "preorderDeadline": "2026-10-26",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気作品のキャラクターをデフォルメした「まちぼうけ」シリーズから、DEATH NOTEをモチーフにしたカプセルトイの第2弾が登場します。全5種のラインナップで、価格は1回500円です。発売はバンダイより2月下旬を予定しています。"
+    "description": "人気コミック「DEATH NOTE」のキャラクターたちが並ぶまちぼうけシリーズの第2弾がカプセルトイに登場します。価格は1回500円で、全5種がラインナップされています。発売はバンダイより2月下旬を予定しています。"
   },
   {
     "id": "gacha-7fc9753e",
@@ -699,7 +1430,7 @@
     "preorderDeadline": "2026-10-25",
     "officialDescription": "たまごっちのフェイス型ぬいぐるみが登場！90mmカプセルに入る、大きめサイズです☆",
     "ageRating": "15才以上",
-    "description": "育成シミュレーションとして長く親しまれているたまごっちをモチーフにしたぬいぐるみが、カプセルトイのラインナップに登場します。1回500円で全5種が展開され、バンダイより3月下旬に発売が予定されています。"
+    "description": "育成シミュレーションとして親しまれてきた「たまごっち」から、フェイスぬいぐるみがカプセルトイに登場します。バンダイ予約による商品で、全5種がラインナップされ、1回500円で楽しめます。発売時期は3月下旬を予定しており、カプセルトイ売り場での展開が待たれる商品です。"
   },
   {
     "id": "gacha-60e2cc96",
@@ -731,7 +1462,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770071474.html",
     "preorderDeadline": "2026-10-25",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気の「まちぼうけ」シリーズより「あずまんが大王 まちぼうけ 大阪の場合」がカプセルトイとして登場します。価格は1回500円で、全5種がラインナップされています。発売はバンダイ予約にて2月下旬を予定しています。"
+    "description": "バンダイが手がけるカプセルトイ「あずまんが大王 まちぼうけ 大阪の場合」は、全5種のラインナップで展開されます。価格は1回500円で、発売時期は2月下旬が予定されています。店頭に設置されるガチャガチャ機での販売となり、予約を通じて入手することも可能です。"
   },
   {
     "id": "gacha-5a623fba",
@@ -762,7 +1493,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131499.html",
     "preorderDeadline": "2026-10-26",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "格闘漫画「刃牙」を題材にしたカプセルトイ「刃牙 すわらせ隊ッッ!!弐」がバンダイより予約受付中です。全4種のラインナップで、1回の価格は500円となっています。発売時期は2月下旬を予定しています。"
+    "description": "格闘漫画「刃牙」をモチーフにしたカプセルトイ「刃牙 すわらせ隊ッッ!!弐」がバンダイより発売されます。価格は1回500円で、全4種のラインナップとなっています。発売時期は2月下旬が予定されており、現在予約受付が進められています。"
   },
   {
     "id": "gacha-5d8fd110",
@@ -857,7 +1588,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770130010.html",
     "preorderDeadline": "2026-10-25",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気ギャグ漫画・アニメ「ケロロ軍曹」をモチーフにしたカプセルトイが登場します。「カラフルキャンディチャーム」と題したシリーズで、全5種がラインナップされています。価格は1回300円で、バンダイより1月下旬に発売予定です。"
+    "description": "人気アニメ「ケロロ軍曹」をモチーフにしたカプセルトイ「ケロロ軍曹☆ カラフルキャンディチャーム」がバンダイより登場します。1回300円で全5種がラインナップされ、1月下旬の発売が予定されています。"
   },
   {
     "id": "gacha-48e5f9d8",
@@ -888,7 +1619,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131307.html",
     "preorderDeadline": "2026-10-25",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "バンダイより、「まちぼうけ」をテーマにしたカプセルトイ「ニューダンガンロンパＶ３ まちぼうけ」が登場します。全4種がラインナップされ、1回400円で楽しめるガチャガチャとして展開されます。発売は1月下旬を予定しています。"
+    "description": "「まちぼうけ」を題材にしたカプセルトイとして、ニューダンガンロンパＶ３ まちぼうけが登場します。バンダイ予約での展開となり、全4種のラインナップが1回400円で楽しめます。発売は1月下旬を予定しており、ガチャガチャとして店頭に並ぶ予定です。"
   },
   {
     "id": "riize-little-riize-ver-69ca1e62",
@@ -1436,7 +2167,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770094596.html",
     "preorderDeadline": "2026-11-18",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "幅広い世代に親しまれてきた作品「カードキャプターさくら」のカプセルトイとして、カードキャプターさくら ダイキャストリトルチャームが登場します。価格は1回500円で、全6種がラインナップされており、バンダイより2月下旬に発売される予定です。"
+    "description": "少女漫画として長く親しまれてきた「カードキャプターさくら」から、カプセルトイ「ダイキャストリトルチャーム」が登場します。全6種のラインナップで、1回の価格は500円です。バンダイより予約受付中で、発売は2月下旬を予定しています。"
   },
   {
     "id": "-exceed-model-2-59beffa5",
@@ -1870,7 +2601,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4549660777939.html",
     "preorderDeadline": "2026-12-10",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "動物をモチーフにしたカプセルトイシリーズ「いきもの大図鑑」から、「いきもの大図鑑プレミアム 猫 キジトラ白」が登場します。価格は1回7700円で、全1種のラインナップです。バンダイ予約での展開となり、発売時期は2月下旬が予定されています。"
+    "description": "実在する生き物をモチーフにしたカプセルトイシリーズ「いきもの大図鑑」から、「いきもの大図鑑プレミアム 猫 キジトラ白」が登場します。価格は1回7700円で、ラインナップは全1種のみとなっています。バンダイ予約での展開となり、発売時期は2月下旬が予定されています。"
   },
   {
     "id": "gacha-3cc01d14",
@@ -2128,7 +2859,7 @@
       "雷のボンゴレリング",
       "霧のボンゴレリング"
     ],
-    "description": "人気バトル漫画「家庭教師ヒットマンREBORN!」より、ボンゴレリングコレクションがカプセルトイに登場します。全7種のラインナップで、価格は1回400円です。発売は12月28日週を予定しており、タカラトミーアーツからの展開となります。",
+    "description": "人気少年漫画を原作とする「家庭教師ヒットマンREBORN!」から、ボンゴレリングコレクションがカプセルトイに登場します。全7種のラインナップで、価格は1回400円です。タカラトミーアーツより12月28日週に発売予定で、店頭のガチャガチャ機に順次並ぶ予定です。",
     "thumb": "https://gachaimg.com/thumb/reborn--19911ff3.webp"
   },
   {
@@ -2625,7 +3356,7 @@
     "sourceUrl": "https://www.peanuts-club.co.jp/2026/08/06/12722/",
     "source": "ピーナッツクラブ公式",
     "collectedAt": "2026-12-17T00:09:51.477Z",
-    "description": "アメリカ発のアニメーション作品として世界的に人気のスポンジ・ボブをモチーフにしたカプセルトイで、ピーナッツクラブから発売されているのが「スポンジ・ボブ 2連オーロラマーカーチャーム」です。1回300円で、現在販売中です。"
+    "description": "アメリカ生まれの人気アニメ「スポンジ・ボブ」をテーマにしたカプセルトイとして、ピーナッツクラブより2連オーロラマーカーチャームが登場しています。1回300円で楽しめるガチャガチャで、現在発売中です。"
   },
   {
     "id": "gacha-47d68be3",
@@ -2769,7 +3500,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770149470.html",
     "preorderDeadline": "2026-12-23",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "長年愛されるキャラクター、モンチッチをモチーフにしたカプセルトイ「モンチッチ 手作りおやつチャーム #しぼりクッキー」がバンダイより登場します。1回300円で全5種が展開され、4月下旬の発売が予定されています。"
+    "description": "多くの人に親しまれているキャラクター、モンチッチをモチーフにしたカプセルトイ「モンチッチ 手作りおやつチャーム #しぼりクッキー」がバンダイより登場します。全5種のラインナップで、価格は1回300円です。発売時期は4月下旬を予定しています。"
   },
   {
     "id": "gacha-2c3bdbf3",
@@ -2862,7 +3593,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770122282.html",
     "preorderDeadline": "2026-12-22",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "人気キャラクターを待たせる姿で表現する「まちぼうけ」シリーズから、聖闘士星矢をテーマにした第2弾がバンダイよりカプセルトイとして登場します。価格は1回500円で、全4種のラインナップです。発売は4月下旬を予定しています。"
+    "description": "人気の「まちぼうけ」シリーズから「聖闘士星矢２」がカプセルトイとして登場します。全4種がラインナップされ、価格は1回500円です。バンダイより予約受付が行われており、発売時期は4月下旬を予定しています。"
   },
   {
     "id": "gacha-55111f2b",
@@ -3180,7 +3911,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095180.html",
     "preorderDeadline": "2026-12-23",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "「まちぼうけ」をテーマにしたカプセルトイに、よつばとの場合が登場します。価格は1回400円で、全5種のラインナップとなっています。発売はバンダイより4月下旬を予定しており、ガチャガチャとして展開されます。"
+    "description": "バンダイより「まちぼうけ」シリーズのカプセルトイとして「よつばと！ まちぼうけ ～よつばの場合～」が登場します。全5種のラインナップで、価格は1回400円です。発売は4月下旬が予定されています。"
   },
   {
     "id": "dual-face-kamen-rider-vol2-00c0adfe",
@@ -3320,7 +4051,7 @@
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770141245.html",
     "preorderDeadline": "2026-11-29",
     "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
-    "description": "仮面ライダーをモチーフにしたラバーチャームが登場するカプセルトイで、「仮面ライダーパステルへんしん めじるしアクセサリー」という商品名で展開されます。1回300円で全6種がラインナップされ、バンダイより4月下旬に発売予定です。"
+    "description": "カプセルトイの人気シリーズ「めじるしアクセサリー」に、特撮作品「仮面ライダー」をモチーフにしたラインナップが登場します。バッグやポーチの持ち手につけて目印にできるラバー製チャームシリーズで、今回は全6種がそろいます。価格は1回300円で、4月下旬の発売が予定されているバンダイの予約商品です。"
   },
   {
     "id": "gacha-4cda671f",
@@ -28985,37 +29716,5 @@
     ],
     "description": "キタンクラブから登場したカプセルトイ「サンリオキャラクターズ ダンボールウォッチ3」は、幅広い世代に親しまれるサンリオのキャラクターたちをモチーフにした商品です。価格は1回500円で、全5種のラインナップとなっています。現在発売中で、ガチャガチャの店頭で購入できます。",
     "thumb": "https://gachaimg.com/thumb/gacha-2acb53a9.webp"
-  },
-  {
-    "id": "twice-lovelys--1c81247a",
-    "name": "TWICE LOVELYS めじるしアクセサリー",
-    "brand": "その他",
-    "brandSlug": "other",
-    "price": 300,
-    "types": 9,
-    "releaseWeek": "発売中",
-    "color": "#e5b499",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000236404_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769708145000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-09-18T08:06:18.306Z",
-    "officialDescription": "世界中で人気を集めるAsia No.1最強ガールズグループ『TWICE』からうまれたキャラクター『TWICE LOVELYS』の新商品が登場！レインコート衣装を身にまとったオリジナルデザイン！クリア感がとってもキュートです❤",
-    "ageRating": "15才以上"
   }
 ]
