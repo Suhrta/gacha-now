@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { rakutenSearchUrl, amazonSearchUrl, amazonQuery } from "../lib/affiliate";
+import { isRakutenPointDay } from "../lib/rakuten-day";
 import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product-status";
 
 /**
@@ -75,6 +76,10 @@ export default function RakutenLinks({ product, links }) {
   }, []);
   const single = rows[0];
 
+  // 楽天「5と0のつく日」の案内。ページは作り置きなので、開いた端末の時刻で判定する
+  const [pointDay, setPointDay] = useState(false);
+  useEffect(() => setPointDay(isRakutenPointDay()), []);
+
   // バンダイ予約売り場で受付中の商品は、公式の予約（確実に届く・アフィリエイトではない）を先頭に出す
   const officialPreorder = isPreorderOpen(product);
 
@@ -98,6 +103,13 @@ export default function RakutenLinks({ product, links }) {
         {fullCost && (
           <p className="m-0 mt-1 text-xs text-brand-sub">
             全{product.types}種そろえると <span className="font-bold text-brand-text">約{fullCost.toLocaleString()}円</span>（1回{product.price}円）
+          </p>
+        )}
+
+        {pointDay && (
+          <p className="m-0 mt-2 px-2.5 py-1.5 rounded-lg text-[11px] leading-relaxed" style={{ background: "#FFF1F0", color: "#A30000" }}>
+            <span className="font-bold">今日は楽天「5と0のつく日」でポイントアップ</span>
+            <span className="block text-[10px]">楽天カード払いと、楽天での当日エントリーが必要です</span>
           </p>
         )}
 
@@ -194,6 +206,7 @@ export default function RakutenLinks({ product, links }) {
           style={{ background: "#D60000" }}
         >
           楽天で探す
+          {pointDay && <span className="block text-[10px] font-normal leading-none mt-0.5">今日は5と0のつく日</span>}
         </a>
         {single.amazon && (
           <a
