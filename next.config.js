@@ -58,9 +58,14 @@ const MAX_REDIRECTS = 750;
 function retiredRedirects() {
   const liveBrands = new Set(products.map((p) => p.brandSlug).filter(Boolean));
   const cutoff = Date.now() - RETENTION_DAYS * 24 * 3600 * 1000;
+  // 一度退役した商品が再販などで再び収集されると、同じIDで products.json に戻る。
+  // retired-items.json には記録が残るので、ここで外さないと掲載中の商品ページが
+  // ブランド一覧へ飛んで開けない（2026-12-19、25件で発生していた）。
+  const liveIds = new Set(products.map((p) => p.id));
 
   return retiredItems
     .filter((p) => {
+      if (liveIds.has(p.id)) return false;
       if (!p.brandSlug || !liveBrands.has(p.brandSlug)) return false;
       if (GENERIC_BRANDS.has(p.brand)) return false;
       const seen = Date.parse(p.lastSeen);
