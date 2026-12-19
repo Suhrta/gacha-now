@@ -12,12 +12,16 @@ import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product
  *   1個だけ探す / 全種セットで探す / 予約を探す
  * を行ごとに分け、各行で楽天とAmazonを横に並べる。
  *
+ * 2026-12-19: 「1個だけ」と「全種セット」を1行にまとめた（楽天・Amazonを1つずつ）。
+ * 残したのは商品名だけの検索。単品もセットも結果に出るうえ、8月の楽天成果7件は全部こちらで、
+ * セット検索は46クリックで0件だった。セットの検証結果（links.compset）は案内文の出し分けにだけ使う。
+ *
  * links は data/rakuten-links.json の当該商品エントリ（無い商品もある）:
  *   { compset?: {q,count}, preorder?: {q,count} }
  * compset・preorder のクエリはビルド時に楽天APIで実在を確認済み（0件・無関係のリンクを出さない）。
  *
  * 計測: GA4 affiliate_click。link_intent と楽天の計測IDは以前と同じ値を使う
- * （1個だけ = receipt_page、セット = compset/item_compset、予約 = preorder/item_preorder）。
+ * （商品名で検索 = receipt_page、予約 = preorder/item_preorder）。
  * 変更前後のクリック率をそのまま比べられるようにするため。
  */
 export default function RakutenLinks({ product, links }) {
@@ -40,23 +44,15 @@ export default function RakutenLinks({ product, links }) {
   const preorder = links && links.preorder && getStatus(product) === "upcoming" ? links.preorder : null;
 
   const singleAmazonQ = amazonQuery(product.name, product.brand);
-  const compsetAmazonQ = amazonQuery(product.name, product.brand, "compset");
 
   const rows = [
     {
-      key: "single",
-      label: "1個だけ探す",
-      note: "推しのキャラだけ欲しいとき",
+      key: "main",
+      // 見出しは欄の「通販で探す」で足りる。セットがあると言うのは楽天で実在を確認できた商品だけ
+      label: null,
+      note: compset ? `単品も${product.types ? `全${product.types}種` : "全種"}セットもまとめて探せます` : null,
       rakuten: { href: rakutenSearchUrl(product.name, "receipt_page"), intent: "receipt_page", q: product.name },
       amazon: singleAmazonQ && amazonSearchUrl(singleAmazonQ) ? { href: amazonSearchUrl(singleAmazonQ), intent: "receipt_page", q: singleAmazonQ } : null,
-    },
-    compset && {
-      key: "compset",
-      label: `${product.types ? `全${product.types}種` : "全種"}セットで探す`,
-      note: "ダブりなく一度にそろえたいとき",
-      rakuten: { href: rakutenSearchUrl(compset.q, "item_compset"), intent: "compset", q: compset.q },
-      // 楽天用クエリは「コンプ」等の楽天語彙を含み Amazon ではほぼ0件になるので、商品名から組み直す
-      amazon: compsetAmazonQ && amazonSearchUrl(compsetAmazonQ) ? { href: amazonSearchUrl(compsetAmazonQ), intent: "compset", q: compsetAmazonQ } : null,
     },
     preorder && {
       key: "preorder",
@@ -126,10 +122,12 @@ export default function RakutenLinks({ product, links }) {
           )}
           {rows.map((r) => (
             <div key={r.key} className="py-2.5" style={{ borderTop: "1px solid #EEE7DD" }}>
-              <div className="flex flex-wrap items-baseline gap-x-2 mb-1.5">
-                <span className="text-[13px] font-bold text-brand-text">{r.label}</span>
-                <span className="text-[11px] text-brand-sub">{r.note}</span>
-              </div>
+              {(r.label || r.note) && (
+                <div className="flex flex-wrap items-baseline gap-x-2 mb-1.5">
+                  {r.label && <span className="text-[13px] font-bold text-brand-text">{r.label}</span>}
+                  {r.note && <span className="text-[11px] text-brand-sub">{r.note}</span>}
+                </div>
+              )}
               <div className="flex gap-2">
                 <a
                   href={r.rakuten.href}
@@ -169,7 +167,7 @@ export default function RakutenLinks({ product, links }) {
         （通販欄は1画面以上下）。検索から直接来て「どこで買える？」を知りたい人のために、
         価格と楽天・Amazonを画面下に1行で常に出す。PCは最初の画面で右列に情報が収まり、
         通販欄もすぐ下に見えるので出さない。
-        計測は link_intent: "sticky"（通販欄の「1個だけ」と分けて効果を見る）。楽天の計測IDは receipt_page を流用 */}
+        計測は link_intent: "sticky"（通販欄の receipt_page と分けて効果を見る）。楽天の計測IDは receipt_page を流用 */}
     <div
       className="md:hidden fixed left-0 right-0 bottom-0 z-[90] transition-transform duration-200"
       style={{
