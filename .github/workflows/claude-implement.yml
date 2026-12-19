@@ -1,0 +1,45 @@
+name: Claude Implement
+
+# Issueに claude-implement ラベルが付いたら、Claude Codeが実装してPRを出す。
+# Museが改善案をIssue化し、承認後にラベルを付ける運用。
+# 認証はサブスクリプションのOAuthトークン（CLAUDE_CODE_OAUTH_TOKEN）。
+# ANTHROPIC_API_KEY は渡さない（API課金経路に流れるため）。
+
+on:
+  issues:
+    types: [labeled]
+
+concurrency:
+  group: claude-implement
+  cancel-in-progress: false
+
+jobs:
+  implement:
+    if: github.event.label.name == 'claude-implement'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Issue #${{ github.event.issue.number }}「${{ github.event.issue.title }}」を実装してください。
+            Issue本文の指示に従い、変更は最小限にしてください。
+
+            ルール:
+            - 作業用ブランチを切って実装し、mainへのプルリクエストを作成すること。マージはしないこと。
+            - 実装後 `npm run build` を実行し、通ることを確認すること。失敗したら修正すること。
+            - 本番データや外部サービスへの書き込みは行わないこと。DBスキーマ変更が必要な場合は実装せず、Issueにコメントして止めること。
+            - 指示にないリファクタリングや機能追加はしないこと。
+            - PR本文に、変更内容と確認方法を日本語で書くこと。
+          claude_args: |
+            --max-turns 60
