@@ -4,16 +4,24 @@ import Footer from "../../../components/Footer";
 import Breadcrumb from "../../../components/Breadcrumb";
 import shokugan from "../../../data/shokugan.json";
 import products from "../../../data/products.json";
-import { rakutenSearchUrl } from "../../../lib/affiliate";
+import RakutenLinks from "../../../components/RakutenLinks";
+import ProductName from "../../../components/ProductName";
+import ReleaseBadge from "../../../components/ReleaseBadge";
+import ExpandableText from "../../../components/ExpandableText";
+import ShareButtons from "../../../components/ShareButtons";
+import ShokuganImage from "../../../components/ShokuganImage";
+import NoImage from "../../../components/NoImage";
+import Icon from "../../../components/Icon";
 import {
   isPublishable,
   isReleased,
   releaseLabel,
-  priceLabel,
   shortPriceLabel,
   imageUrl,
   relatedGacha,
   byReleaseAsc,
+  imageFirst,
+  shokuganShop,
 } from "../../../lib/shokugan";
 import { DATA_UPDATED } from "../../../lib/site-meta";
 
@@ -60,8 +68,34 @@ export default function ShokuganItemPage({ params }) {
   const related = relatedGacha(item, products);
   const alsoShokugan = items
     .filter((i) => i.id !== item.id && i.releaseYm === item.releaseYm)
-    .sort(byReleaseAsc)
+    .sort(imageFirst(byReleaseAsc))
     .slice(0, 6);
+
+  const shop = shokuganShop(item);
+  const ship = item.releaseKind === "ship";
+  const monthLabel = item.releaseYm ? `${item.releaseYm.replace("-", "年").replace("年0", "年")}月` : null;
+  // 今年の発売は年を省く（ガチャの商品ページと同じ。3列に収めるため）
+  const dateText = item.releaseYm
+    ? releaseLabel(item).replace(/(発売|発送)$/, "").replace(new RegExp(`^${new Date().getFullYear()}年`), "")
+    : "未定";
+  const facts = [
+    { l: ship ? "発送" : "発売", v: dateText, badge: ship ? null : released ? "発売中" : "発売前" },
+    {
+      l: "価格",
+      v: shortPriceLabel(item) || "—",
+      // 紹介文は税抜の数字で書かれているので、税抜も併記して食い違って見えないようにする
+      sub: item.priceTaxIn && item.price && item.priceTaxIn !== item.price ? `税抜 ¥${item.price}` : null,
+    },
+    { l: "販売", v: ship ? "通販限定" : "店頭販売" },
+  ];
+  const shareProduct = {
+    id: item.id,
+    name: item.name,
+    brand: "食玩",
+    price: item.priceTaxIn ?? item.price,
+    sharePath: `/shokugan/${item.id}`,
+    ...(item.releaseYm && !ship ? { releaseWeek: releaseLabel(item).replace(/発売$/, "") } : {}),
+  };
 
   // 構造化データ。価格は公式の表示価格（事実）をそのまま使う。
   // availability は発売日で出し分ける（ガチャ側で発売前を InStock と申告していた
@@ -103,189 +137,174 @@ export default function ShokuganItemPage({ params }) {
         />
       )}
 
-      <header className="bg-cream border-b-2 border-cream-border px-4 pt-4 pb-3">
-        <Link
-          href="/shokugan"
-          className="font-pixel text-[10px] text-brand-sub no-underline hover:text-brand-accent transition-colors"
-        >
-          ← 食玩の一覧にもどる
-        </Link>
-      </header>
-
-      <main className="px-2.5 pt-3 pb-20 relative" style={{ minHeight: "calc(100vh - 120px)" }}>
-        <div
-          className="absolute inset-0 pointer-events-none opacity-50"
-          style={{
-            backgroundImage: "radial-gradient(circle, #F0E6D6 1px, transparent 1px)",
-            backgroundSize: "20px 20px",
-          }}
-        />
-
+      {/* 並び・見た目はガチャの商品ページ（app/item/[id] と ReceiptPaper の isPage 表示）に揃えてある。
+          片方の見た目を変えるときは、もう片方も合わせること。 */}
+      <div className="px-4 pt-4">
         <Breadcrumb
           items={[
             { name: "ホーム", href: "/" },
             { name: "食玩", href: "/shokugan" },
             ...(item.releaseYm
-              ? [{ name: `${item.releaseYm.replace("-", "年")}月`, href: `/shokugan/release/${item.releaseYm}` }]
+              ? [{ name: monthLabel, href: `/shokugan/release/${item.releaseYm}` }]
               : []),
             { name: item.name },
           ]}
         />
+      </div>
 
-        <article
-          className="relative z-[1] mb-5 bg-white rounded-xl border-2 border-cream-border p-4"
-          style={{ boxShadow: "0 4px 16px rgba(74,55,40,0.06)" }}
-        >
-          <h1 className="text-base font-bold text-brand-text leading-snug mb-3">{item.name}</h1>
+      <div className="max-w-2xl mx-auto pt-3 pb-2 px-4 w-full">
+        {/* 商品名はスマホ用とPC用の両方がHTMLに入るので、h1 はスマホ側の1つだけにする */}
+        <h1 className="md:hidden m-0 mb-3 font-sans font-bold text-brand-text leading-snug text-lg">
+          <ProductName name={item.name} />
+        </h1>
 
-          {imageUrl(item) && (
-            <img
-              src={imageUrl(item)}
-              alt={item.name}
-              width={400}
-              height={400}
-              decoding="async"
-              className="w-full max-w-xs mx-auto aspect-square object-contain rounded-md bg-cream-dark mb-3"
-            />
-          )}
+        <div className="md:flex md:flex-row md:gap-5">
+          <div className="md:w-[300px] lg:w-[360px] md:shrink-0">
+            <div className="rounded-lg overflow-hidden mb-2">
+              {/* 楽天の画像は正方形とは限らないので、切り抜かずに全体を見せる */}
+              <ShokuganImage
+                src={imageUrl(item)}
+                alt={item.name}
+                className="w-full block aspect-square object-contain bg-white"
+                fallback={<NoImage />}
+              />
+            </div>
+          </div>
 
-          <dl className="grid grid-cols-2 gap-x-3 gap-y-0 mb-3">
-            {priceLabel(item) && (
-              <div className="flex flex-col py-1.5 border-b border-dotted border-cream-border">
-                <dt className="text-[10px] text-brand-sub">価格</dt>
-                <dd className="text-xs font-bold text-brand-text mt-0.5">{priceLabel(item)}</dd>
+          <div className="md:flex-1 mt-2 md:mt-0">
+            <div className="hidden md:block mb-2 font-sans font-bold text-brand-text leading-snug text-xl">
+              <ProductName name={item.name} />
+            </div>
+
+            <dl
+              className="grid grid-cols-3 gap-x-3 m-0 mb-3 py-1"
+              style={{ borderTop: "1px solid #EEE7DD", borderBottom: "1px solid #EEE7DD" }}
+            >
+              {facts.map((r) => (
+                <div key={r.l} className="py-1.5">
+                  <dt className="font-sans text-[10px] md:text-[11px]" style={{ color: "#A39382" }}>{r.l}</dt>
+                  <dd className="m-0 font-sans text-sm font-bold text-brand-text leading-snug">
+                    {r.v}
+                    {r.badge && <ReleaseBadge label={r.badge} className="ml-1.5 align-[2px]" />}
+                  </dd>
+                  {r.sub && <dd className="m-0 font-sans text-[11px] text-brand-sub">{r.sub}</dd>}
+                </div>
+              ))}
+            </dl>
+
+            {item.description && (
+              <div className="mb-3">
+                <ExpandableText
+                  lines={3}
+                  className="font-sans text-xs md:text-sm"
+                  style={{ color: "#6B5B4E", lineHeight: 1.75 }}
+                >
+                  {item.description}
+                </ExpandableText>
               </div>
             )}
-            <div className="flex flex-col py-1.5 border-b border-dotted border-cream-border">
-              <dt className="text-[10px] text-brand-sub">
-                {item.releaseKind === "ship" ? "発送時期" : "発売日"}
-              </dt>
-              <dd className="text-xs font-bold text-brand-text mt-0.5">{releaseLabel(item)}</dd>
-            </div>
-            <div className="flex flex-col py-1.5 border-b border-dotted border-cream-border">
-              <dt className="text-[10px] text-brand-sub">メーカー</dt>
-              <dd className="text-xs font-bold text-brand-text mt-0.5">バンダイ</dd>
-            </div>
-            <div className="flex flex-col py-1.5 border-b border-dotted border-cream-border">
-              <dt className="text-[10px] text-brand-sub">販売形態</dt>
-              <dd className="text-xs font-bold text-brand-text mt-0.5">
-                {item.releaseKind === "ship" ? "通販限定" : "店頭販売"}
-              </dd>
-            </div>
-          </dl>
 
-          {item.description && (
-            <p className="text-xs text-brand-text leading-relaxed">{item.description}</p>
-          )}
-
-          {/* 公式ページへの導線。説明文は当サイトで書き起こしているので、
-              一次情報を確認したい人が辿れるようにしておく。 */}
-          {item.officialUrl && (
-            <p className="text-[10px] text-brand-sub mt-3">
-              メーカー公式の商品情報:{" "}
+            {/* 通販欄を出せない商品（プレミアムバンダイ限定など）は、公式サイトが唯一の行き先なのでボタンにする */}
+            {!shop && item.officialUrl && (
               <a
                 href={item.officialUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-brand-accent no-underline"
+                className="flex items-center justify-center gap-1.5 mt-3 py-2.5 rounded-lg font-sans text-[13px] font-bold no-underline"
+                style={{ border: "1.5px solid #2B6CB0", color: "#2B6CB0", background: "#FFFFFF" }}
               >
-                バンダイ キャンディ公式サイト
+                <Icon name="external" />バンダイ公式サイトで見る
               </a>
-            </p>
-          )}
-        </article>
+            )}
 
-        {/* 購入導線。BOX（箱買い）を先に出す。食玩はまとめ買いの需要が大きく、
-            楽天側の実在件数が MIN_HITS を超えたものだけ出している。 */}
-        {item.jan && (
-          <section className="relative z-[1] mb-5">
-            <h2 className="text-sm font-bold text-brand-text mb-2 px-1">通販で探す</h2>
-            <div className="flex flex-col gap-2">
-              {item.rakutenBoxCount && (
+            <div className="flex items-center justify-center flex-wrap gap-x-5 gap-y-1 mt-3">
+              <ShareButtons product={shareProduct} placement="shokugan_page" variant="link" />
+              {shop && item.officialUrl && (
                 <a
-                  href={rakutenSearchUrl(`${item.jan} BOX`, "item_compset")}
+                  href={item.officialUrl}
                   target="_blank"
-                  rel="nofollow sponsored noopener noreferrer"
-                  className="flex items-center gap-2 px-4 py-3 bg-white border-2 border-brand-accent rounded-xl no-underline hover:bg-cream-dark transition-colors"
+                  rel="noopener noreferrer"
+                  className="no-underline font-sans text-xs"
+                  style={{ color: "#9B8978" }}
                 >
-                  <span className="text-xs font-bold text-brand-text leading-snug">
-                    BOX（箱買い）を楽天で探す
-                    <span className="text-brand-sub font-normal ml-1">{item.rakutenBoxCount}件</span>
-                  </span>
-                  <span className="text-brand-accent text-sm shrink-0 ml-auto">→</span>
+                  <Icon name="external" className="mr-1" />公式サイト
                 </a>
               )}
-              <a
-                href={rakutenSearchUrl(item.jan, "item_preorder")}
-                target="_blank"
-                rel="nofollow sponsored noopener noreferrer"
-                className="flex items-center gap-2 px-4 py-3 bg-white border-2 border-cream-border rounded-xl no-underline hover:border-brand-accent transition-colors"
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {shop && (
+        <RakutenLinks
+          product={{ id: item.id, name: item.name, brand: "食玩", price: item.priceTaxIn ?? item.price }}
+          shop={shop}
+        />
+      )}
+
+      {alsoShokugan.length > 0 && (
+        <section className="px-4 mt-8 max-w-2xl mx-auto w-full">
+          <h2 className="text-lg font-bold text-brand-text mb-3 border-l-4 border-brand-accent pl-3">
+            同じ時期に出る食玩
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {alsoShokugan.map((i) => (
+              <Link
+                key={i.id}
+                href={`/shokugan/${i.id}`}
+                className="block bg-white rounded-xl overflow-hidden no-underline transition-transform active:scale-[0.98]"
+                style={{ border: "1px solid #E9E2D8", borderTop: "4px solid #E8756D", boxShadow: "0 2px 8px rgba(74,55,40,0.07)" }}
               >
-                <span className="text-xs font-bold text-brand-text leading-snug">
-                  単品を楽天で探す
-                  {item.rakutenCount ? (
-                    <span className="text-brand-sub font-normal ml-1">{item.rakutenCount}件</span>
-                  ) : null}
-                </span>
-                <span className="text-brand-accent text-sm shrink-0 ml-auto">→</span>
-              </a>
-            </div>
-            <p className="text-[10px] text-brand-sub mt-2 px-1">
-              ※ 当サイトはアフィリエイトプログラムに参加しています。価格・在庫は楽天市場でご確認ください。
-            </p>
-          </section>
-        )}
+                <ShokuganImage
+                  src={imageUrl(i)}
+                  alt={i.name}
+                  lazy
+                  className="w-full aspect-square object-contain bg-white"
+                  fallback={
+                    <div className="w-full aspect-square bg-cream-dark flex items-center justify-center" aria-hidden="true">
+                      <span className="font-sans text-[10px] text-brand-sub">画像なし</span>
+                    </div>
+                  }
+                />
+                <div className="px-2.5 pt-2 pb-2.5">
+                  <div className="text-[13px] font-bold text-brand-text leading-snug line-clamp-2" style={{ minHeight: "2.75em" }}>
+                    {i.name}
+                  </div>
+                  <div className="text-[11px] text-brand-sub mt-1">
+                    {[releaseLabel(i).replace(/^\d+年/, ""), shortPriceLabel(i)].filter(Boolean).join(" ・ ")}
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
-        {related.length > 0 && (
-          <section className="relative z-[1] mb-5">
-            <h2 className="text-sm font-bold text-brand-text mb-1 px-1">同じ作品のガチャガチャ</h2>
-            <p className="text-[10px] text-brand-sub mb-2 px-1">
-              カプセルトイでも展開されています
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {related.map((r) => (
-                <Link
-                  key={r.brandSlug}
-                  href={`/brand/${r.brandSlug}`}
-                  className="px-3 py-1.5 bg-white border border-cream-border rounded-full text-xs text-brand-text no-underline hover:border-brand-accent transition-colors"
-                >
-                  {r.brand}のガチャ
-                </Link>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {alsoShokugan.length > 0 && (
-          <section className="relative z-[1]">
-            <h2 className="text-sm font-bold text-brand-text mb-2 px-1">
-              同じ時期に出る食玩
-            </h2>
-            <ul className="bg-white border-2 border-cream-border rounded-xl overflow-hidden">
-              {alsoShokugan.map((i) => (
-                <li
-                  key={i.id}
-                  className="border-b border-dotted border-cream-border last:border-b-0"
-                >
-                  <Link
-                    href={`/shokugan/${i.id}`}
-                    className="flex items-center gap-2 px-3 py-2 text-[11px] text-brand-text no-underline hover:text-brand-accent transition-colors"
-                  >
-                    <span className="flex-1 leading-relaxed">{i.name}</span>
-                    {shortPriceLabel(i) && (
-                      <span className="shrink-0 text-[9px] text-brand-sub">
-                        {shortPriceLabel(i)}
-                      </span>
-                    )}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
-      </main>
+      <section className="px-4 mt-4 mb-10 max-w-2xl mx-auto w-full">
+        <div className="flex flex-wrap gap-2">
+          {[
+            { href: "/shokugan", label: "食玩の新作一覧 →" },
+            ...(item.releaseYm
+              ? [{ href: `/shokugan/release/${item.releaseYm}`, label: `${monthLabel}発売の食玩` }]
+              : []),
+            ...related.map((r) => ({ href: `/brand/${r.brandSlug}`, label: `${r.brand}のガチャ一覧` })),
+          ].map((l) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              className="px-3 py-1.5 bg-white border border-cream-border rounded-full text-xs text-brand-text no-underline hover:border-brand-accent transition-colors"
+            >
+              {l.label}
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <Footer />
+      {/* スマホの購入固定バー（RakutenLinks）にページ末尾が隠れないための余白 */}
+      {shop && (
+        <div className="md:hidden" style={{ height: "calc(4.5rem + env(safe-area-inset-bottom))" }} aria-hidden="true" />
+      )}
     </>
   );
 }

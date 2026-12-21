@@ -24,8 +24,11 @@ import { getStatus, isPreorderOpen, preorderDeadlineLabel } from "../lib/product
  * 計測: GA4 affiliate_click。link_intent と楽天の計測IDは以前と同じ値を使う
  * （商品名で検索 = receipt_page、予約 = preorder/item_preorder）。
  * 変更前後のクリック率をそのまま比べられるようにするため。
+ *
+ * shop は食玩の商品ページ用（lib/shokugan.js の shokuganShop）。検索語・案内文・計測名だけを差し替え、
+ * 見た目はガチャと共通にする。{ note, intent, stickyIntent, rakuten: {href,q}, amazon: {href,q} | null }
  */
-export default function RakutenLinks({ product, links }) {
+export default function RakutenLinks({ product, links, shop }) {
   const track = (affiliate, intent, query) => {
     if (typeof window === "undefined" || typeof window.gtag !== "function") return;
     window.gtag("event", "affiliate_click", {
@@ -47,7 +50,13 @@ export default function RakutenLinks({ product, links }) {
   const singleAmazonQ = amazonQuery(product.name, product.brand);
 
   const rows = [
-    {
+    shop ? {
+      key: "main",
+      label: null,
+      note: shop.note,
+      rakuten: { ...shop.rakuten, intent: shop.intent },
+      amazon: shop.amazon && { ...shop.amazon, intent: shop.intent },
+    } : {
       key: "main",
       // 見出しは欄の「通販で探す」で足りる。セットがあると言うのは楽天で実在を確認できた商品だけ
       label: null,
@@ -75,6 +84,7 @@ export default function RakutenLinks({ product, links }) {
     return () => io.disconnect();
   }, []);
   const single = rows[0];
+  const stickyIntent = (shop && shop.stickyIntent) || "sticky";
 
   // 楽天「5と0のつく日」の案内。ページは作り置きなので、開いた端末の時刻で判定する
   const [pointDay, setPointDay] = useState(false);
@@ -201,7 +211,7 @@ export default function RakutenLinks({ product, links }) {
           target="_blank"
           rel="nofollow sponsored noopener"
           tabIndex={sectionVisible ? -1 : 0}
-          onClick={() => track("rakuten", "sticky", single.rakuten.q)}
+          onClick={() => track("rakuten", stickyIntent, single.rakuten.q)}
           className="flex-[3] block py-2.5 rounded-lg text-[13px] font-bold text-white text-center no-underline"
           style={{ background: "#D60000" }}
         >
@@ -214,7 +224,7 @@ export default function RakutenLinks({ product, links }) {
             target="_blank"
             rel="nofollow sponsored noopener"
             tabIndex={sectionVisible ? -1 : 0}
-            onClick={() => track("amazon", "sticky", single.amazon.q)}
+            onClick={() => track("amazon", stickyIntent, single.amazon.q)}
             className="flex-[2] block py-2.5 rounded-lg text-[13px] font-bold text-center no-underline"
             style={{ background: "#FFA41C", color: "#2E1A00" }}
           >

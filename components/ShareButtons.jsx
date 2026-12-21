@@ -5,8 +5,9 @@ const SITE_URL = "https://gacha-now.net";
 
 // 共有先は必ず商品ページ。モーダルから共有した場合も同じURLになる
 // （モーダルはURLを持たないため、受け取った相手が同じ画面を開けるようにする）。
+// 食玩は /item/ ではなく /shokugan/ にあるので sharePath で渡す。
 export function itemUrl(product) {
-  return `${SITE_URL}/item/${product.id}`;
+  return `${SITE_URL}${product.sharePath || `/item/${product.id}`}`;
 }
 
 /* 共有本文。受け取った相手が中身を判断できる最低限（名前・種類数・価格・発売）に留める */
