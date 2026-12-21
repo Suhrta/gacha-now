@@ -177,9 +177,14 @@ function extractLineup(text) {
 
 // ── 収集元ごとの抽出 ──────────────────────────────────────────
 
+// gashapon.jp に未掲載の商品は 200 で「見つかりませんでした」が返り、og:description がサイト共通の
+// 紹介文になる。商品の説明ではないので捨てる（2026-12-21、予約商品など106件に入っていた）。
+const BANDAI_SITE_DESC = /オフィシャルサイトです/;
+
 function parseBandai(html) {
   // og:description がそのまま公式キャッチコピー
-  const desc = metaContent(html, "og:description") || metaContent(html, "description");
+  const meta = metaContent(html, "og:description") || metaContent(html, "description");
+  const desc = meta && !BANDAI_SITE_DESC.test(meta) ? meta : null;
   return {
     officialDescription: desc && desc.length >= 10 ? desc : null,
     size: null, // 仕様表にサイズの掲載が無い

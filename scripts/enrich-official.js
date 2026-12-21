@@ -22,6 +22,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { fetchOfficialInfo, parserFor, hostOf } from "./official-info.js";
+import { getReleaseYearMonth } from "../lib/release.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PRODUCTS_PATH = path.join(__dirname, "..", "data", "products.json");
@@ -77,11 +78,13 @@ function main() {
     .filter((p) => !p.preorderUrl || !isFarFuture(p));
 
 function isFarFuture(p) {
-  const m = (p.releaseWeek || "").match(/(\d{4})年\s*(\d{1,2})月/);
-  if (!m) return false;
+  // releaseWeek は structure.js で年が落ちて「2月 下旬」になるので、年の補完は lib/release.js に任せる
+  // （2026-12-21まで「YYYY年」を必須にしていて一度も効いていなかった）
+  const ym = getReleaseYearMonth(p);
+  if (!ym) return false;
   const now = new Date();
   const next = new Date(now.getFullYear(), now.getMonth() + 1, 1);
-  return Number(m[1]) * 100 + Number(m[2]) > next.getFullYear() * 100 + (next.getMonth() + 1);
+  return ym > `${next.getFullYear()}-${String(next.getMonth() + 1).padStart(2, "0")}`;
 }
 
   // 1回の実行あたりの上限。未取得ぶんは日次実行で少しずつ回収する方針なので、
