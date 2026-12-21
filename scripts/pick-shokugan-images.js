@@ -11,7 +11,7 @@
  * その中にはバナー無しのものが混じっているので、見て選べば採用率を上げられる。
  *
  * 【やり方】
- * JANで検索して候補画像を集め、1リクエストにまとめてモデルに渡し、
+ * JANで検索して候補画像を集め（足りなければ商品名でも引く。2026-12-22）、1リクエストにまとめてモデルに渡し、
  * 「販促文字・バナーが焼き込まれていないもの」を選ばせる。
  * 選べたものだけ cleanImage に保存する。選べなければ画像なしのまま。
  *
@@ -47,6 +47,7 @@ import {
   sortByStaleness,
   todayStamp,
 } from "./image-pick-state.js";
+import { searchItems, sleep } from "./rakuten-api.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.join(__dirname, "..", "data", "shokugan.json");
@@ -87,7 +88,57 @@ loadDotEnv();
 // CIでは ANTHROPIC_API_KEY が本物の環境変数として渡るため、この取り違えに気づけない。
 const client = new Anthropic();
 
-function candidateImages(jan) {
+// 商品名の区切りとして無視する文字。店舗ごとに「～」「〜」や空白の入れ方が違う。
+const SEP = "[\\s&＆『』「」【】（）()\\[\\]～〜~♪☆・/／-]";
+
+/** 注記（【プレミアムバンダイ限定】等）と、収集元に残った &amp; を落とす。 */
+function plainName(name) {
+  return String(name || "")
+    .replace(/&amp;/g, "&")
+    .replace(/【[^】]*】/g, " ")
+    .replace(/\[SHOKUGAN MODELING PROJECT\]/i, " ")
+    .normalize("NFKC")
+    .trim();
+}
+
+/** 楽天に投げる検索語。1文字だけの語があると 400 (keyword is not valid) になるので除く。 */
+function nameKeyword(name) {
+  return plainName(name)
+    .split(new RegExp(`${SEP}+`))
+    .filter((w) => [...w].length > 1)
+    .join(" ");
+}
+
+/**
+ * 店舗の商品名が、この商品そのものを指しているか。
+ * 名前で引くと続編が混ざる（「カスタムキーリング」で「カスタムキーリング2」が先頭に来た）ので、
+ * 商品名が丸ごと入っていて、直後に数字が続かないものだけを通す。
+ */
+function isSameProduct(itemName, shopName) {
+  const chars = [...plainName(itemName).replace(new RegExp(SEP, "g"), "")];
+  const pattern = chars.map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(`${SEP}*`);
+  return new RegExp(`${pattern}(?!\\d)`, "i").test(String(shopName || "").normalize("NFKC"));
+}
+
+/**
+ * 候補画像を集める。まずJAN、枠が余れば商品名でも引いて足す。
+ * 商品名だけで出品している店舗はJANでは1件も出ない（装動 仮面ライダーマイス EGZ2 で判明）。
+ */
+async function candidateImages(item) {
+  const byJan = await imagesByJan(item.jan);
+  if (byJan.length >= MAX_CANDIDATES) return byJan;
+  const keyword = nameKeyword(item.name);
+  if (!keyword) return byJan;
+  await sleep();
+  const { items } = await searchItems(keyword, { hits: 10 });
+  const byName = items
+    .filter((i) => i.image && isSameProduct(item.name, i.name))
+    .map((i) => i.image.replace(/_ex=\d+x\d+/, "_ex=400x400"))
+    .filter((u) => !isPlaceholderImage(u));
+  return [...new Set([...byJan, ...byName])].slice(0, MAX_CANDIDATES);
+}
+
+function imagesByJan(jan) {
   return new Promise((resolve) => {
     const params = new URLSearchParams({
       applicationId: process.env.RAKUTEN_APP_ID,
@@ -135,10 +186,14 @@ async function pickClean(item, urls) {
         `- 「送料無料」「ポイント◯倍」「◯円OFF」「クーポン」などの販促文字が画像内にある\n` +
         `- 「20個」「1BOX」など数量を示すバッジが貼られている\n` +
         `- 店舗のロゴや帯、枠飾りが合成されている\n` +
-        `- 複数商品のコラージュ、比較表、説明文が大きく入っているもの\n\n` +
+        `- 比較表や、店舗が書いた説明文が大きく入っているもの\n` +
+        `- 別の商品（別の弾・続編・別の味など）の画像\n` +
+        `- 「無断転載禁止」と書かれているもの\n\n` +
         `## ふさわしいもの\n` +
         `- 商品パッケージそのものを写した写真\n` +
         `- 背景が白または無地で、合成された文字が無いもの\n` +
+        `- この商品の全種類が並んだ画像。メーカーの案内画像なら、商品名や種類名の文字が入っていてもよい\n` +
+        `（使えるものが複数あれば、中身の種類がわかる画像を優先してください）\n` +
         `（商品パッケージ自体に印刷されている商品名やキャラクターの絵は問題ありません。\n` +
         `　あくまで「店舗が後から合成した要素」を見てください）\n\n` +
         `画像は0から${urls.length - 1}の番号で渡します。\n` +
@@ -237,7 +292,7 @@ async function main() {
   };
 
   for (const item of targets) {
-    const urls = await candidateImages(item.jan);
+    const urls = await candidateImages(item);
     await new Promise((r) => setTimeout(r, 1200));
     const freshKeys = candKeys(urls);
 
