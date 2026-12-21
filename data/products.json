@@ -29,12 +29,12 @@
   {
     "id": "gacha-31807274",
     "name": "遊☆戯☆王デュエルモンスターズ ゆらゆらマーカー",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "遊戯王",
+    "brandSlug": "yugioh",
     "price": 400,
     "types": 4,
     "releaseWeek": "発売中",
-    "color": "#e5b499",
+    "color": "#99e3e5",
     "hot": false,
     "img": null,
     "images": [],
@@ -58,7 +58,8 @@
       "4be30a48",
       "97006638"
     ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/14152604/imgrc0136584575.jpg?_ex=400x400"
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/14152604/imgrc0136584575.jpg?_ex=400x400",
+    "description": "「遊☆戯☆王デュエルモンスターズ ゆらゆらマーカー」は、カードゲームを題材にした人気アニメ「遊戯王」のカプセルトイです。メーカーはエスケイジャパンで、価格は1回400円。千年パズル、クリボー、エネミーコントローラー、マジカルシルクハットの全4種がそろい、作中に登場するアイテムやカードがマーカーになっています。2026年11月に発売されました。"
   },
   {
     "id": "gacha-6ca7fe4f",
@@ -340,12 +341,12 @@
   {
     "id": "gacha-36285be9",
     "name": "イナズマイレブン 英雄たちのヴィクトリーロード 選手名鑑風ゆらゆらマーカー",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "イナズマイレブン",
+    "brandSlug": "inazumaeleven",
     "price": 400,
     "types": 9,
     "releaseWeek": "発売中",
-    "color": "#e5b499",
+    "color": "#99e5af",
     "hot": false,
     "img": null,
     "images": [],
@@ -374,7 +375,8 @@
       "ba3364cd",
       "e868c55b"
     ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-yuyou/cabinet/2609/g260991s01t.jpg?_ex=400x400"
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-yuyou/cabinet/2609/g260991s01t.jpg?_ex=400x400",
+    "description": "サッカーを題材にした「イナズマイレブン」シリーズのゲーム『英雄たちのヴィクトリーロード』から、選手名鑑風のゆらゆらマーカーがカプセルトイになりました。全9種で、円堂守、豪炎寺修也、鬼道有人、松風天馬、剣城京介、神童拓人、笹波雲明、桜咲丈二、木曽路兵太が入っています。1回400円、エスケイジャパンから2026年9月に発売された商品です。"
   },
   {
     "id": "gacha-315e9b38",
@@ -503,12 +505,12 @@
   {
     "id": "-vol3-43eb65df",
     "name": "忍たま乱太郎 アクリルゆらゆらマーカー vol.3",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "忍たま乱太郎",
+    "brandSlug": "nintama",
     "price": 400,
     "types": 5,
     "releaseWeek": "発売中",
-    "color": "#e5b499",
+    "color": "#99d5e5",
     "hot": false,
     "img": null,
     "images": [],
@@ -533,7 +535,8 @@
       "6d27cd07",
       "bbde55b5"
     ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060501/g-5l650018p5-003.jpg?_ex=400x400"
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060501/g-5l650018p5-003.jpg?_ex=400x400",
+    "description": "忍者のたまごたちの学園生活を描くアニメ「忍たま乱太郎」の、アクリルゆらゆらマーカー第3弾です。福富しんべヱ、鉢屋三郎、不破雷蔵、潮江文次郎、立花仙蔵の全5種で、価格は1回400円。エスケイジャパンのカプセルトイとして2026年7月に発売されました。商品名の「vol.3」のとおり、同じ形のシリーズが続けて出ています。"
   },
   {
     "id": "fig--48b4d725",
@@ -878,12 +881,12 @@
   {
     "id": "gacha-705581cc",
     "name": "忍たま乱太郎 ふわふわぬいバッジ",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "忍たま乱太郎",
+    "brandSlug": "nintama",
     "price": 500,
     "types": 11,
     "releaseWeek": "2月 下旬",
-    "color": "#e5b499",
+    "color": "#99d5e5",
     "hot": false,
     "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095548/nintama_fuwanui_main.jpg",
     "images": [
@@ -910,7 +913,8 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095548.html",
     "preorderDeadline": "2026-10-20",
-    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "アニメ「忍たま乱太郎」のぬいぐるみバッジがカプセルトイで登場します。サイズは約5cm、1回500円の全11種。猪名寺乱太郎、摂津のきり丸、福富しんべヱの3人に加え、潮江文次郎や立花仙蔵ら六年生の6人、土井半助と山田利吉もラインナップに入っています。バンダイの「ふわふわぬいバッジ」で、発売は2027年2月下旬の予定です。"
   },
   {
     "id": "gacha-32f34088",
@@ -4598,12 +4602,12 @@
   {
     "id": "gacha-47184fc1",
     "name": "忍たま乱太郎 マルチクロスコレクション ～かけつけ！おたすけ隊の段～",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "忍たま乱太郎",
+    "brandSlug": "nintama",
     "price": 500,
     "types": 15,
     "releaseWeek": "3月 下旬",
-    "color": "#e5b499",
+    "color": "#99d5e5",
     "hot": false,
     "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770069426/nintama_cloth_main.jpg",
     "images": [
@@ -4634,7 +4638,8 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770069426.html",
     "preorderDeadline": "2026-12-22",
-    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。"
+    "officialDescription": "バンダイのカプセルトイ「ガシャポン」のオフィシャルサイトです。",
+    "description": "「忍たま乱太郎 マルチクロスコレクション ～かけつけ！おたすけ隊の段～」は、A賞とB賞に分かれたバンダイのカプセルトイです。A賞は約120cm×約42cmのビッグマルチクロスで、土井半助、山田利吉、雑渡昆奈門の3種。B賞のA2マルチクロスは猪名寺乱太郎や摂津のきり丸など12種あり、合わせて全15種になります。1回500円、2027年3月下旬の発売予定です。"
   },
   {
     "id": "gacha-2e9fcbd1",
@@ -5557,12 +5562,12 @@
   {
     "id": "gacha-3c9da793",
     "name": "イナズマイレブン 英雄たちのヴィクトリーロード　つながるぷちアクリルスタンド",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "イナズマイレブン",
+    "brandSlug": "inazumaeleven",
     "price": 300,
     "types": 5,
     "releaseWeek": "12月 下旬",
-    "color": "#e5b499",
+    "color": "#99e5af",
     "hot": false,
     "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/08/19191115/IE_tsunagaruakst_POP.jpg",
     "images": [
@@ -5573,7 +5578,8 @@
     "source": "ブシロードクリエイティブ公式",
     "collectedAt": "2026-12-11T12:00:02.819Z",
     "officialDescription": "『イナズマイレブン 英雄たちのヴィクトリーロード』より、つながるぷちアクリルスタンドが登場！",
-    "thumb": "https://gachaimg.com/thumb/gacha-3c9da793.webp"
+    "thumb": "https://gachaimg.com/thumb/gacha-3c9da793.webp",
+    "description": "ゲーム『イナズマイレブン 英雄たちのヴィクトリーロード』の「つながるぷちアクリルスタンド」が、ブシロードクリエイティブからカプセルトイで発売されます。価格は1回300円、種類は全5種。発売時期は2026年12月下旬です。「イナズマイレブン」はサッカーを題材にしたシリーズで、本作のガチャガチャはほかのメーカーからも出ています。"
   },
   {
     "id": "gacha-70359fd5",
@@ -11646,12 +11652,12 @@
   {
     "id": "gacha-6122c227",
     "name": "忍たま乱太郎 めじるしアクセサリー",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "忍たま乱太郎",
+    "brandSlug": "nintama",
     "price": 300,
     "types": 7,
     "releaseWeek": "12月 第4週",
-    "color": "#e5b499",
+    "color": "#99d5e5",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262047_1.jpg",
     "images": [
@@ -11673,7 +11679,8 @@
     "source": "バンダイ公式",
     "collectedAt": "2026-12-01T09:20:09.271Z",
     "officialDescription": "忍たま乱太郎からめじるしアクセサリーが初登場！※本商品は、初回発売後、複数回の出荷を予定しております。",
-    "ageRating": "15才以上"
+    "ageRating": "15才以上",
+    "description": "バンダイの「めじるしアクセサリー」に「忍たま乱太郎」が初登場しました。めじるしアクセサリーは、バッグやポーチの持ち手につけて自分の目印にできるチャームのシリーズです。忍たま乱太郎版は全7種で、1回300円。2026年12月第4週の発売で、初回のあとも複数回の出荷が予定されているガチャガチャです。"
   },
   {
     "id": "-13-115e2fe9",
@@ -14891,12 +14898,12 @@
   {
     "id": "fig--0ef68117",
     "name": "肩ズンFig. 忍たま乱太郎 五年生の段",
-    "brand": "その他",
-    "brandSlug": "other",
+    "brand": "忍たま乱太郎",
+    "brandSlug": "nintama",
     "price": 400,
     "types": 5,
     "releaseWeek": "発売中",
-    "color": "#e5b499",
+    "color": "#99d5e5",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907098_b.jpg",
     "images": [
@@ -14926,7 +14933,8 @@
       "ddee4ea9"
     ],
     "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0125769257.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/fig--0ef68117.webp"
+    "thumb": "https://gachaimg.com/thumb/fig--0ef68117.webp",
+    "description": "タカラトミーアーツの「肩ズンFig.」に、アニメ「忍たま乱太郎」の忍術学園五年生が加わりました。隣の人の肩に頭をもたれてうとうとする姿をかたどったカプセルトイで、サイズは約5.5cmです。久々知兵助、尾浜勘右衛門、不破雷蔵、鉢屋三郎、竹谷八左ヱ門の全5種、価格は1回400円。現在発売中です。"
   },
   {
     "id": "disney--142efbe0",

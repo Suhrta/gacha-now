@@ -85,6 +85,10 @@ export const BRAND_MAP = [
   { keywords: ["ぼっち・ざ・ろっく", "ぼざろ"], brand: "ぼっち・ざ・ろっく" },
   { keywords: ["名探偵コナン", "コナン"], brand: "名探偵コナン" },
   { keywords: ["ハイキュー"], brand: "ハイキュー" },
+  { keywords: ["忍たま"], brand: "忍たま乱太郎" },
+  // 正式表記は「遊☆戯☆王」だが、検索されるのは記号なしなのでブランド名は「遊戯王」にする
+  { keywords: ["遊☆戯☆王", "遊戯王"], brand: "遊戯王" },
+  { keywords: ["イナズマイレブン"], brand: "イナズマイレブン" },
   { keywords: ["ダンダダン"], brand: "ダンダダン" },
   { keywords: ["モブサイコ"], brand: "モブサイコ100" },
   { keywords: ["るろうに剣心", "るろ剣"], brand: "るろうに剣心" },
@@ -451,7 +455,8 @@ const SLUG_MAP = {
   // ブシロードクリエイティブ関連
   "バンドリ": "bandori", "ラブライブ": "lovelive", "D4DJ": "d4dj",
   "ぼっち・ざ・ろっく": "bocchi", "名探偵コナン": "conan",
-  "ハイキュー": "haikyu", "ダンダダン": "dandadan",
+  "ハイキュー": "haikyu", "忍たま乱太郎": "nintama", "遊戯王": "yugioh",
+  "イナズマイレブン": "inazumaeleven", "ダンダダン": "dandadan",
   "モブサイコ100": "mobpsycho", "るろうに剣心": "rurouni",
   "DEATH NOTE": "deathnote", "ぴちぴちピッチ": "pitchipitch",
   "ゾンビランドサガ": "zombieland", "ウマ娘": "umamusume",
