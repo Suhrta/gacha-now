@@ -48,6 +48,7 @@ import {
   todayStamp,
 } from "./image-pick-state.js";
 import { searchItems, sleep } from "./rakuten-api.js";
+import { isSameProduct, isUsed, nameKeyword } from "./shokugan-name.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.join(__dirname, "..", "data", "shokugan.json");
@@ -88,51 +89,20 @@ loadDotEnv();
 // CIでは ANTHROPIC_API_KEY が本物の環境変数として渡るため、この取り違えに気づけない。
 const client = new Anthropic();
 
-// 商品名の区切りとして無視する文字。店舗ごとに「～」「〜」や空白の入れ方が違う。
-const SEP = "[\\s&＆『』「」【】（）()\\[\\]～〜~♪☆・/／-]";
-
-/** 注記（【プレミアムバンダイ限定】等）と、収集元に残った &amp; を落とす。 */
-function plainName(name) {
-  return String(name || "")
-    .replace(/&amp;/g, "&")
-    .replace(/【[^】]*】/g, " ")
-    .replace(/\[SHOKUGAN MODELING PROJECT\]/i, " ")
-    .normalize("NFKC")
-    .trim();
-}
-
-/** 楽天に投げる検索語。1文字だけの語があると 400 (keyword is not valid) になるので除く。 */
-function nameKeyword(name) {
-  return plainName(name)
-    .split(new RegExp(`${SEP}+`))
-    .filter((w) => [...w].length > 1)
-    .join(" ");
-}
-
-/**
- * 店舗の商品名が、この商品そのものを指しているか。
- * 名前で引くと続編が混ざる（「カスタムキーリング」で「カスタムキーリング2」が先頭に来た）ので、
- * 商品名が丸ごと入っていて、直後に数字が続かないものだけを通す。
- */
-function isSameProduct(itemName, shopName) {
-  const chars = [...plainName(itemName).replace(new RegExp(SEP, "g"), "")];
-  const pattern = chars.map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(`${SEP}*`);
-  return new RegExp(`${pattern}(?!\\d)`, "i").test(String(shopName || "").normalize("NFKC"));
-}
-
 /**
  * 候補画像を集める。まずJAN、枠が余れば商品名でも引いて足す。
  * 商品名だけで出品している店舗はJANでは1件も出ない（装動 仮面ライダーマイス EGZ2 で判明）。
+ * JANの無い商品（プレミアムバンダイ限定など）は商品名だけで引く。
  */
 async function candidateImages(item) {
-  const byJan = await imagesByJan(item.jan);
+  const byJan = item.jan ? await imagesByJan(item.jan) : [];
   if (byJan.length >= MAX_CANDIDATES) return byJan;
   const keyword = nameKeyword(item.name);
   if (!keyword) return byJan;
-  await sleep();
+  if (item.jan) await sleep();
   const { items } = await searchItems(keyword, { hits: 10 });
   const byName = items
-    .filter((i) => i.image && isSameProduct(item.name, i.name))
+    .filter((i) => i.image && !isUsed(i.name) && isSameProduct(item.name, i.name))
     .map((i) => i.image.replace(/_ex=\d+x\d+/, "_ex=400x400"))
     .filter((u) => !isPlaceholderImage(u));
   return [...new Set([...byJan, ...byName])].slice(0, MAX_CANDIDATES);
@@ -256,7 +226,7 @@ async function main() {
   // 結果として**後から入る新商品は順番が回ってこない**。
   // いまは候補セットを記録し、増えた時だけ判定する（scripts/image-pick-state.js）。
   const pool = items.filter(
-    (i) => i.jan && !i.catalogImage && !i.cleanImage && (i.cleanImageMisses || 0) < MAX_MISSES
+    (i) => !i.catalogImage && !i.cleanImage && (i.cleanImageMisses || 0) < MAX_MISSES
   );
   // 確認が古い順。これをしないと上と同じ詰まりが再発する。
   const targets = sortByStaleness(pool, "cleanImageCheckedAt")
@@ -264,7 +234,7 @@ async function main() {
     .slice(0, LIMIT);
 
   const excluded = items.filter(
-    (i) => i.jan && !i.catalogImage && !i.cleanImage && (i.cleanImageMisses || 0) >= MAX_MISSES
+    (i) => !i.catalogImage && !i.cleanImage && (i.cleanImageMisses || 0) >= MAX_MISSES
   ).length;
 
   console.log(`🍬 画像の選定: 対象 ${targets.length}件`);

@@ -27,6 +27,7 @@ import path from "node:path";
 import https from "node:https";
 import { fileURLToPath } from "node:url";
 import { searchItems, hasCredentials, sleep } from "./rakuten-api.js";
+import { isSameProduct, isUsed, nameKeyword } from "./shokugan-name.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_PATH = path.join(__dirname, "..", "data", "shokugan.json");
@@ -152,8 +153,7 @@ async function main() {
     }
 
     // --- 楽天（画像・単品導線） ---
-    // JANが無いものはプレミアムバンダイ限定などで、楽天に無いことが多い。
-    // 商品名で引くと別物に当たるので、JANが無い場合は引かない。
+    // JANが無いもの（プレミアムバンダイ限定など）は、下の else で商品名から探す。
     if (item.jan) {
       const single = await searchItems(item.jan, { hits: 3 });
       await sleep();
@@ -188,6 +188,16 @@ async function main() {
         delete item.catalogImage;
         delete item.rakutenCount;
         delete item.rakutenBoxCount;
+      }
+    } else {
+      // 新品の出品があるときだけ商品ページに通販欄を出す（lib/shokugan.js の shokuganShop）。
+      // 例: ポケモンスケールワールドの単品はJANが公式に載っていないが、楽天に定価前後の在庫がある
+      const byName = await searchItems(nameKeyword(item.name), { hits: 10 });
+      await sleep();
+      if (!byName.error) {
+        const n = byName.items.filter((i) => !isUsed(i.name) && isSameProduct(item.name, i.name)).length;
+        if (n > 0) item.rakutenNameCount = n;
+        else delete item.rakutenNameCount;
       }
     }
 
