@@ -1,5 +1,5 @@
 /**
- * pick-gacha-images.js - タカラトミーアーツ・エスケイジャパン商品の画像を楽天から選ぶ
+ * pick-gacha-images.js - タカラトミーアーツ・エスケイジャパン・スタンドストーンズ商品の画像を楽天から選ぶ
  *
  * 【なぜ】
  * タカラトミーアーツのサイトポリシーに
@@ -75,14 +75,14 @@ const MAX_SPEND = Number(process.env.MAX_SPEND || 0.1);
 // 対象の仕入れ元。ここに無い仕入れ元は触らない。
 // キタンクラブ・ブシロードは明示的な禁止が無く、今回は現状維持と判断した。
 const TARGET_HOST = "takaratomy-arts.co.jp";
-// エスケイジャパンは公式画像を取り込まない（img が null）ので、画像のホストでは見分けられない。
-const NO_IMAGE_SOURCE = "エスケイジャパン公式";
+// 公式画像を取り込まない仕入れ元（img が null）。画像のホストでは見分けられない。
+const NO_IMAGE_SOURCES = ["エスケイジャパン公式", "スタンド・ストーンズ公式"];
 // 手元で特定の仕入れ元だけ回すとき用（例: ONLY_SOURCE=エスケイジャパン公式）
 const ONLY_SOURCE = process.env.ONLY_SOURCE || "";
 
 function isTarget(p) {
   if (ONLY_SOURCE && p.source !== ONLY_SOURCE) return false;
-  return String(p.img || "").includes(TARGET_HOST) || (p.source === NO_IMAGE_SOURCE && !p.img);
+  return String(p.img || "").includes(TARGET_HOST) || (NO_IMAGE_SOURCES.includes(p.source) && !p.img);
 }
 
 const client = new Anthropic();

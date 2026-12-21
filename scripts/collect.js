@@ -19,7 +19,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import puppeteer from "puppeteer";
 import * as cheerio from "cheerio";
-import { detectBrand } from "./brand.js";
+import { detectBrand, GENERIC_BRANDS } from "./brand.js";
 import { isMarkerCharm } from "../data/series.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -1109,6 +1109,70 @@ async function collectFromSkJapan() {
   return articles;
 }
 
+// スタンド・ストーンズ: WordPress の REST API（products_ss）で一覧、価格と発売月は詳細HTMLの表から取る（2026-12-21追加）。
+// めじるし系と、BRAND_MAP で判定できる作品（鬼滅の刃「おねむたん」等）だけを取り込む。
+// 残りは作家もの・ミニカー等で「その他」＝noindex になるため。
+// 画像は許諾が無いので取り込まず、エスケイジャパンと同じく楽天から選ぶ（pick-gacha-images.js）。
+// 種類数・ラインナップは公式に載っていない。
+async function collectFromStandStones() {
+  const SOURCE = "スタンド・ストーンズ公式";
+  const BASE = "https://stasto.co.jp";
+  const articles = [];
+  try {
+    console.log("  📡 スタンド・ストーンズ公式（めじるし系・登録ブランドのみ・画像なし）");
+    const previousData = previousOf(SOURCE);
+    const previousUrls = new Set(previousData.map((a) => a.url));
+    articles.push(...previousData);
+
+    // structure.js が6か月より前の発売を除外するので、それより古い登録は詳細も取りに行かない
+    const after = new Date();
+    after.setMonth(after.getMonth() - 7);
+    const res = await fetch(
+      `${BASE}/wp-json/wp/v2/products_ss?per_page=${NICHE_LIST_LIMIT}&after=${after.toISOString().slice(0, 19)}&_fields=link,title`,
+      { headers: { "User-Agent": NICHE_UA } }
+    );
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const list = (await res.json()).map((p) => ({
+      url: p.link,
+      name: cheerio.load(`<p>${p.title?.rendered || ""}</p>`)("p").text().replace(/\s+/g, " ").trim(),
+    }));
+    const targets = list.filter(
+      (p) => p.name && !previousUrls.has(p.url) && (isMarkerCharm(p.name) || !GENERIC_BRANDS.has(detectBrand(p.name)))
+    );
+    console.log(`    → 一覧${list.length}件中、対象の新規${targets.length}件`);
+
+    for (const t of targets) {
+      try {
+        const r = await fetch(t.url, { headers: { "User-Agent": NICHE_UA } });
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const $ = cheerio.load(await r.text());
+        const cell = (label) =>
+          $("tr").filter((_, tr) => $(tr).find("th").first().text().trim() === label).first().find("td").text();
+        const price = cell("価格").match(/([\d,]+)\s*円/);
+        articles.push({
+          title: t.name,
+          url: t.url,
+          source: SOURCE,
+          imageUrl: null,
+          images: [],
+          price: price ? Number(price[1].replace(/,/g, "")) : null,
+          // 再販があると新しい月が先に並ぶので、先頭の月を使う
+          releaseWeek: nicheReleaseWeek(cell("発売月")),
+          brand: detectBrand(t.name),
+          types: null,
+        });
+        console.log(`    ✅ ${t.name}`);
+      } catch (err) {
+        console.error(`    ⚠️ ${t.url}: ${err.message}`);
+      }
+      await new Promise((r) => setTimeout(r, 800));
+    }
+  } catch (err) {
+    console.error(`  ❌ スタンド・ストーンズ公式 失敗: ${err.message}`);
+  }
+  return articles;
+}
+
 // ========================================
 // メイン実行
 // ========================================
@@ -1271,6 +1335,10 @@ async function main() {
   results.skJapan = await collectFromSkJapan();
   console.log(`  → ${results.skJapan.length}件\n`);
 
+  console.log("スタンド・ストーンズ公式（めじるし系・登録ブランドのみ・画像なし）");
+  results.standStones = await collectFromStandStones();
+  console.log(`  → ${results.standStones.length}件\n`);
+
   console.log("[7/7] バンダイ予約（ナムコパークス）");
   results.bandaiPreorder = await collectFromBandaiPreorder();
   console.log(`  → ${results.bandaiPreorder.length}件\n`);
@@ -1291,6 +1359,7 @@ async function main() {
     ...results.tarlin,
     ...results.peanuts,
     ...results.skJapan,
+    ...results.standStones,
     // 予約は最後。同じ商品が gashapon.jp 側でも取れたら、上の重複排除と structure.js で gashapon.jp 側が残る
     ...results.bandaiPreorder,
   ];
@@ -1313,6 +1382,7 @@ async function main() {
   console.log(`   ターリン公式: ${results.tarlin.length}件`);
   console.log(`   ピーナッツクラブ公式: ${results.peanuts.length}件`);
   console.log(`   エスケイジャパン公式: ${results.skJapan.length}件`);
+  console.log(`   スタンド・ストーンズ公式: ${results.standStones.length}件`);
   console.log(`   バンダイ予約: ${results.bandaiPreorder.length}件`);
 
   const outputPath = path.join(__dirname, "../data/collected.json");
