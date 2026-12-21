@@ -338,7 +338,8 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
   const officialUrl = preorderOpen ? product.preorderUrl : product.sourceUrl;
   const images = product.images && product.images.length > 0
     ? product.images
-    : (product.img ? [product.img] : []);
+    // 画像を取り込んでいない商品（エスケイジャパン等）は、楽天の商品画像があればそれを出す
+    : [product.img || product.rakutenThumb].filter(Boolean);
 
   const placement = isPage ? "receipt_page" : "receipt_modal";
   // 発売ステータスに合わせてCTA文言を変える（買えるか？という不安に答える）

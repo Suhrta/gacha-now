@@ -1015,6 +1015,100 @@ async function collectFromPeanuts() {
   return articles;
 }
 
+// エスケイジャパン: 月別の一覧ページ（/capsule-toy/archive/YYYY/MM）と詳細HTMLから取る（2026-12-21追加）。
+// サイトポリシーが掲載情報の無断使用を禁止しているので、画像は取り込まない（直リンクもしない）。
+// 載せるのは商品名・発売月・価格・種類数・ラインナップ名の事実情報だけ。画像は楽天の商品画像
+// （product.rakutenThumb）があれば表示する。許諾が取れたら imageUrl を入れれば公式画像に切り替わる。
+// 先の月の商品は載らない（12/21時点で12月分まで）。
+async function collectFromSkJapan() {
+  const SOURCE = "エスケイジャパン公式";
+  const TOP = "https://www.sk-japan.co.jp/capsule-toy";
+  const articles = [];
+  const wait = () => new Promise((r) => setTimeout(r, 800));
+  const getPage = async (url) => {
+    const r = await fetch(url, { headers: { "User-Agent": NICHE_UA } });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return cheerio.load(await r.text());
+  };
+  try {
+    console.log("  📡 エスケイジャパン公式（めじるし系のみ・画像なし）");
+    const previousData = previousOf(SOURCE);
+    const previousUrls = new Set(previousData.map((a) => a.url));
+    articles.push(...previousData);
+
+    // トップには直近2か月分が並ぶ。初回だけ、structure.js が残す6か月分まで月別ページをさかのぼる
+    const $top = await getPage(TOP);
+    const pages = [$top];
+    if (previousData.length === 0) {
+      const months = $top("option")
+        .map((_, el) => $top(el).attr("value"))
+        .get()
+        .filter((v) => /\/capsule-toy\/archive\/\d{4}\/\d{2}$/.test(v || ""))
+        .slice(2, 6);
+      for (const m of months) {
+        await wait();
+        pages.push(await getPage(m));
+      }
+    }
+
+    const list = new Map();
+    for (const $ of pages) {
+      $("a.card").each((_, el) => {
+        const url = $(el).attr("href") || "";
+        const name = $(el).find("p.c_brwn").text().replace(/\s+/g, " ").trim();
+        if (url.startsWith(`${TOP}/archive/`) && name) list.set(url, name);
+      });
+    }
+    // 0件はサイトの作りが変わった合図。黙って止まらないよう失敗として出す
+    if (list.size === 0) throw new Error("一覧から商品を読み取れません（HTML構造の変更？）");
+    const targets = [...list]
+      .map(([url, name]) => ({ url, name }))
+      .filter((p) => isMarkerCharm(p.name) && !previousUrls.has(p.url));
+    console.log(`    → 一覧${list.size}件中、めじるし系の新規${targets.length}件`);
+
+    for (const t of targets) {
+      await wait();
+      try {
+        const $ = await getPage(t.url);
+        const cell = (label) => {
+          const td = $("table.table_detail tr")
+            .filter((_, tr) => $(tr).find("th").text().trim() === label)
+            .find("td");
+          td.find("br").replaceWith("\n");
+          return td.text();
+        };
+        const release = cell("発売日");
+        const detail = cell("詳細");
+        const price = detail.match(/([\d,]+)円/);
+        const lineup = detail
+          .split("\n")
+          .map((s) => s.trim())
+          .filter((s) => s.startsWith("・"))
+          .map((s) => s.slice(1).trim())
+          .filter(Boolean);
+        articles.push({
+          title: t.name,
+          url: t.url,
+          source: SOURCE,
+          imageUrl: null,
+          images: [],
+          price: price ? Number(price[1].replace(/,/g, "")) : null,
+          releaseWeek: nicheReleaseWeek(release),
+          brand: detectBrand(t.name),
+          types: extractTypes(detail),
+          lineup: lineup.length ? lineup : null,
+        });
+        console.log(`    ✅ ${t.name}`);
+      } catch (err) {
+        console.error(`    ⚠️ ${t.url}: ${err.message}`);
+      }
+    }
+  } catch (err) {
+    console.error(`  ❌ エスケイジャパン公式 失敗: ${err.message}`);
+  }
+  return articles;
+}
+
 // ========================================
 // メイン実行
 // ========================================
@@ -1173,6 +1267,10 @@ async function main() {
   results.peanuts = await collectFromPeanuts();
   console.log(`  → ${results.peanuts.length}件\n`);
 
+  console.log("エスケイジャパン公式（めじるし系のみ・画像なし）");
+  results.skJapan = await collectFromSkJapan();
+  console.log(`  → ${results.skJapan.length}件\n`);
+
   console.log("[7/7] バンダイ予約（ナムコパークス）");
   results.bandaiPreorder = await collectFromBandaiPreorder();
   console.log(`  → ${results.bandaiPreorder.length}件\n`);
@@ -1192,6 +1290,7 @@ async function main() {
     ...results.bushiroad,
     ...results.tarlin,
     ...results.peanuts,
+    ...results.skJapan,
     // 予約は最後。同じ商品が gashapon.jp 側でも取れたら、上の重複排除と structure.js で gashapon.jp 側が残る
     ...results.bandaiPreorder,
   ];
@@ -1213,6 +1312,7 @@ async function main() {
   console.log(`   ブシロード公式: ${results.bushiroad.length}件`);
   console.log(`   ターリン公式: ${results.tarlin.length}件`);
   console.log(`   ピーナッツクラブ公式: ${results.peanuts.length}件`);
+  console.log(`   エスケイジャパン公式: ${results.skJapan.length}件`);
   console.log(`   バンダイ予約: ${results.bandaiPreorder.length}件`);
 
   const outputPath = path.join(__dirname, "../data/collected.json");

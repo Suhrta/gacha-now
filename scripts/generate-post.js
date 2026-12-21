@@ -227,7 +227,8 @@ async function main() {
 
   const products = JSON.parse(fs.readFileSync(PRODUCTS_PATH, "utf-8"));
   const nameSet = new Set(newTodayNames);
-  const newProducts = products.filter((p) => nameSet.has(p.name));
+  // 画像の無い商品（画像を取り込まないエスケイジャパン等）は、絵の無い投稿になるので出さない
+  const newProducts = products.filter((p) => nameSet.has(p.name) && p.img);
 
   newProducts.sort((a, b) => {
     if (a.hot && !b.hot) return -1;

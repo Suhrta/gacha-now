@@ -55,6 +55,9 @@ export function generateMetadata({ params }) {
   const descLead = product.description
     ? clampToSentence(product.description, 80)
     : `${product.name}（${product.brand}）のカプセルトイ。`;
+  // 画像を取り込んでいない商品（エスケイジャパン等）は、楽天の商品画像があればそれを使う
+  const ogImage = product.img || product.rakutenThumb;
+  const ogImages = ogImage ? [ogImage] : undefined;
   return {
     title: `${product.name}｜¥${product.price}${typesText}【${releaseTag}】| ガチャなう`,
     description: `${descLead}¥${product.price}${typesText}／${releaseTag}。ラインナップ・価格・取扱店舗をチェック。`,
@@ -63,7 +66,7 @@ export function generateMetadata({ params }) {
     openGraph: {
       title: `${product.name}｜¥${product.price}${typesText}【${releaseTag}】`,
       description: `${product.brand}のカプセルトイ「${product.name}」¥${product.price}${typesText} ── ${releaseTag}`,
-      images: [product.img],
+      images: ogImages,
     },
     // twitter を指定しないと、ルートlayoutの汎用（サイト名・サイト説明）が
     // そのまま継承され、X上で商品名が出ない。共有ボタンから飛ぶ先なので上書きする。
@@ -75,7 +78,7 @@ export function generateMetadata({ params }) {
       card: "summary",
       title: `${product.name}｜¥${product.price}${typesText}【${releaseTag}】`,
       description: `${product.brand}のカプセルトイ「${product.name}」¥${product.price}${typesText} ── ${releaseTag}`,
-      images: [product.img],
+      images: ogImages,
     },
   };
 }
@@ -189,7 +192,7 @@ export default function ItemPage({ params }) {
                 className="block bg-white rounded-xl overflow-hidden no-underline transition-transform active:scale-[0.98]"
                 style={{ border: "1px solid #E9E2D8", borderTop: `4px solid ${p.color || "#E8756D"}`, boxShadow: "0 2px 8px rgba(74,55,40,0.07)" }}
               >
-                {p.img && (
+                {(p.img || p.rakutenThumb) && (
                   <ProductThumb
                     product={p}
                     className="w-full aspect-square object-cover bg-cream-dark"

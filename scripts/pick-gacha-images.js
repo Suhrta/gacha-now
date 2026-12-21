@@ -1,5 +1,5 @@
 /**
- * pick-gacha-images.js - タカラトミーアーツ商品の一覧用画像を楽天から選ぶ
+ * pick-gacha-images.js - タカラトミーアーツ・エスケイジャパン商品の画像を楽天から選ぶ
  *
  * 【なぜ】
  * タカラトミーアーツのサイトポリシーに
@@ -75,6 +75,15 @@ const MAX_SPEND = Number(process.env.MAX_SPEND || 0.1);
 // 対象の仕入れ元。ここに無い仕入れ元は触らない。
 // キタンクラブ・ブシロードは明示的な禁止が無く、今回は現状維持と判断した。
 const TARGET_HOST = "takaratomy-arts.co.jp";
+// エスケイジャパンは公式画像を取り込まない（img が null）ので、画像のホストでは見分けられない。
+const NO_IMAGE_SOURCE = "エスケイジャパン公式";
+// 手元で特定の仕入れ元だけ回すとき用（例: ONLY_SOURCE=エスケイジャパン公式）
+const ONLY_SOURCE = process.env.ONLY_SOURCE || "";
+
+function isTarget(p) {
+  if (ONLY_SOURCE && p.source !== ONLY_SOURCE) return false;
+  return String(p.img || "").includes(TARGET_HOST) || (p.source === NO_IMAGE_SOURCE && !p.img);
+}
 
 const client = new Anthropic();
 
@@ -109,7 +118,7 @@ async function pick(product, cands) {
         `商品名: ${product.name}\n` +
         (product.brand ? `作品/ブランド: ${product.brand}\n` : "") +
         (product.types ? `全${product.types}種\n` : "") +
-        `メーカー: タカラトミーアーツ\n\n` +
+        `メーカー: ${String(product.source || "").replace(/公式$/, "")}\n\n` +
         `## 候補\n` +
         cands.map((c, i) => `${i}: ${c.name}`).join("\n") +
         `\n\n候補の画像を順番に渡します。\n\n` +
@@ -177,7 +186,7 @@ async function main() {
   // 残りのうち、前回の確認から RECHECK_DAYS 経ったものだけを今回見る。
   const pool = products.filter(
     (p) =>
-      String(p.img || "").includes(TARGET_HOST) &&
+      isTarget(p) &&
       !p.rakutenThumb &&
       (p.rakutenThumbMisses || 0) < MAX_MISSES
   );
@@ -189,12 +198,12 @@ async function main() {
 
   const excluded = products.filter(
     (p) =>
-      String(p.img || "").includes(TARGET_HOST) &&
+      isTarget(p) &&
       !p.rakutenThumb &&
       (p.rakutenThumbMisses || 0) >= MAX_MISSES
   ).length;
 
-  console.log(`🖼  タカラトミーアーツ商品の画像選定: 対象 ${targets.length}件`);
+  console.log(`🖼  楽天からの画像選定: 対象 ${targets.length}件`);
   console.log(`   未採用 ${pool.length}件 / 見送り${MAX_MISSES}回で除外 ${excluded}件`);
   console.log(
     `   ${LEDGER === "ci" ? "CI枠" : "手動枠"} $${bucket.usd.toFixed(3)} / 上限 $${MONTHLY_BUDGET}` +
