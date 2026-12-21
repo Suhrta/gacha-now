@@ -62,8 +62,9 @@ const CONCURRENCY = 4;
 
 const client = new Anthropic();
 
+// source の「バンダイ予約」は収集元の内部名なので、メーカー名としては「バンダイ」を渡す。
 function makerOf(product) {
-  return (product.source || "").replace(/公式$/, "").trim();
+  return (product.source || "").replace(/(公式|予約)$/, "").trim();
 }
 
 function buildPrompt(product) {
@@ -180,7 +181,8 @@ async function main() {
 
   const targets = products
     .filter((p) => !GENERIC_BRANDS.has(p.brand))
-    .filter((p) => (p.description || "").trim().length < MIN_LENGTH)
+    // 内部名「バンダイ予約」がメーカー名として入った既存の説明文も作り直す（2026-12-21に28件）。
+    .filter((p) => (p.description || "").trim().length < MIN_LENGTH || p.description.includes("バンダイ予約"))
     .slice(0, LIMIT === Infinity ? undefined : LIMIT);
 
   console.log(`💬 説明文を生成します`);

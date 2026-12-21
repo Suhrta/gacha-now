@@ -468,7 +468,7 @@ export default function ReceiptPaper({ product, onClose, isPage = false, isFavor
                 </ExpandableText>
                 {product.officialDescription && (
                   <div className="font-sans text-[10px] mt-1 text-right" style={{ color: "#A89880" }}>
-                    出典: {(product.source || "メーカー").replace(/公式$/, "")}公式サイト
+                    出典: {(product.source || "メーカー").replace(/(公式|予約)$/, "")}公式サイト
                   </div>
                 )}
               </div>
