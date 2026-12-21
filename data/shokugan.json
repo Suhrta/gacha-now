@@ -1158,9 +1158,12 @@
     "priceTaxIn": 257,
     "enrichedAt": 1796256498444,
     "description": "バンダイのキャンディ事業部から登場する食玩「ちいかわ キャラパキ charapaki my rich～あまおう苺～」は、あまおう苺の甘酸っぱさを生かしたパフ入りチョコレートとホワイトチョコレートを組み合わせた一品です。ちいかわたちの表情を活かした顔デザインに加え、全身を描いたデザインも用意されており、見た目の違いも楽しめます。価格は238円で、2026年11月9日に発売予定です。",
-    "cleanImageCheckedAt": "2026-12-14",
-    "cleanImageCands": [],
-    "cleanImageMisses": 1
+    "cleanImageCheckedAt": "2026-12-21",
+    "cleanImageCands": [
+      "7377b813",
+      "e238e594"
+    ],
+    "cleanImageMisses": 2
   },
   {
     "id": "shokugan-4570117926846261",
@@ -1568,8 +1571,12 @@
     "priceTaxIn": 76,
     "enrichedAt": 1796256507754,
     "description": "バンダイのキャンディ事業部が手がける人気シリーズ「魚ギョッと釣りグミ」から、難易度MAXシリーズの第3弾となる食玩「魚ギョッと釣りグミ レベルMAX 絶氷領域ver.」が登場します。ドクロマークで示された激ムズポイントに挑み、見事釣り上げられるかを試す遊び心ある内容で、集中力や運試しを楽しめる一品です。価格は70円で、2026年11月23日より店頭で販売が始まります。",
-    "cleanImageCheckedAt": "2026-12-14",
-    "cleanImageCands": []
+    "cleanImageCheckedAt": "2026-12-21",
+    "cleanImageCands": [
+      "98ff3ca7",
+      "f69c14ae"
+    ],
+    "cleanImageMisses": 1
   },
   {
     "id": "shokugan-4570117934506000",
@@ -1794,7 +1801,7 @@
     "priceTaxIn": 227,
     "enrichedAt": 1796256511719,
     "description": "サンリオのキャラクターたちが小粒のグミになった食玩が、バンダイのキャンディ事業部から登場します。「サンリオキャラクターズ ぷぎゅみ」は25種類のキャラクターがラインナップされ、りんご味、グレープ味、ソーダ味、マスカット味の4種のグミを楽しめます。シークレットキャラクターが含まれていることもあり、開けるまで何が出るか分からない楽しみも用意されています。価格は210円で、2026年11月30日に店頭で発売される予定です。",
-    "cleanImageCheckedAt": "2026-12-14",
+    "cleanImageCheckedAt": "2026-12-21",
     "cleanImageCands": [],
     "cleanImageMisses": 2,
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aoi-depart/cabinet/330zak7/330zak788m.jpg?_ex=400x400",

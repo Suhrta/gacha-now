@@ -2786,22 +2786,22 @@
  "jojo": {
   "name": "ジョジョの奇妙な冒険",
   "query": "ジョジョ",
-  "checkedAt": "2026-12-19",
+  "checkedAt": "2026-12-21",
   "items": [
-   {
-    "jan": "4582770172355000",
-    "name": "豆ガシャ本 「ジョジョの奇妙な冒険」第１部～第９部",
-    "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262003_1.jpg",
-    "release": "2026年12月 第4週",
-    "ym": "2026-12",
-    "releaseChecked": true
-   },
    {
     "jan": "4582770071320000",
     "name": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
     "price": 500,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262062_1.jpg",
+    "release": "2026年12月 第4週",
+    "ym": "2026-12",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582770172355000",
+    "name": "豆ガシャ本 「ジョジョの奇妙な冒険」第１部～第９部",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262003_1.jpg",
     "release": "2026年12月 第4週",
     "ym": "2026-12",
     "releaseChecked": true
@@ -2951,19 +2951,19 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769809699000",
-    "name": "ジョジョの奇妙な冒険 スタンドフィギュアコレクション09",
-    "price": 500,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235993_1.jpg",
+    "jan": "4582769770302000",
+    "name": "ジョジョの奇妙な冒険 イヤーカフコレクション",
+    "price": 400,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235998_1.jpg",
     "release": "2025年9月 第4週",
     "ym": "2025-09",
     "releaseChecked": true
    },
    {
-    "jan": "4582769770302000",
-    "name": "ジョジョの奇妙な冒険 イヤーカフコレクション",
-    "price": 400,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235998_1.jpg",
+    "jan": "4582769809699000",
+    "name": "ジョジョの奇妙な冒険 スタンドフィギュアコレクション09",
+    "price": 500,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000235993_1.jpg",
     "release": "2025年9月 第4週",
     "ym": "2025-09",
     "releaseChecked": true
@@ -2996,21 +2996,21 @@
     "releaseChecked": true
    },
    {
-    "jan": "4582769809651000",
-    "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション04",
-    "price": 300,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227907_1.jpg",
-    "release": "2025年4月 第2週",
-    "ym": "2025-04",
-    "releaseChecked": true
-   },
-   {
     "jan": "4582769809712000",
     "name": "【バンダイナムコアミューズメント限定】ジョジョの奇妙な冒険 カプセルフィギュアコレクション～JOJO WORLD 3 EDITION～",
     "price": 700,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227113_1.jpg",
     "release": "2026年9月 第3週",
     "ym": "2026-09",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4582769809651000",
+    "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション04",
+    "price": 300,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000227907_1.jpg",
+    "release": "2025年4月 第2週",
+    "ym": "2025-04",
     "releaseChecked": true
    },
    {
@@ -3113,20 +3113,20 @@
     "releaseChecked": true
    },
    {
-    "jan": "4570118238535000",
-    "name": "バンダイナムコアミューズメント限定 ジョジョの奇妙な冒険 カプセルフィギュアコレクション～Flag EDITION～",
-    "price": 700,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000207444_1.jpg",
-    "release": "2024年4月 第5週",
-    "ym": "2024-04",
-    "releaseChecked": true
-   },
-   {
     "jan": "4570118232885000",
     "name": "ジョジョの奇妙な冒険 ラバーマスコットコレクション02",
     "price": 300,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000209722_1.jpg",
     "release": "2024年4月 第4週",
+    "ym": "2024-04",
+    "releaseChecked": true
+   },
+   {
+    "jan": "4570118238535000",
+    "name": "バンダイナムコアミューズメント限定 ジョジョの奇妙な冒険 カプセルフィギュアコレクション～Flag EDITION～",
+    "price": 700,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000207444_1.jpg",
+    "release": "2024年4月 第5週",
     "ym": "2024-04",
     "releaseChecked": true
    },

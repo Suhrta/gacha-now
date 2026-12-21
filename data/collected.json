@@ -3573,7 +3573,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "おぱんちゅうさぎ",
-    "types": null
+    "types": 5
   },
   {
     "title": "サンリオキャラクターズ 星座スイングマスコットPART1",
@@ -5061,7 +5061,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第3週",
     "brand": "クレヨンしんちゃん",
-    "types": null
+    "types": 4
   },
   {
     "title": "DEATH NOTE もぐもぐ隊",
@@ -5973,7 +5973,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ポケモン",
-    "types": null
+    "types": 6
   },
   {
     "title": "お文具といっしょ めじるしアクセサリー～いろんなお文具さんなのです～",
@@ -6021,7 +6021,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "はらぺこあおむし",
-    "types": null
+    "types": 6
   },
   {
     "title": "ポケットモンスター バトルコレクションライト2",
@@ -8784,6 +8784,19 @@
     "price": 500,
     "releaseWeek": "2026年12月 28日週",
     "brand": "ムーミン",
+    "types": 4
+  },
+  {
+    "title": "肩ズンFig. 僕のヒーローアカデミア 敵＜ヴィラン＞",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907333",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907333_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907333_b.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 28日週",
+    "brand": "ヒロアカ",
     "types": 4
   },
   {
