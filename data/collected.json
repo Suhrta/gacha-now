@@ -5037,7 +5037,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第3週",
     "brand": "ドラゴンボール",
-    "types": 10
+    "types": null
   },
   {
     "title": "クレヨンしんちゃん キーチャーム",
@@ -5853,30 +5853,6 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ワンピース",
-    "types": 6
-  },
-  {
-    "title": "ドラえもん めじるしアクセサリー vol.3",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4570118184061000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_12.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2026年12月 第4週",
-    "brand": "ドラえもん",
     "types": 6
   },
   {
@@ -6957,7 +6933,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "せりのりか",
-    "types": null
+    "types": 4
   },
   {
     "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
@@ -7029,7 +7005,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "シクフォニ",
-    "types": 12
+    "types": null
   },
   {
     "title": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
@@ -7293,7 +7269,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "いきもの大図鑑",
-    "types": 6
+    "types": null
   },
   {
     "title": "HG PROJECT R.E.D.",
@@ -7749,6 +7725,30 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "RIIZE",
+    "types": 6
+  },
+  {
+    "title": "ドラえもん めじるしアクセサリー vol.3",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4570118184061000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000213851_12.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年1月 第2週",
+    "brand": "ドラえもん",
     "types": 6
   },
   {
@@ -8561,6 +8561,19 @@
     "price": 500,
     "releaseWeek": "2026年12月 14日週",
     "brand": "MOMOREI",
+    "types": 4
+  },
+  {
+    "title": "むぎゅっと! 薬屋のひとりごと",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y093142",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y093142_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y093142_b.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 21日週",
+    "brand": "薬屋のひとりごと",
     "types": 4
   },
   {
@@ -12607,6 +12620,19 @@
     "types": 5
   },
   {
+    "title": "ESTHER BUNNY Little ソフビコレクション｜株式会社キタンクラブ",
+    "url": "https://kitan.jp/products/estherbunnyl_sofvi/",
+    "source": "キタンクラブ公式",
+    "imageUrl": "https://kitan.jp/wp-content/uploads/2026/12/EBLsofvi_DP.jpg",
+    "images": [
+      "https://kitan.jp/wp-content/uploads/2026/12/EBLsofvi_DP.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2027年1月 上旬",
+    "brand": "キャラクター",
+    "types": 4
+  },
+  {
     "title": "TVアニメ「その着せ替え人形は恋をする」Season 2　海夢がいっぱい みあげてすたぁマスコット",
     "url": "https://capsule.bushiroad-creative.com/product/10051/",
     "source": "ブシロードクリエイティブ公式",
@@ -13801,6 +13827,19 @@
     "releaseWeek": "2027年5月 上旬",
     "brand": "まどか☆マギカ",
     "types": 5
+  },
+  {
+    "title": "マジで噛める！ 獅子舞",
+    "url": "https://capsule.bushiroad-creative.com/product/10321/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17105352/majide_kameru_shishimai_CP_POP_0918_image-1280x1262.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/11/17105352/majide_kameru_shishimai_CP_POP_0918_image-1280x1262.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 下旬",
+    "brand": "その他",
+    "types": 3
   },
   {
     "title": "ころんとシリーズ サモエドアピるチャーム",
