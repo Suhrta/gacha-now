@@ -5712,6 +5712,30 @@
     "types": 10
   },
   {
+    "title": "【フラットガシャポン】BT21 クリアラバーコースター",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770139921000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262135_12.jpg"
+    ],
+    "price": 400,
+    "releaseWeek": "2026年12月 第3週",
+    "brand": "BT21",
+    "types": 7
+  },
+  {
     "title": "ReGLOSS おなまえぷっくりラバーマスコット",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770139976000",
     "source": "バンダイ公式",
@@ -6933,7 +6957,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "せりのりか",
-    "types": 4
+    "types": null
   },
   {
     "title": "ジョジョの奇妙な冒険 JOJO球 カプセルヒーローズ05",
