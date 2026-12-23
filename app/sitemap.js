@@ -148,6 +148,7 @@ export default function sitemap() {
     { url: `${BASE_URL}/series`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
     { url: `${BASE_URL}/character`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
     { url: `${BASE_URL}/brand`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
+    { url: `${BASE_URL}/this-week`, lastModified: new Date(), changeFrequency: "daily", priority: 0.7 },
     { url: `${BASE_URL}/release`, lastModified: new Date(), changeFrequency: "weekly", priority: 0.5 },
     // 人気ランキング。GA4実測が揃うまでは noindex なので載せない（app/ranking/layout.jsx と同じ条件）
     ...(hasPopularity() && rankByClicks(products, { limit: RANKING_LIMIT }).length >= RANKING_MIN_ITEMS

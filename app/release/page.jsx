@@ -31,6 +31,13 @@ export default function ReleaseIndexPage() {
         ガチャガチャは<strong className="font-bold">毎月たくさんの新作が入れ替わります</strong>。「今月なにが出る？」「来月の発売予定は？」を月ごとにまとめました。
       </p>
 
+      <Link
+        href="/this-week"
+        className="block mb-4 px-4 py-3 bg-white rounded-xl border-2 border-brand-accent no-underline text-xs font-bold text-brand-text"
+      >
+        今週発売のガチャガチャ新作を見る →
+      </Link>
+
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
         {months.map((m) => (
           <Link
