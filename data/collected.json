@@ -5037,7 +5037,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第3週",
     "brand": "ドラゴンボール",
-    "types": null
+    "types": 10
   },
   {
     "title": "クレヨンしんちゃん キーチャーム",
@@ -7005,7 +7005,7 @@
     "price": 400,
     "releaseWeek": "2026年12月 第4週",
     "brand": "シクフォニ",
-    "types": null
+    "types": 12
   },
   {
     "title": "機動戦士ガンダム ROBOT魂 Miniature Collection 2",
@@ -7269,7 +7269,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "いきもの大図鑑",
-    "types": null
+    "types": 6
   },
   {
     "title": "HG PROJECT R.E.D.",
@@ -7701,7 +7701,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "ジョジョの奇妙な冒険",
-    "types": 9
+    "types": null
   },
   {
     "title": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
