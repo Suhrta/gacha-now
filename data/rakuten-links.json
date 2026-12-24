@@ -27,14 +27,6 @@
       "count": 3
     }
   },
-  "gacha-2869fec9": {
-    "sig": "かわいい かわいい ぬいぐるみ サメ|5|r",
-    "checkedAt": 1797844220310,
-    "compset": {
-      "q": "かわいい かわいい ぬいぐるみ サメ セット",
-      "count": 59
-    }
-  },
   "gacha-6210c5cb": {
     "sig": "カラフルビーズべこ しゃかしゃかめじるしアクセサリー|8|r",
     "checkedAt": 1797844220310,
@@ -2797,18 +2789,18 @@
   },
   "gacha-432c99a6": {
     "sig": "パンダの穴 ヒサロアニマル|5|r",
-    "checkedAt": 1796832155272,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "パンダの穴 ヒサロアニマル コンプ",
-      "count": 6
+      "count": 5
     }
   },
   "nikke-vol4-530f47e3": {
     "sig": "勝利の女神：NIKKE　カプセルラバーストラップ vol.4|6|p",
-    "checkedAt": 1796832155272,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "勝利の女神：NIKKE ガチャ コンプ",
-      "count": 7
+      "count": 8
     },
     "preorder": {
       "q": "カプセルラバーストラップ ガチャ 予約",
@@ -2817,10 +2809,10 @@
   },
   "nikke-vol3-38f3c69a": {
     "sig": "勝利の女神：NIKKE　カプセルラバーストラップ vol.3|6|p",
-    "checkedAt": 1796832155272,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "勝利の女神：NIKKE ガチャ コンプ",
-      "count": 7
+      "count": 8
     },
     "preorder": {
       "q": "カプセルラバーストラップ ガチャ 予約",
@@ -3765,10 +3757,10 @@
   },
   "bang-dream-mygo-vol4-3ee422ff": {
     "sig": "BanG Dream!　カプセルアソートコレクション MyGO!!!!! vol.4|11|r",
-    "checkedAt": 1796857678878,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "カプセルアソートコレクション ガチャ コンプ",
-      "count": 16
+      "count": 21
     }
   },
   "gacha-0e52fe60": {
@@ -4081,7 +4073,7 @@
   },
   "putitto--6b4ed956": {
     "sig": "PUTITTO サンリオキャラクターズ いちごみるくなフロッキー|5|r",
-    "checkedAt": 1796832155272,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "PUTITTO サンリオキャラクターズ いちごみるくなフロッキー コンプ",
       "count": 4
@@ -5861,10 +5853,10 @@
   },
   "gacha-35a13b15": {
     "sig": "イカとワタ マーカーチャーム|5|r",
-    "checkedAt": 1796832155272,
+    "checkedAt": 1798070941979,
     "compset": {
       "q": "マーカーチャーム ガチャ コンプ",
-      "count": 98
+      "count": 90
     }
   },
   "icchi--417c2454": {
@@ -5877,7 +5869,7 @@
   },
   "care-bears-illit--198f05a5": {
     "sig": "Care Bears™ × ILLIT フィギュアマスコット|5|r",
-    "checkedAt": 1796857678878
+    "checkedAt": 1798070941979
   },
   "stranger-things--46e6da06": {
     "sig": "STRANGER THINGS ポーチコレクション|7|r",
@@ -8005,6 +7997,14 @@
     "preorder": {
       "q": "ナルミヤキャラクターズ ガチャ 予約",
       "count": 35
+    }
+  },
+  "gacha-0d87400d": {
+    "sig": "ムキムキのハムちゃん フィギュアマスコット２|5|r",
+    "checkedAt": 1798070941979,
+    "compset": {
+      "q": "ムキムキのハムちゃん ガチャ コンプ",
+      "count": 3
     }
   }
 }
