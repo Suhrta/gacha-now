@@ -1,5 +1,39 @@
 [
   {
+    "id": "gacha-2c7df4be",
+    "name": "アイカツ！アンコールクリアファイルコレクション",
+    "brand": "アイカツ",
+    "brandSlug": "aikatsu",
+    "price": 400,
+    "types": 8,
+    "releaseWeek": "3月 下旬",
+    "color": "#99d2e5",
+    "hot": false,
+    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140651/aikatsu_clearfile_main_2.jpg",
+    "images": [
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140651/aikatsu_clearfile_main_2.jpg",
+      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770140651/aikatsu_clearfile_page_2_900.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770140651000",
+    "source": "バンダイ予約",
+    "collectedAt": "2026-12-24T09:09:29.107Z",
+    "size": "約14.6cm×約20.5cm",
+    "lineup": [
+      "星宮いちご",
+      "霧矢あおい",
+      "紫吹 蘭",
+      "有栖川おとめ",
+      "大空あかり",
+      "姫石らき",
+      "ハナ",
+      "アイカツアカデミー！"
+    ],
+    "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770140651.html",
+    "preorderDeadline": "2027-01-20",
+    "description": "バンダイより、人気アイドルアニメ「アイカツ」を題材にしたカプセルトイ「アイカツ！アンコールクリアファイルコレクション」が登場します。全8種がラインナップされ、1回400円で楽しめるガチャガチャとして3月下旬の発売が予定されています。"
+  },
+  {
     "id": "gacha-0d87400d",
     "name": "ムキムキのハムちゃん フィギュアマスコット２",
     "brand": "ムキムキのハムちゃん",
@@ -19,7 +53,7 @@
     "collectedAt": "2026-12-24T00:08:34.287Z",
     "officialDescription": "イラストレーターyukke氏が描く人気キャラクター「ムキムキのハムちゃん」に、待望のフィギュア第2弾が登場します！ 今回もイラストの魅力を忠実に再現し、プリッとした魅力的な美ＢＯＤＹと、思わず笑顔になるようなユニークな佇まいを立体化。ラインナップは、印象的な表情が魅力の「ニヤリ」をはじめ、ちまハムとの組み合わせが楽しめる「ダンス」、クリア素材を使用した「みかん」など、第2弾ならではのバリエーション豊かな全５種。 身に付けても、飾っても、並べてもかわいい仕上がり。ぜひ第1弾とあわせてお楽しみください♪ ラインナップは「 指差しポーズ 、ニヤリ 、みかん 、ダンス 、ズコーッ 」の全5種。",
     "size": "約45mm",
-    "description": "キタンクラブが手がけるカプセルトイ「ムキムキのハムちゃん フィギュアマスコット２」は、人気シリーズ「ムキムキのハムちゃん」の新作として登場しました。全5種がラインナップされており、1回400円で楽しめます。現在販売中です。",
+    "description": "キタンクラブが手がけるカプセルトイ「ムキムキのハムちゃん フィギュアマスコット２」は、人気シリーズ「ムキムキのハムちゃん」の新作として登場します。全5種のラインナップで、価格は1回400円です。現在発売中のため、店頭のガチャガチャ機で入手することができます。",
     "thumb": "https://gachaimg.com/thumb/gacha-0d87400d.webp"
   },
   {
@@ -107,7 +141,7 @@
       "KAZUHA",
       "HONG EUNCHAE"
     ],
-    "description": "サンリオの人気キャラクターであるクロミと、LE SSERAFIMがコラボしたフィギュアマスコットがカプセルトイに登場します。タカラトミーアーツが手がける本商品は全5種で、1回500円で楽しめます。発売は12月28日週を予定しています。",
+    "description": "タカラトミーアーツより、LE SSERAFIM × KUROMI フィギュアマスコットがカプセルトイとして登場します。サンリオの人気キャラクターKUROMIとのコラボ商品で、全5種のラインナップとなっています。1回の価格は500円で、12月28日週より発売が予定されています。",
     "thumb": "https://gachaimg.com/thumb/le-sserafim-kuromi--7e64eeef.webp"
   },
   {
@@ -1480,7 +1514,7 @@
       "d077e9f3"
     ],
     "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/noris-collection/cabinet/items1782502485/7740635311348706083.jpg?_ex=400x400",
-    "description": "人気漫画・アニメ「鬼滅の刃」のカプセルトイとして、スタンド・ストーンズより「おねむたん 鬼滅の刃 拾参ノ型」が展開されています。1回の価格は400円で、現在稼働中のガチャガチャとして店舗や専門店で見かけることができます。"
+    "description": "人気漫画・アニメ作品「鬼滅の刃」のカプセルトイとして展開されている「おねむたん」シリーズから、拾参ノ型が登場します。スタンド・ストーンズより発売中で、価格は1回400円です。"
   },
   {
     "id": "gacha-581c9bc2",
@@ -1990,7 +2024,7 @@
       "f9a80062"
     ],
     "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0126715443.jpg?_ex=400x400",
-    "description": "エスケイジャパンより、Butterbearをモチーフにしたカプセルトイ「アクリルゆらゆらマーカー」が発売中です。全5種のラインナップで、価格は1回400円となっています。"
+    "description": "エスケイジャパンより、Butterbearをモチーフにしたカプセルトイ「アクリルゆらゆらマーカー」が登場しました。全5種のラインナップで、価格は1回400円です。現在発売中となっており、ガチャガチャ専門店や各種取扱店舗で展開されています。"
   },
   {
     "id": "-vol3-43eb65df",
@@ -3571,7 +3605,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131499.html",
     "preorderDeadline": "2026-10-26",
-    "description": "格闘漫画「刃牙」をテーマにしたカプセルトイ「刃牙 すわらせ隊ッッ!!弐」がバンダイより登場します。全4種がラインナップされ、価格は1回500円です。発売は2月下旬を予定しています。"
+    "description": "格闘漫画「刃牙」シリーズのカプセルトイとして、バンダイより「刃牙 すわらせ隊ッッ!!弐」が登場します。1回500円で全4種が展開され、発売は2月下旬を予定しています。"
   },
   {
     "id": "gacha-5d8fd110",
@@ -3694,7 +3728,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131307.html",
     "preorderDeadline": "2026-10-25",
-    "description": "バンダイから登場するカプセルトイ「ニューダンガンロンパＶ３ まちぼうけ」の商品ページです。全4種のラインナップが用意されており、1回400円で楽しめます。発売は1月下旬が予定されています。"
+    "description": "バンダイのカプセルトイ「ニューダンガンロンパＶ３ まちぼうけ」が登場します。全4種がラインナップされており、価格は1回400円です。発売時期は1月下旬を予定しています。"
   },
   {
     "id": "riize-little-riize-ver-69ca1e62",
@@ -4399,7 +4433,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769744600.html",
     "preorderDeadline": "2026-11-24",
-    "description": "人気法廷バトルゲーム「逆転裁判」のカプセルトイとして、バンダイより「逆転裁判 サウンドロップ」が登場します。全5種のラインナップで、1回500円で楽しめます。発売は3月下旬を予定しています。"
+    "description": "大人気法廷バトルゲーム「逆転裁判」をテーマにしたカプセルトイが登場します。バンダイより発売される「逆転裁判 サウンドロップ」は全5種のラインナップで、1回500円で楽しめます。発売時期は3月下旬を予定しています。"
   },
   {
     "id": "-blue-archive-02-0524d9f8",
@@ -5300,7 +5334,7 @@
     "sourceUrl": "https://www.peanuts-club.co.jp/2026/11/10/13353/",
     "source": "ピーナッツクラブ公式",
     "collectedAt": "2026-12-17T00:09:51.477Z",
-    "description": "ピーナッツクラブより、ほのぼののアクリルマーカーチャームがカプセルトイで登場です。1回300円で、現在販売されています。"
+    "description": "ピーナッツクラブより、ほのぼののアクリルマーカーチャームがカプセルトイで登場しています。1回300円で、現在発売中です。"
   },
   {
     "id": "gacha-4fca6ce8",
@@ -5965,7 +5999,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095180.html",
     "preorderDeadline": "2026-12-23",
-    "description": "バンダイから展開されている「まちぼうけ」シリーズのカプセルトイに、「よつばと！ まちぼうけ ～よつばの場合～」が登場します。全5種のラインナップで、1回400円で楽しめるガチャガチャとして4月下旬に発売される予定です。"
+    "description": "人気作品「まちぼうけ」から、「よつばと！ まちぼうけ ～よつばの場合～」がカプセルトイとして登場します。バンダイより4月下旬発売予定で、全5種のラインナップが用意され、価格は1回400円です。"
   },
   {
     "id": "dual-face-kamen-rider-vol2-00c0adfe",
@@ -7067,7 +7101,7 @@
     ],
     "rakutenThumbMisses": 1,
     "thumb": "https://gachaimg.com/thumb/momorei--6fd2dcca.webp",
-    "description": "タカラトミーアーツから、MOMOREIのカプセルトイ「MOMOREIフェイスきんちゃく」が登場しています。1回500円で、全4種から出てくる仕組みです。現在発売中となっており、ガチャガチャの専門コーナーなどで販売されています。"
+    "description": "タカラトミーアーツから、MOMOREIをモチーフにしたカプセルトイ「MOMOREI フェイスきんちゃく」が登場しています。価格は1回500円で、全4種の中からいずれかが手に入るガチャガチャとして発売中です。"
   },
   {
     "id": "gacha-2129bb4f",
@@ -10251,7 +10285,7 @@
     "collectedAt": "2026-12-01T09:20:09.270Z",
     "officialDescription": "ぎゅーこっとから『らんま1/2』が新登場！ぬいぐるみをぎゅっと抱きしめている姿が可愛い♡",
     "ageRating": "15才以上",
-    "description": "格闘コメディとして知られる「らんま1／2」のカプセルトイ「ぎゅーこっと」がバンダイから発売中です。価格は1回500円で、全4種がラインナップされています。カプセルトイとして気軽に集められる商品です。"
+    "description": "格闘とラブコメが入り混じる人気作「らんま1／2」から、カプセルトイ「ぎゅーこっと」が登場しています。バンダイが手がけるこのシリーズは全4種で、価格は1回500円です。発売はすでに始まっており、店頭のガチャガチャ機で入手できます。"
   },
   {
     "id": "gacha-48f322fc",
@@ -14878,7 +14912,7 @@
     "collectedAt": "2026-11-26T09:11:54.148Z",
     "officialDescription": "「ゆめみるまなざし」がコンセプトのぬいぐるみシリーズ「ゆめぬい」に、TVアニメ「薫る花は凛と咲く」のキャラクターが登場！",
     "thumb": "https://gachaimg.com/thumb/tv--688f7669.webp",
-    "description": "ブシロードクリエイティブより、TVアニメ「薫る花は凛と咲く」のゆめぬいがカプセルトイに登場します。全6種で、1回500円のガチャガチャとして展開される予定です。発売時期は12月下旬を予定しています。"
+    "description": "ブシロードクリエイティブより、TVアニメ「薫る花は凛と咲く」のゆめぬいがカプセルトイに登場します。全6種で、価格は1回500円です。発売時期は12月下旬が予定されています。"
   },
   {
     "id": "putitto--6b4ed956",
@@ -25565,7 +25599,7 @@
     "collectedAt": "2026-10-08T02:29:13.077Z",
     "officialDescription": "つらい風邪に速攻！かぜ薬でおなじみのコンタックからカラフルマルチチャームが登場！人気の「ミスターコンタック」の中身はシャカシャカ動くリアル仕様です！",
     "ageRating": "15才以上",
-    "description": "バンダイより展開されているカプセルトイ「コンタック カラフルマルチチャーム」です。コンタックをモチーフにしたチャームが全5種のラインナップで登場し、1回300円で遊べます。現在発売中です。"
+    "description": "バンダイから登場したカプセルトイ「コンタック カラフルマルチチャーム」の商品ページです。コンタックをモチーフにしたチャームが全5種のラインナップで展開されており、1回300円で楽しめます。すでに発売が開始されており、カプセルトイ専門コーナーなどの販売機で入手可能です。"
   },
   {
     "id": "gacha-47e8213e",
@@ -26920,7 +26954,7 @@
     "collectedAt": "2026-10-01T01:46:08.269Z",
     "officialDescription": "雪印メグミルクのゼリー＆プリンシリーズがミニチュアチャーム化！スプーン付きで豪華ダブルチャーム仕様！",
     "ageRating": "15才以上",
-    "description": "雪印メグミルクのゼリーとプリンをモチーフにしたミニチュアチャームがカプセルトイとして登場しました。バンダイが手がけるこのシリーズは全7種で展開されており、1回の価格は300円です。現在発売中で、各地のカプセルトイ売り場で購入できます。"
+    "description": "乳製品で親しまれる雪印メグミルクが、ゼリーとプリンをテーマにしたミニチュアチャームとしてカプセルトイに登場しました。バンダイが手がけるこのシリーズは全7種で、1回300円で遊ぶことができます。現在発売中です。"
   },
   {
     "id": "gacha-07807724",
@@ -29130,7 +29164,7 @@
     "collectedAt": "2026-10-01T01:46:08.270Z",
     "officialDescription": "飼い主に”いたずら”するねこちゃんの可愛い様子をフィギュア化！ねこちゃあぁぁん達の、自由気ままな思わずきゅんとくる仕草を再現♪",
     "ageRating": "15才以上",
-    "description": "バンダイが手がける猫ちゃあぁぁんシリーズのカプセルトイで、商品名は「いたずらねこちゃあぁぁん」です。全5種がラインナップされ、1回300円で挑戦できます。現在発売中のため、ガチャガチャの設置店舗で見つけることができます。"
+    "description": "バンダイが手がける猫ちゃあぁぁんシリーズのカプセルトイとして登場したのが「いたずらねこちゃあぁぁん」です。1回300円で全5種がラインナップされており、現在発売中となっています。"
   },
   {
     "id": "gacha-6cfedb3e",
@@ -29887,7 +29921,7 @@
     "collectedAt": "2026-10-01T01:46:08.271Z",
     "officialDescription": "マロンクリーム・ウサハナ・ウィッシュミーメル・ぼんぼんりぼんの4キャラクターで結成した新ユニット「チアリステイルズ」からマスコットが登場！※本商品は、初回発売後、複数回の出荷を予定しております。",
     "ageRating": "15才以上",
-    "description": "バンダイが手がけるカプセルトイ「チアリステイルズ マスコット」が発売中です。チアリステイルズをモチーフにしたラインナップで、全4種からどれか1つが出てくる仕組みとなっています。価格は1回300円です。"
+    "description": "バンダイから登場するカプセルトイ「チアリステイルズ マスコット」は、チアリステイルズをモチーフにしたシリーズです。価格は1回300円で、全4種がラインナップされています。現在発売中で、店頭の販売機にて購入できます。"
   },
   {
     "id": "-part3-0d3b6224",
@@ -31522,243 +31556,5 @@
     "officialDescription": "「ダンガンロンパ１・２ Reload」 より、カプセルラバーキーホルダーが登場！",
     "thumb": "https://gachaimg.com/thumb/-reload-vol1-2ab3bbbc.webp",
     "description": "人気ゲーム・アニメ作品「ダンガンロンパ」のカプセルラバーキーホルダーが、ガチャガチャに登場します。「ダンガンロンパ１・２ Reload」をモチーフにしたvol.1として展開され、全6種のラインナップで1回300円です。発売は1月下旬を予定しており、ブシロードクリエイティブからの登場です。"
-  },
-  {
-    "id": "gacha-207b5e25",
-    "name": "えんぴつけずり森の家® ミニチュアマスコット",
-    "brand": "えんぴつけずり森の家",
-    "brandSlug": "enpitsukezuri",
-    "price": 500,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#e599b8",
-    "hot": false,
-    "img": "https://kitan.jp/wp-content/uploads/2026/06/morinoie_DP.jpg",
-    "images": [
-      "https://kitan.jp/wp-content/uploads/2026/06/morinoie_DP.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://kitan.jp/products/morinoie_enpitsu/",
-    "source": "キタンクラブ公式",
-    "collectedAt": "2026-09-24T09:08:39.487Z",
-    "officialDescription": "昭和から平成にかけて、多くの子どもたちに親しまれたレトロでかわいい「えんぴつけずり 森の家®」が、手のひらサイズのカプセルトイになって登場します！ コンパクトなサイズながら、本物と同じように手動で鉛筆を削ることができる本格仕様。削りかすは窓の引き出しにたまる仕組みで、細かな部分までできる限り本物に近づけて再現しました。 さらに、ハンドルは遊びとして回せる仕様になっており、飾るだけではない楽しさも魅力。レッド、ブルー、イエロー、ピンク、ライトブルーの豊富なカラーバリエーションも見どころです。 そのまま飾るだけでも可愛らしく、お手持ちのフィギュアと組み合わせたり、ミニチュアやジオラマの小物として楽しんだりと、さまざまなシーンで活躍します！ レトロな雰囲気をそのまま詰め込んだ、遊び心あふれるミニチュアえんぴつけずりをぜひお楽しみください。 ラインナップは「 レッド 、ブルー 、イエロー 、ピンク 、ライトブルー 」の全5種。",
-    "lineup": [
-      "レッド",
-      "ブルー",
-      "イエロー",
-      "ピンク",
-      "ライトブルー"
-    ],
-    "description": "キタンクラブから、えんぴつけずり森の家をテーマにしたミニチュアマスコットがカプセルトイとして登場しています。全5種のラインナップで、価格は1回500円です。えんぴつけずり森の家のグッズとして、カプセルトイ売り場で展開されており、現在発売中です。",
-    "thumb": "https://gachaimg.com/thumb/gacha-207b5e25.webp"
-  },
-  {
-    "id": "-hideseek--65061a22",
-    "name": "ファンタスティック・ビースト　ニフラー Hide&Seek かくれんぼフィギュア",
-    "brand": "ハリー・ポッター",
-    "brandSlug": "harrypotter",
-    "price": 400,
-    "types": 3,
-    "releaseWeek": "発売中",
-    "color": "#dd99e5",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903120_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y903120_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903120",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "小物などで顔をかくしているタカラトミーアーツオリジナルの「Hide&Seekかくれんぼフィギュア」に、映画『ファンタスティック・ビースト』の魔法生物「ニフラー」が仲間入り。劇中に登場する小物でかくれんぼをする、かわいいポーズに注目です。本体サイズは高さ約4.3cm。ラインナップは「ガリオン硬貨」「血の誓いペンダント」「ダンブルドアのネクタイ」の全3種。",
-    "lineup": [
-      "ガリオン硬貨",
-      "血の誓いペンダント",
-      "ダンブルドアのネクタイ"
-    ],
-    "thumb": "https://gachaimg.com/thumb/-hideseek--65061a22.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-13",
-    "rakutenThumbCands": [
-      "205a71dc",
-      "4103be56",
-      "5ff02da4",
-      "631bcbc6",
-      "7cd0262c",
-      "97e4177e"
-    ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/13963911/imgrc0134977036.jpg?_ex=400x400",
-    "description": "世界的な人気を誇る小説・映画シリーズ「ハリー・ポッター」に登場するニフラーをモチーフにしたカプセルトイが、タカラトミーアーツより登場しています。「ファンタスティック・ビースト　ニフラー Hide&Seek かくれんぼフィギュア」は全3種のラインナップで、1回400円で楽しめます。すでに発売中です。"
-  },
-  {
-    "id": "gacha-34d73cb1",
-    "name": "トムとジェリー なかよくけんかしな　ニコイチマスコット",
-    "brand": "トムとジェリー",
-    "brandSlug": "tomjerry",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#e599a4",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y904806_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y904806_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y904806",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "透明成形のカラフルなトムとジェリーが、2体セットになった豪華なマスコットです。トムとジェリーの関係性をイメージしたポージングで、持ち物につけやすいキーリングもついています。本体サイズは高さ約4cm。ラインナップは「A」「B」「C」「D」の全4種。",
-    "lineup": [
-      "A",
-      "B",
-      "C",
-      "D"
-    ],
-    "description": "世界中で人気の猫と鼠のドタバタコメディ「トムとジェリー」のカプセルトイが、タカラトミーアーツより登場しています。商品名は「トムとジェリー なかよくけんかしな　ニコイチマスコット」で、全4種のラインナップです。価格は1回400円で、現在発売中です。",
-    "thumb": "https://gachaimg.com/thumb/gacha-34d73cb1.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/capsuletoy/13963911/imgrc0134905848.jpg?_ex=400x400"
-  },
-  {
-    "id": "-85th--3157aa98",
-    "name": "おさるのジョージ 85th ハートフィギュア",
-    "brand": "おさるのジョージ",
-    "brandSlug": "george",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#99afe5",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905896_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905896_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905896",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "2026年で誕生85周年を迎えた『おさるのジョージ』。こちらのアニバーサリーイヤーをお祝いする、ハートをモチーフにした日本限定の記念アートがフィギュアになりました。ツヤツヤなハートがポイントで、飾るだけでハッピーな気分になれるハズです♪　本体サイズは高さ約4cm。ラインナップは「ふうせん」「帽子」「クッション」「ビッグハート」の全4種。",
-    "lineup": [
-      "ふうせん",
-      "帽子",
-      "クッション",
-      "ビッグハート"
-    ],
-    "description": "世界的な人気を誇る絵本・アニメ「おさるのジョージ」をモチーフにしたカプセルトイ、「おさるのジョージ 85th ハートフィギュア」がタカラトミーアーツより登場しています。価格は1回400円で、全4種の展開です。現在発売中で、ガチャガチャ店舗などで購入できます。",
-    "thumb": "https://gachaimg.com/thumb/-85th--3157aa98.webp",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-yuyou/cabinet/2609/g260950s01t.jpg?_ex=400x400"
-  },
-  {
-    "id": "gacha-66556360",
-    "name": "ベイマックス ぷくちゃーむ",
-    "brand": "ディズニー",
-    "brandSlug": "disney",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#CE93D8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905964_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905964_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905964",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "ガチャから新シリーズ「ぷくちゃーむ」が誕生。ぷっくりした『ベイマックス』のツヤっとクリアなフィギュアで、クリア仕様のシリコンバンドも付いた豪華仕様です。バッグやリュックにつけて、いつでも一緒にお出かけできます。本体サイズは約3.2〜4.2cm。ラインナップは「ベイマックスA」「ベイマックスB」「ベイマックスC」「ベイマックスD」の全4種。",
-    "size": "約3.2〜4.2cm",
-    "lineup": [
-      "ベイマックスA",
-      "ベイマックスB",
-      "ベイマックスC",
-      "ベイマックスD"
-    ],
-    "description": "タカラトミーアーツから、ディズニー作品に登場するキャラクターをモチーフにしたカプセルトイ「ベイマックス ぷくちゃーむ」が登場します。ディズニーは世界中で親しまれているアニメーション作品を数多く手がけるブランドとして知られています。価格は1回400円で、全4種のラインナップです。発売は9月28日の週を予定しています。",
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-13",
-    "rakutenThumbCands": [
-      "02b10a08",
-      "08ba5aab",
-      "187236f9",
-      "2d672719",
-      "d0f69d0f",
-      "f954bf82"
-    ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/toysprime/cabinet/system202607-12/imgrc0109277164.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/gacha-66556360.webp"
-  },
-  {
-    "id": "hahahafig-2-657ff7e2",
-    "name": "HAHAHA!Fig. ズートピア2",
-    "brand": "ディズニー",
-    "brandSlug": "disney",
-    "price": 400,
-    "types": 4,
-    "releaseWeek": "発売中",
-    "color": "#CE93D8",
-    "hot": false,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907005_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907005_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907005",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "今にも\"HAHAHA!\"と笑い声が聞こえてきそうな、笑顔あふれる表情がコンセプトのオリジナリフィギュアシリーズに、ディズニー映画『ズートピア2』が仲間入り。ボリュームあるサイズ感と、個性たっぷりの表情やポーズに注目です。本体サイズは約4〜5cm。ラインナップは「ニック・ワイルド」「ジュディ・ホップス」「ゲイリー」「ニブルズ」の全4種。",
-    "size": "約4〜5cm",
-    "lineup": [
-      "ニック・ワイルド",
-      "ジュディ・ホップス",
-      "ゲイリー",
-      "ニブルズ"
-    ],
-    "description": "タカラトミーアーツより、ディズニー作品を題材にしたカプセルトイ「HAHAHA!Fig. ズートピア2」が登場します。ディズニーは世界中で親しまれるアニメーション作品として知られています。価格は1回400円で、全4種のラインナップが用意されています。発売時期は9月28日週を予定しています。",
-    "rakutenThumbChecked": true,
-    "rakutenThumbCheckedAt": "2026-10-13",
-    "rakutenThumbCands": [
-      "05ebde4f",
-      "218d0d1d",
-      "4748ecd6",
-      "9a44c3cf",
-      "f778ffca",
-      "ffd79ab7"
-    ],
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/ssstore/cabinet/12291318/imgrc0192838020.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/hahahafig-2-657ff7e2.webp"
-  },
-  {
-    "id": "gacha-79031507",
-    "name": "ぷにるんず×サンリオキャラクターズ ぷっくりクリアガチャマスコット",
-    "brand": "サンリオ",
-    "brandSlug": "sanrio",
-    "price": 300,
-    "types": 5,
-    "releaseWeek": "発売中",
-    "color": "#F06292",
-    "hot": true,
-    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907852_b.jpg",
-    "images": [
-      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907852_b.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907852",
-    "source": "タカラトミーアーツ公式",
-    "collectedAt": "2026-09-24T08:16:25.193Z",
-    "officialDescription": "「ぷにるんず」と「サンリオキャラクターズ」が、半立体のぷっくりクリアマスコットになりました。シリコンリングとカニカン付きの仕様で、傘やペットボトルなどにつけることも可能です。本体サイズは高さ約2.3cm。ラインナップは「あいるん&times;ハローキティ」「らぶるん&times;マイメロディ」「うるるん&times;シナモロール」「えねるん&times;ポムポムプリン」「くーるん&times;クロミ」の全5種。",
-    "lineup": [
-      "あいるん&times;ハローキティ",
-      "らぶるん&times;マイメロディ",
-      "うるるん&times;シナモロール",
-      "えねるん&times;ポムポムプリン",
-      "くーるん&times;クロミ"
-    ],
-    "description": "タカラトミーアーツから、サンリオキャラクターズとぷにるんずがコラボしたカプセルトイ「ぷにるんず×サンリオキャラクターズ ぷっくりクリアガチャマスコット」が登場しています。サンリオはハローキティなどで知られる人気キャラクターブランドで、全5種のラインナップとなっています。価格は1回300円で、現在発売中です。",
-    "rakutenThumbChecked": true,
-    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/032104/g-5le20019ie-006.jpg?_ex=400x400",
-    "thumb": "https://gachaimg.com/thumb/gacha-79031507.webp"
   }
 ]
