@@ -957,7 +957,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "スヌーピー",
-    "types": 6
+    "types": null
   },
   {
     "title": "クレヨンしんちゃん ミニチュアパッケージコレクション２",
@@ -2997,7 +2997,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "アイカツ",
-    "types": 6
+    "types": null
   },
   {
     "title": "テレタビーズ カラふるリングチャーム",
@@ -3933,7 +3933,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "とっとこハム太郎",
-    "types": 5
+    "types": null
   },
   {
     "title": "プリキュアオールスターズ なりきりプリキュアDX3～ファイトコレクション～",
@@ -4413,7 +4413,7 @@
     "price": 550,
     "releaseWeek": "2026年12月 第2週",
     "brand": "ガンダム",
-    "types": 5
+    "types": null
   },
   {
     "title": "コジコジ ふわふわめじるしアクセサリー",
@@ -6768,6 +6768,30 @@
     "types": 6
   },
   {
+    "title": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770070675000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_12.jpg"
+    ],
+    "price": 500,
+    "releaseWeek": "2026年12月 第4週",
+    "brand": "RIIZE",
+    "types": 6
+  },
+  {
     "title": "サンリオキャラクターズ えもかわカラフルマルチチャーム",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582770070811000",
     "source": "バンダイ公式",
@@ -7126,30 +7150,6 @@
     "releaseWeek": "2026年12月 第4週",
     "brand": "ノンタン",
     "types": 8
-  },
-  {
-    "title": "ミニモちゃん 巾着コレクション",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770094794000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262121_12.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "2026年12月 第4週",
-    "brand": "その他",
-    "types": 4
   },
   {
     "title": "ナルミヤキャラクターズ カラフルマルチチャーム",
@@ -7704,30 +7704,6 @@
     "types": 9
   },
   {
-    "title": "シャカシャカビーズチャーム RIIZE FANLIGHT ver.",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770070675000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_12.jpg"
-    ],
-    "price": 500,
-    "releaseWeek": "2026年12月 第4週",
-    "brand": "RIIZE",
-    "types": 6
-  },
-  {
     "title": "ドラえもん めじるしアクセサリー vol.3",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4570118184061000",
     "source": "バンダイ公式",
@@ -7776,6 +7752,30 @@
     "types": 6
   },
   {
+    "title": "森永乳業アイス めじるしアクセサリー",
+    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000",
+    "source": "バンダイ公式",
+    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_12.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年1月 第4週",
+    "brand": "森永乳業",
+    "types": null
+  },
+  {
     "title": "妖怪ウォッチ めじるしアクセサリー",
     "url": "https://gashapon.jp/products/detail.php?jan_code=4582769860638000",
     "source": "バンダイ公式",
@@ -7795,7 +7795,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000246978_12.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "妖怪ウォッチ",
     "types": 6
   },
@@ -7819,7 +7819,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_12.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "aespa",
     "types": 4
   },
@@ -7843,7 +7843,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_12.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "魔法騎士レイアース",
     "types": 3
   },
@@ -7867,7 +7867,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_12.jpg"
     ],
     "price": 300,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "その他",
     "types": 5
   },
@@ -7891,7 +7891,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262029_12.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "魔法使いの夜",
     "types": 5
   },
@@ -7915,7 +7915,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262799_12.jpg"
     ],
     "price": 400,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "黒子のバスケ",
     "types": 5
   },
@@ -7939,33 +7939,9 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_12.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "その他",
     "types": 6
-  },
-  {
-    "title": "森永乳業アイス めじるしアクセサリー",
-    "url": "https://gashapon.jp/products/detail.php?jan_code=4582770140705000",
-    "source": "バンダイ公式",
-    "imageUrl": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_12.jpg"
-    ],
-    "price": 300,
-    "releaseWeek": "2027年1月 第2週",
-    "brand": "森永乳業",
-    "types": 7
   },
   {
     "title": "【バンダイナムコアミューズメント限定】機動戦士ガンダム MSメカニカルバスト ストライクフリーダムガンダム SPECIAL",
@@ -7987,7 +7963,7 @@
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_12.jpg"
     ],
     "price": 500,
-    "releaseWeek": "2027年1月 第2週",
+    "releaseWeek": "2027年1月 第4週",
     "brand": "ガンダム",
     "types": 3
   },
@@ -13892,6 +13868,19 @@
     "releaseWeek": "2026年12月 下旬",
     "brand": "その他",
     "types": 3
+  },
+  {
+    "title": "とある暗部の少女共棲 ぷちアクリルスタンド",
+    "url": "https://capsule.bushiroad-creative.com/product/10418/",
+    "source": "ブシロードクリエイティブ公式",
+    "imageUrl": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/16103001/toaru_a_acst_pop_fso-1280x1280.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/16103001/toaru_a_acst_pop_fso-1280x1280.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2027年1月 下旬",
+    "brand": "その他",
+    "types": 5
   },
   {
     "title": "ころんとシリーズ サモエドアピるチャーム",

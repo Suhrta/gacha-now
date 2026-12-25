@@ -2115,26 +2115,6 @@
       "count": 576
     }
   },
-  "wiggle-wiggle--422bc014": {
-    "sig": "wiggle wiggle カラフルマルチチャーム|6|r",
-    "checkedAt": 1797844220310,
-    "compset": {
-      "q": "カラフルマルチチャーム ガチャ コンプ",
-      "count": 45
-    }
-  },
-  "-reload-vol1-2ab3bbbc": {
-    "sig": "ダンガンロンパ１・２ Reload　カプセルラバーキーホルダー vol.1|6|p",
-    "checkedAt": 1797844220310,
-    "compset": {
-      "q": "カプセルラバーキーホルダー ガチャ コンプ",
-      "count": 63
-    },
-    "preorder": {
-      "q": "カプセルラバーキーホルダー ガチャ 予約",
-      "count": 8
-    }
-  },
   "gacha-5a9d8bbb": {
     "sig": "続・土下座 マーカーチャーム|8|r",
     "checkedAt": 1797930611570,
@@ -2781,7 +2761,7 @@
   },
   "gundam-hololive-production-1-0f241071": {
     "sig": "GUNDAM × hololive production カプセルラバーマスコット1|6|r",
-    "checkedAt": 1796980118228,
+    "checkedAt": 1798190665916,
     "compset": {
       "q": "カプセルラバーマスコット ガチャ コンプ",
       "count": 164
@@ -5917,7 +5897,7 @@
   },
   "gacha-2129bb4f": {
     "sig": "猫と金魚 ～其の二～｜株式会社キタンクラブ|4|r",
-    "checkedAt": 1796951324310,
+    "checkedAt": 1798190665916,
     "compset": {
       "q": "ねこ・猫 ガチャ コンプ",
       "count": 4
@@ -7961,6 +7941,18 @@
     "preorder": {
       "q": "アイカツ ガチャ 予約",
       "count": 5
+    }
+  },
+  "gacha-6ff0c261": {
+    "sig": "とある暗部の少女共棲 ぷちアクリルスタンド|5|p",
+    "checkedAt": 1798190665916,
+    "compset": {
+      "q": "ぷちアクリルスタンド ガチャ コンプ",
+      "count": 29
+    },
+    "preorder": {
+      "q": "とある暗部の少女共棲 予約",
+      "count": 63
     }
   }
 }

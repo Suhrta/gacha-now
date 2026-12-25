@@ -1,5 +1,26 @@
 [
   {
+    "id": "gacha-6ff0c261",
+    "name": "とある暗部の少女共棲 ぷちアクリルスタンド",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月 下旬",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/16103001/toaru_a_acst_pop_fso-1280x1280.jpg",
+    "images": [
+      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/12/16103001/toaru_a_acst_pop_fso-1280x1280.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10418/",
+    "source": "ブシロードクリエイティブ公式",
+    "collectedAt": "2026-12-25T09:23:03.287Z",
+    "officialDescription": "TVアニメ『とある暗部の少女共棲』よりぷちアクリルスタンドが登場！",
+    "thumb": "https://gachaimg.com/thumb/gacha-6ff0c261.webp"
+  },
+  {
     "id": "gacha-2c7df4be",
     "name": "アイカツ！アンコールクリアファイルコレクション",
     "brand": "アイカツ",
@@ -1514,7 +1535,7 @@
       "d077e9f3"
     ],
     "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/noris-collection/cabinet/items1782502485/7740635311348706083.jpg?_ex=400x400",
-    "description": "スタンド・ストーンズより、人気コミック・アニメ「鬼滅の刃」をモチーフにしたカプセルトイ「おねむたん 鬼滅の刃 拾参ノ型」が登場です。1回400円で遊べるガチャガチャとして、現在稼働中の店舗やオンラインで入手できます。"
+    "description": "人気漫画・アニメ「鬼滅の刃」のキャラクターをモチーフにしたカプセルトイ「おねむたん 鬼滅の刃 拾参ノ型」がスタンド・ストーンズより展開されています。ガチャガチャ1回の価格は400円で、現在発売中です。"
   },
   {
     "id": "gacha-581c9bc2",
@@ -2024,7 +2045,7 @@
       "f9a80062"
     ],
     "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0126715443.jpg?_ex=400x400",
-    "description": "エスケイジャパンより、Butterbearのアクリルゆらゆらマーカーがガチャガチャに登場しています。1回400円で全5種がラインナップされており、現在発売中です。カプセルトイとして店頭で展開されています。"
+    "description": "エスケイジャパンより、Butterbearをモチーフにしたアクリルゆらゆらマーカーがカプセルトイに登場しています。全5種がラインナップされ、価格は1回400円です。現在発売中で、各種のコンプリートを目指して回すことができます。"
   },
   {
     "id": "-vol3-43eb65df",
@@ -3605,7 +3626,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131499.html",
     "preorderDeadline": "2026-10-26",
-    "description": "格闘漫画「刃牙」シリーズのカプセルトイとして、バンダイより「刃牙 すわらせ隊ッッ!!弐」が登場します。全4種のラインナップで、価格は1回500円です。発売時期は2月下旬が予定されています。"
+    "description": "格闘漫画「刃牙」のキャラクターたちをモチーフにしたカプセルトイ「刃牙 すわらせ隊ッッ!!弐」がバンダイより登場します。価格は1回500円で、全4種の展開です。発売時期は2月下旬が予定されています。"
   },
   {
     "id": "gacha-5d8fd110",
@@ -3728,7 +3749,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131307.html",
     "preorderDeadline": "2026-10-25",
-    "description": "バンダイより「まちぼうけ」を題材にしたカプセルトイ、ニューダンガンロンパＶ３ まちぼうけが登場します。1回400円で、全4種がラインナップされます。発売は1月下旬を予定しています。"
+    "description": "人気作品「まちぼうけ」を題材にしたカプセルトイ「ニューダンガンロンパＶ３ まちぼうけ」がバンダイより登場します。価格は1回400円で、全4種がラインナップされています。発売は1月下旬を予定しています。ガチャガチャとして店頭に並ぶ機会をお待ちの方は、発売時期の目安としてご確認ください。"
   },
   {
     "id": "riize-little-riize-ver-69ca1e62",
@@ -4433,7 +4454,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769744600.html",
     "preorderDeadline": "2026-11-24",
-    "description": "人気法廷バトルゲーム「逆転裁判」のカプセルトイとして、バンダイから「逆転裁判 サウンドロップ」が登場します。全5種のラインナップで、1回の価格は500円です。発売時期は3月下旬を予定しています。"
+    "description": "人気法廷バトルゲームとして知られる「逆転裁判」をテーマにしたカプセルトイが、バンダイより登場します。「逆転裁判 サウンドロップ」は全5種のラインナップで、1回500円で楽しめます。発売は3月下旬を予定しています。"
   },
   {
     "id": "-blue-archive-02-0524d9f8",
@@ -5334,7 +5355,7 @@
     "sourceUrl": "https://www.peanuts-club.co.jp/2026/11/10/13353/",
     "source": "ピーナッツクラブ公式",
     "collectedAt": "2026-12-17T00:09:51.477Z",
-    "description": "ピーナッツクラブより、ほのぼののアクリルマーカーチャームがカプセルトイに登場しています。1回の価格は300円で、現在発売中です。"
+    "description": "ピーナッツクラブより、ほのぼののアクリルマーカーチャームがカプセルトイで登場しています。1回300円で、現在発売中です。"
   },
   {
     "id": "gacha-4fca6ce8",
@@ -5999,7 +6020,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095180.html",
     "preorderDeadline": "2026-12-23",
-    "description": "バンダイのカプセルトイとして登場する「よつばと！ まちぼうけ ～よつばの場合～」は、全5種のラインナップで展開されます。1回の価格は400円で、4月下旬に発売が予定されています。"
+    "description": "バンダイより展開されるカプセルトイ「よつばと！ まちぼうけ ～よつばの場合～」は、全5種のラインナップで登場します。1回400円で、4月下旬の発売が予定されています。"
   },
   {
     "id": "dual-face-kamen-rider-vol2-00c0adfe",
@@ -6719,7 +6740,7 @@
     "brandSlug": "gundam",
     "price": 500,
     "types": 3,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#78909C",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263041_1.jpg",
@@ -7101,7 +7122,7 @@
     ],
     "rakutenThumbMisses": 1,
     "thumb": "https://gachaimg.com/thumb/momorei--6fd2dcca.webp",
-    "description": "タカラトミーアーツから展開されているカプセルトイ「MOMOREI フェイスきんちゃく」です。MOMOREIのフェイスをモチーフにしたきんちゃくが全4種のラインナップで登場し、1回500円で楽しめます。現在ガチャガチャにて発売中です。"
+    "description": "タカラトミーアーツから、MOMOREIをモチーフにしたきんちゃくがカプセルトイとして登場しました。「MOMOREI フェイスきんちゃく」というタイトルで展開されており、価格は1回500円、全4種のラインナップとなっています。現在発売中です。"
   },
   {
     "id": "gacha-2129bb4f",
@@ -7520,7 +7541,7 @@
     "brandSlug": "kuroko",
     "price": 400,
     "types": 5,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#99e5cc",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262799_1.jpg",
@@ -8001,7 +8022,7 @@
     "brandSlug": "other",
     "price": 500,
     "types": 6,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#e5b499",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262551_2.jpg",
@@ -9931,7 +9952,7 @@
     "brandSlug": "yokaiwatch",
     "price": 300,
     "types": 6,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#99dae5",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000246978_1.jpg",
@@ -10063,7 +10084,7 @@
     "brandSlug": "rayearth",
     "price": 500,
     "types": 3,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#99d5e5",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262032_1.jpg",
@@ -10557,7 +10578,7 @@
     "brandSlug": "mahoyo",
     "price": 400,
     "types": 5,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#e599d1",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262029_1.jpg",
@@ -11316,7 +11337,7 @@
     "brandSlug": "morinagamilk",
     "price": 300,
     "types": 7,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#bd99e5",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000262007_1.jpg",
@@ -13962,7 +13983,7 @@
     "brandSlug": "aespa",
     "price": 400,
     "types": 4,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#99d6e5",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256980_2.jpg",
@@ -13995,7 +14016,7 @@
     "brandSlug": "other",
     "price": 300,
     "types": 5,
-    "releaseWeek": "1月 第2週",
+    "releaseWeek": "1月 第4週",
     "color": "#e5b499",
     "hot": false,
     "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000259592_1.jpg",
@@ -14912,7 +14933,7 @@
     "collectedAt": "2026-11-26T09:11:54.148Z",
     "officialDescription": "「ゆめみるまなざし」がコンセプトのぬいぐるみシリーズ「ゆめぬい」に、TVアニメ「薫る花は凛と咲く」のキャラクターが登場！",
     "thumb": "https://gachaimg.com/thumb/tv--688f7669.webp",
-    "description": "TVアニメ「薫る花は凛と咲く」のゆめぬいがカプセルトイに登場しました。全6種のラインナップで、価格は1回500円です。ブシロードクリエイティブより発売中で、ガチャガチャ取扱店にて入手できます。"
+    "description": "TVアニメ「薫る花は凛と咲く」のゆめぬいがカプセルトイに登場しました。1回500円で全6種がラインナップされており、現在ガチャガチャにて発売中です。"
   },
   {
     "id": "putitto--6b4ed956",
@@ -20064,9 +20085,9 @@
     "releaseWeek": "発売中",
     "color": "#9de599",
     "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_1.jpg",
     "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_1.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_2.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_3.jpg",
       "https://bandai-a.akamaihd.net/bc/img/model/b/1000256981_4.jpg",
@@ -29164,7 +29185,7 @@
     "collectedAt": "2026-10-01T01:46:08.270Z",
     "officialDescription": "飼い主に”いたずら”するねこちゃんの可愛い様子をフィギュア化！ねこちゃあぁぁん達の、自由気ままな思わずきゅんとくる仕草を再現♪",
     "ageRating": "15才以上",
-    "description": "バンダイが展開する「猫ちゃあぁぁん」シリーズから、カプセルトイ「いたずらねこちゃあぁぁん」が登場しています。全5種のラインナップで、価格は1回300円です。現在発売中となっています。"
+    "description": "バンダイが手がける猫ちゃあぁぁんシリーズのカプセルトイとして、いたずらねこちゃあぁぁんが登場しました。1回300円で全5種がラインナップされており、現在ガチャガチャとして発売中です。"
   },
   {
     "id": "gacha-6cfedb3e",
@@ -31501,60 +31522,5 @@
     ],
     "description": "キタンクラブから展開されている「昭和レトロライト」シリーズの新作として、「ばあちゃんちの昭和レトロライト」がカプセルトイで登場しました。懐かしさを感じさせる雰囲気を扱うシリーズとして知られており、今回は全4種のラインナップで、価格は1回500円です。現在、ガチャガチャとして発売中です。",
     "thumb": "https://gachaimg.com/thumb/gacha-4916d7c1.webp"
-  },
-  {
-    "id": "wiggle-wiggle--422bc014",
-    "name": "wiggle wiggle カラフルマルチチャーム",
-    "brand": "wiggle wiggle",
-    "brandSlug": "wigglewiggle",
-    "price": 400,
-    "types": 6,
-    "releaseWeek": "発売中",
-    "color": "#e599a3",
-    "hot": false,
-    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_1.jpg",
-    "images": [
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_1.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_2.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_3.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_4.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_5.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_6.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_7.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_8.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_9.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_10.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_11.jpg",
-      "https://bandai-a.akamaihd.net/bc/img/model/b/1000256797_12.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770053777000",
-    "source": "バンダイ公式",
-    "collectedAt": "2026-09-25T08:42:49.164Z",
-    "officialDescription": "韓国発の大人気ライフスタイルブランド「wiggle wiggle」のガシャポン商品第2弾が登場！",
-    "ageRating": "15才以上",
-    "description": "バンダイのカプセルトイとして展開されている「wiggle wiggle カラフルマルチチャーム」は、全6種のラインナップで1回400円で楽しめます。wiggle wiggleは幅広い層に親しまれているブランドで、カラフルなデザインが特徴的なチャームシリーズです。現在発売中で、店頭のガチャガチャコーナーなどで取り扱われています。"
-  },
-  {
-    "id": "-reload-vol1-2ab3bbbc",
-    "name": "ダンガンロンパ１・２ Reload　カプセルラバーキーホルダー vol.1",
-    "brand": "ダンガンロンパ",
-    "brandSlug": "danganronpa",
-    "price": 300,
-    "types": 6,
-    "releaseWeek": "1月 下旬",
-    "color": "#dfe599",
-    "hot": false,
-    "img": "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/09/25154402/dangan12Re_rubberkey_vol1_POP_re.jpg",
-    "images": [
-      "https://capsule.bushiroad-creative.com/wordpress/wp-content/uploads/2026/09/25154402/dangan12Re_rubberkey_vol1_POP_re.jpg"
-    ],
-    "affiliateUrl": "#",
-    "sourceUrl": "https://capsule.bushiroad-creative.com/product/10175/",
-    "source": "ブシロードクリエイティブ公式",
-    "collectedAt": "2026-09-25T08:42:49.167Z",
-    "officialDescription": "「ダンガンロンパ１・２ Reload」 より、カプセルラバーキーホルダーが登場！",
-    "thumb": "https://gachaimg.com/thumb/-reload-vol1-2ab3bbbc.webp",
-    "description": "人気ゲーム・アニメ作品「ダンガンロンパ」のカプセルラバーキーホルダーが、ガチャガチャに登場します。「ダンガンロンパ１・２ Reload」をモチーフにしたvol.1として展開され、全6種のラインナップで1回300円です。発売は1月下旬を予定しており、ブシロードクリエイティブからの登場です。"
   }
 ]
