@@ -3369,6 +3369,21 @@
     "enrichedAt": 1796256553510
   },
   {
+    "id": "shokugan-4570117927836000",
+    "name": "ぺらグミ 星のカービィ",
+    "officialUrl": "https://www.bandai.co.jp/candy/products/2027/4570117927836000.html",
+    "jan": "4570117927836",
+    "releaseYm": "2027-01",
+    "releaseDay": 25,
+    "releaseKind": "sale",
+    "collectedAt": "2026-12-26T00:11:07.901Z",
+    "price": 180,
+    "priceTaxIn": 194,
+    "enrichedAt": 1798243870954,
+    "cleanImageCheckedAt": "2026-12-26",
+    "cleanImageCands": []
+  },
+  {
     "id": "shokugan-4570117933936000",
     "name": "どうぶつの森 チョコボックス ボックスフィギュアコレクション",
     "officialUrl": "https://www.bandai.co.jp/candy/products/2027/4570117933936000.html",
