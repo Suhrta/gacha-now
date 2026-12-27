@@ -1461,7 +1461,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第3週",
     "brand": "よこみぞゆり",
-    "types": null
+    "types": 6
   },
   {
     "title": "まちぼうけ ダイナーの場合",
@@ -3117,7 +3117,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "ソニック",
-    "types": 4
+    "types": null
   },
   {
     "title": "おジャ魔女どれみ めじるしアクセサリー ポロンタップver.2",
@@ -3789,7 +3789,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "フリーレン",
-    "types": 10
+    "types": null
   },
   {
     "title": "コンタック カラフルマルチチャーム",
@@ -7893,7 +7893,7 @@
     "price": 400,
     "releaseWeek": "2027年1月 第4週",
     "brand": "魔法使いの夜",
-    "types": null
+    "types": 5
   },
   {
     "title": "黒子のバスケ ねむらせ隊",
