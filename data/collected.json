@@ -765,7 +765,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第2週",
     "brand": "Lil ala mode",
-    "types": 5
+    "types": null
   },
   {
     "title": "まちぼうけ 冬の場合 その2",
@@ -2421,7 +2421,7 @@
     "price": 500,
     "releaseWeek": "2026年11月 第3週",
     "brand": "ちいかわ",
-    "types": 6
+    "types": null
   },
   {
     "title": "仮面ライダーマイス GPライダーエグズ03",
@@ -3117,7 +3117,7 @@
     "price": 400,
     "releaseWeek": "2026年11月 第4週",
     "brand": "ソニック",
-    "types": null
+    "types": 4
   },
   {
     "title": "おジャ魔女どれみ めじるしアクセサリー ポロンタップver.2",
@@ -3789,7 +3789,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "フリーレン",
-    "types": null
+    "types": 10
   },
   {
     "title": "コンタック カラフルマルチチャーム",
@@ -7389,7 +7389,7 @@
     "price": 500,
     "releaseWeek": "2026年12月 第4週",
     "brand": "VIRUSWEETS",
-    "types": 6
+    "types": null
   },
   {
     "title": "銀魂 ねむらせ隊2",
