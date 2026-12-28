@@ -3933,7 +3933,7 @@
     "price": 300,
     "releaseWeek": "2026年11月 第4週",
     "brand": "とっとこハム太郎",
-    "types": 5
+    "types": null
   },
   {
     "title": "プリキュアオールスターズ なりきりプリキュアDX3～ファイトコレクション～",
@@ -6885,7 +6885,7 @@
     "price": 300,
     "releaseWeek": "2026年12月 第4週",
     "brand": "たまごっち",
-    "types": null
+    "types": 6
   },
   {
     "title": "学園アイドルマスター ねむらせ隊",
@@ -8826,6 +8826,19 @@
     "types": 4
   },
   {
+    "title": "ニャンちゅう めじるしガチャマスコット2",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y906909",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y906909_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y906909_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 28日週",
+    "brand": "ニャンちゅう",
+    "types": 5
+  },
+  {
     "title": "肩ズンFig. 僕のヒーローアカデミア 敵＜ヴィラン＞",
     "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907333",
     "source": "タカラトミーアーツ公式",
@@ -8888,6 +8901,19 @@
     "price": 400,
     "releaseWeek": "2026年12月 28日週",
     "brand": "きかんしゃトーマス",
+    "types": 6
+  },
+  {
+    "title": "ミスター＆ミセス・ポテトヘッド ぷっくりドロップ めじるしガチャマスコット",
+    "url": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912467",
+    "source": "タカラトミーアーツ公式",
+    "imageUrl": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912467_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912467_b.jpg"
+    ],
+    "price": 300,
+    "releaseWeek": "2026年12月 28日週",
+    "brand": "ディズニー",
     "types": 6
   },
   {
