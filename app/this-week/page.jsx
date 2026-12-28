@@ -9,9 +9,11 @@ import { sortProducts } from "../../lib/product-status";
 // 週が替わるので、ビルド時の固定にせず1時間ごとに作り直す
 export const revalidate = 3600;
 
+const fmtDay = (d) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
+
 function rangeInfo() {
   const { start, end } = getThisWeekRange();
-  const f = (d) => `${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
+  const f = fmtDay;
   return {
     label: `${f(start)}〜${f(end)}`,
     startYm: `${start.getUTCFullYear()}-${String(start.getUTCMonth() + 1).padStart(2, "0")}`,
@@ -36,6 +38,12 @@ export default function ThisWeekPage() {
   const { label, startYm, nextYm, startMonth } = rangeInfo();
   const items = sortProducts(
     products.filter((p) => isReleasingThisWeek(p)),
+    "new"
+  );
+  const nextRange = getThisWeekRange(new Date(), 1);
+  const nextLabel = `${fmtDay(nextRange.start)}〜${fmtDay(nextRange.end)}`;
+  const nextItems = sortProducts(
+    products.filter((p) => isReleasingThisWeek(p, new Date(), 1)),
     "new"
   );
   const chip =
@@ -78,6 +86,18 @@ export default function ThisWeekPage() {
               来週以降の発売予定はこちら
             </Link>
           </div>
+        )}
+
+        {nextItems.length > 0 && (
+          <section className="mt-8 relative z-[1]">
+            <h2 className="text-sm font-bold text-brand-text mb-1 px-1">
+              来週発売のガチャガチャ（{nextLabel}）
+            </h2>
+            <div className="font-pixel text-[10px] text-brand-sub mb-2.5 px-1 relative">
+              {nextItems.length}けん
+            </div>
+            <ThisWeekList items={nextItems} />
+          </section>
         )}
 
         <section className="mt-10 px-1 relative z-[1]">
