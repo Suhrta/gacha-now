@@ -1,5 +1,892 @@
 [
   {
+    "id": "gacha-2a8f6085",
+    "name": "パラッパラッパー めじるしアクセサリー",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "未定",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_1.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000264111_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582769867309000",
+    "source": "バンダイ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "1990年代後半にゲームソフトが発売されるやいなや、爆発的ブームを巻き起こした「パラッパラッパー」のなかまたちが、大人気めじるしアクセサリーになって登場♪",
+    "ageRating": "15才以上"
+  },
+  {
+    "id": "skzoo--2f27b3b7",
+    "name": "SKZOO フーディースタイルフィギュア",
+    "brand": "SKZOO",
+    "brandSlug": "skzoo",
+    "price": 500,
+    "types": 8,
+    "releaseWeek": "未定",
+    "color": "#99abe5",
+    "hot": false,
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_2.jpg",
+    "images": [
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258042_12.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770068238000",
+    "source": "バンダイ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "Stray Kids公式キャラクターの『SKZOO』の新商品がガシャポンに登場！ガシャポンオリジナルのフーディーでポーズを決める姿がかわいい！全種台座付属で並べて飾れます♪",
+    "ageRating": "15才以上",
+    "description": "人気キャラクターをデフォルメしたSKZOOをモチーフに、バンダイからカプセルトイ「SKZOOフーディースタイルフィギュア」が登場します。全8種のラインナップで、価格は1回500円です。発売時期は現時点では未定となっており、続報が待たれる状況です。"
+  },
+  {
+    "id": "mother2--01769026",
+    "name": "MOTHER2 スタンドフィギュア",
+    "brand": "MOTHER2",
+    "brandSlug": "mother2",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月 4日週",
+    "color": "#d599e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y089572_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y089572_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y089572",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "2014年に発売したアイテムが再び登場です！2024年に発売30周年を迎えた、ゲーム『MOTHER2』のキャラクターたちのスタンドフィギュア。おなじみのキャラクターたちが、ビッグサイズフィギュアとなって勢ぞろいしています。台座にはゲームのロゴがプリントされています。サイズは約3.5〜6.5cm。ラインナップは「ネス」「ポーラ」「ジェフ」「プー」「どせいさん」の全5種。",
+    "size": "約3.5〜6.5cm",
+    "lineup": [
+      "ネス",
+      "ポーラ",
+      "ジェフ",
+      "プー",
+      "どせいさん"
+    ],
+    "description": "人気RPGとして知られるMOTHER2をモチーフにしたカプセルトイが登場します。タカラトミーアーツより発売される「MOTHER2 スタンドフィギュア」は全5種のラインナップで、1回300円で楽しめます。発売時期は1月4日週が予定されています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "0894ecdf",
+      "3a6b606c",
+      "53605e16",
+      "7cecc83c",
+      "a577c957",
+      "f7f68807"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/diomart/cabinet/diopic/systempic104/b0dxd6lqk4-00.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/mother2--01769026.webp"
+  },
+  {
+    "id": "gacha-253d0c62",
+    "name": "スパイダーマン テラリウム",
+    "brand": "マーベル",
+    "brandSlug": "marvel",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月 4日週",
+    "color": "#a399e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905032_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905032_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905032",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "『スパイダーマン』の世界を詰め込んだ、おしゃれなテラリウムが登場。キャラクターたちの勇姿が手軽に情景付きで楽しめて、インテリアにも映えること間違いなしです。本体サイズは約4〜5cm。ラインナップは「スパイダーマン（ピーター・パーカー）」「スパイダーマン（マイルス・モラレス）」「ゴースト・スパイダー」「ヴェノム」の全4種。",
+    "size": "約4〜5cm",
+    "lineup": [
+      "スパイダーマン（ピーター・パーカー）",
+      "スパイダーマン（マイルス・モラレス）",
+      "ゴースト・スパイダー",
+      "ヴェノム"
+    ],
+    "description": "世界的人気を誇るマーベル作品からタカラトミーアーツより「スパイダーマン テラリウム」がカプセルトイとして登場します。全4種がラインナップされ、1回400円で販売されます。発売時期は1月4日週を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "2853e3bb"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/gacha-253d0c62.webp"
+  },
+  {
+    "id": "-part4-26716c0a",
+    "name": "スター・ウォーズ プラプラマスコット PART4",
+    "brand": "スター・ウォーズ",
+    "brandSlug": "starwars",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "1月 4日週",
+    "color": "#b599e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y905827_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y905827_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y905827",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "『スター・ウォーズ』のキャラクターたちがプラプラと揺れる、ボールチェーンつきマスコットの第4弾。今作も劇中のイメージを踏襲した\"リアル・デフォルメ\"スタイルで立体化されており、エピソード2で活躍したキャラクターたちがセレクトされています。本体サイズは約6cm。ラインナップは「アナキン・スカイウォーカー」「パドメ・アミダラ」「メイス・ウィンドゥ」「ドゥークー伯爵」「ジャンゴ・フェット」の全5種。",
+    "size": "約6cm",
+    "lineup": [
+      "アナキン・スカイウォーカー",
+      "パドメ・アミダラ",
+      "メイス・ウィンドゥ",
+      "ドゥークー伯爵",
+      "ジャンゴ・フェット"
+    ],
+    "description": "世界中で親しまれるSF映画「スター・ウォーズ」を題材にしたカプセルトイとして、タカラトミーアーツより「スター・ウォーズ プラプラマスコット PART4」が登場します。全5種のラインナップで、価格は1回400円。発売は1月4日週を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "97006638"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/-part4-26716c0a.webp"
+  },
+  {
+    "id": "peanuts--2447dbda",
+    "name": "PEANUTS ハートバルーンつながリングチャーム",
+    "brand": "スヌーピー",
+    "brandSlug": "snoopy",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#e5b699",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y099397_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y099397_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y099397",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "『PEANUTS』の仲間たちが、上下につながる「つながリングチャーム」になりました。風船に乗ってふわふわ浮かんでいる様子がかわいいマスコットで、ハートバルーンはツヤツヤ塗装です。シリコンリングとカニカン付き。サイズは約3.4〜4.7cm。ラインナップは「スヌーピー」「ウッドストック」「チャーリー・ブラウン」「スヌーピー＆ウッドストック」の全4種。",
+    "size": "約3.4〜4.7cm",
+    "lineup": [
+      "スヌーピー",
+      "ウッドストック",
+      "チャーリー・ブラウン",
+      "スヌーピー＆ウッドストック"
+    ],
+    "description": "リング同士をつなげて並べられるチャームシリーズから、長年親しまれている漫画作品スヌーピーをモチーフにした「PEANUTS ハートバルーンつながリングチャーム」が登場します。全4種がラインナップされ、カプセルトイは1回400円で楽しめます。発売は1月予定で、タカラトミーアーツから展開されるガチャガチャです。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "4be30a48"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/peanuts--2447dbda.webp"
+  },
+  {
+    "id": "fig-3-vol2-0ab1d7c8",
+    "name": "肩ズンFig. ペルソナ3 リロード　vol.2",
+    "brand": "ペルソナ",
+    "brandSlug": "persona",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#d499e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y901690_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y901690_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y901690",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が特徴的な「肩ズンFig.」シリーズに、「ペルソナ3 リロード」の第2弾が登場。個性豊かな表情やポーズでモデル化されており、全種類集めて飾りたくなるデザインです。サイズは高さ約5cm。ラインナップは「山岸 風花」「コロマル」「アイギス」「天田 乾」「荒垣 真次郎」の全5種。",
+    "lineup": [
+      "山岸 風花",
+      "コロマル",
+      "アイギス",
+      "天田 乾",
+      "荒垣 真次郎"
+    ],
+    "description": "人気ゲームシリーズ「ペルソナ」を題材にしたカプセルトイ「肩ズンFig. ペルソナ3 リロード vol.2」が登場します。肩にキャラクターが寄りかかるデザインでおなじみのシリーズ最新作で、全5種のラインナップです。価格は1回500円で、発売はタカラトミーアーツより1月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "1072d5d8",
+      "220bd4c9",
+      "97006638"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0123814809.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/fig-3-vol2-0ab1d7c8.webp"
+  },
+  {
+    "id": "fig--00f821d2",
+    "name": "肩ズンFig. カードキャプターさくら クリアカード編",
+    "brand": "カードキャプターさくら",
+    "brandSlug": "ccsakura",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#99a2e5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y903670_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y903670_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y903670",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が印象的な「肩ズンFig.」シリーズに、『カードキャプターさくら クリアカード編』が登場。ロケットビートの衣装の「さくら」と「小狼」、封印の獣の「ケルベロス」と「スピネル・サン」がモデル化されています。サイズは約5cm。ラインナップは「さくら」「小狼」「ケルベロス」「スピネル・サン」の全4種。",
+    "size": "約5cm",
+    "lineup": [
+      "さくら",
+      "小狼",
+      "ケルベロス",
+      "スピネル・サン"
+    ],
+    "description": "キャラクターが肩に寄りかかる姿を立体化する「肩ズンFig.」シリーズに、人気作品「カードキャプターさくら」のクリアカード編が登場します。全4種がラインナップされ、価格は1回500円、タカラトミーアーツより1月発売予定のカプセルトイです。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "0d26e3bc",
+      "1ab95845",
+      "97006638"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0128657830.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/fig--00f821d2.webp"
+  },
+  {
+    "id": "fig--74cd0e24",
+    "name": "肩ズンFig.  アオのハコ",
+    "brand": "アオのハコ",
+    "brandSlug": "aonohako",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#e5bf99",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907777_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907777_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907777",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が特徴的な「肩ズンFig.」シリーズに、TVアニメ『アオのハコ』が仲間入り。キャラクターの個性にあった、表情やポージングに注目です。本体サイズは高さ約5cm。ラインナップは「猪股大喜」「鹿野千夏」「蝶野雛」「守屋菖蒲」の全4種。",
+    "lineup": [
+      "猪股大喜",
+      "鹿野千夏",
+      "蝶野雛",
+      "守屋菖蒲"
+    ],
+    "description": "人気作品「アオのハコ」のキャラクターたちが肩にズンと寄りかかる姿を立体化した「肩ズンFig. アオのハコ」が、カプセルトイとして登場します。全4種がラインナップされ、1回400円で楽しめます。発売はタカラトミーアーツより1月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "0afd3fe1",
+      "0d26e3bc",
+      "97006638"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0125835073.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/fig--74cd0e24.webp"
+  },
+  {
+    "id": "drop-key-363bb2f4",
+    "name": "DROP KEY",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907791_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907791_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907791",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "星やリボン、月などをモチーフにした、クリッカーマスコットです。キーボードギミック付きで、カチカチと押して楽しめます。水色がかわいいクリア素材のボールチェーンタイプで、バッグなどにつけて持ち歩けます。本体サイズは約2cm。ラインナップは「ASTRASTAR」「STARGAZER」「FATALE」「REVERIEMOON」「SPOTLIGHT」の全5種。",
+    "size": "約2cm",
+    "lineup": [
+      "ASTRASTAR",
+      "STARGAZER",
+      "FATALE",
+      "REVERIEMOON",
+      "SPOTLIGHT"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "5568b0c4",
+      "9877d7ac",
+      "a68fa1fa",
+      "c2529f8f",
+      "c404c01b",
+      "fc58a8c2"
+    ],
+    "rakutenThumbMisses": 1,
+    "thumb": "https://gachaimg.com/thumb/drop-key-363bb2f4.webp"
+  },
+  {
+    "id": "fig--40887a4f",
+    "name": "肩ズンFig.  レミーのおいしいレストラン",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y907883_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y907883_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y907883",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が印象的な「肩ズンFig.」シリーズに、ディズニー＆ピクサー映画『レミーのおいしいレストラン』が初登場。「レミー」や「エミール」は、帽子やチーズを握りしめているポーズになっています。本体サイズは約2.9〜5.3cm。ラインナップは「レミー」「エミール」「アルフレッド・リングイニ」「アントン・イーゴ」の全4種。",
+    "size": "約2.9〜5.3cm",
+    "lineup": [
+      "レミー",
+      "エミール",
+      "アルフレッド・リングイニ",
+      "アントン・イーゴ"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "25df5e30",
+      "407ce615",
+      "97006638",
+      "b9eb590f",
+      "ddee4ea9"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0123585502.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/fig--40887a4f.webp"
+  },
+  {
+    "id": "butter-family--79be4414",
+    "name": "BUTTER Family めじるしガチャマスコット",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908569_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908569_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908569",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "韓国国内に多数の店舗を展開する大人気雑貨チェーン「BUTTER」のオリジナルキャラクター『BUTTER Family』が、「めじるしガチャマスコット」になりました。シリコンリングとカニカン付きで、傘やペットボトルなどにつければ自分用のマーカーとしても使えます。本体サイズは約3cm。ラインナップは「BUTTERGOON」「SCRABBIT」「MILK CAT」「BUTTERGOM」「MUNGSOMI」の全5種。",
+    "size": "約3cm",
+    "lineup": [
+      "BUTTERGOON",
+      "SCRABBIT",
+      "MILK CAT",
+      "BUTTERGOM",
+      "MUNGSOMI"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "6fa19860",
+      "97006638"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0128657828.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/butter-family--79be4414.webp"
+  },
+  {
+    "id": "fig-dgrayman-6cd9f708",
+    "name": "肩ズンFig. D.Gray-man",
+    "brand": "D.Gray-man",
+    "brandSlug": "dgrayman",
+    "price": 400,
+    "types": 3,
+    "releaseWeek": "1月",
+    "color": "#e5a199",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908903_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908903_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908903",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が印象的な「肩ズンFig.」シリーズに、大人気ダークファンタジー『D.Gray-man』が登場。作中とは異なる、リラックスした姿でモデル化されています。サイズは高さ約4.5cm。ラインナップは「アレン・ウォーカー」「神田ユウ」「ラビ」の全3種。",
+    "lineup": [
+      "アレン・ウォーカー",
+      "神田ユウ",
+      "ラビ"
+    ],
+    "description": "人気漫画を原作とするD.Gray-manのキャラクターたちが肩にズンと寄りかかる姿で立体化された、肩ズンFig.シリーズのカプセルトイです。価格は1回400円で、全3種のラインナップとなっています。タカラトミーアーツより1月に発売される予定です。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "55d877a6"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-isauto/cabinet/05911090/09890530/13259757/imgrc0198020672.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/fig-dgrayman-6cd9f708.webp"
+  },
+  {
+    "id": "gacha-46a0601b",
+    "name": "つながリングチャーム かみさまキツネとサラリーマン",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y908927_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y908927_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y908927",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "SNS総フォロワー26万人超の人気漫画『かみさまキツネとサラリーマン』が、カニカン付きの「つながリングチャーム」になりました。漫画家・ヤシン氏の描き下ろしポーズを立体化した、ガチャオリジナルの特別なデザインです。複数個集めると、たてに繋げて楽しめます。本体サイズは高さ約2.5cm。ラインナップは「ベニ」「キン」「シロ」「クロ」「スミハチ」の全5種。",
+    "lineup": [
+      "ベニ",
+      "キン",
+      "シロ",
+      "クロ",
+      "スミハチ"
+    ],
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [],
+    "thumb": "https://gachaimg.com/thumb/gacha-46a0601b.webp"
+  },
+  {
+    "id": "-dx-4c6e785f",
+    "name": "リロ＆スティッチ コスチュームフィギュアコレクションDX",
+    "brand": "ディズニー",
+    "brandSlug": "disney",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#CE93D8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909337_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909337_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909337",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "ディズニー映画『リロ＆スティッチ』の劇中に出てくる、いろいろなコスチューム姿の「スティッチ」をフィギュア化。スティッチのかわいらしい表情や動きのあるポーズが楽しめます。「ビーム」のビーム部分は、クリア素材で再現！サイズは約6.3cm。ラインナップは「スイミング」「フラダンス」「ビーム」「ウォッシャー」の全4種。",
+    "size": "約6.3cm",
+    "lineup": [
+      "スイミング",
+      "フラダンス",
+      "ビーム",
+      "ウォッシャー"
+    ],
+    "description": "世界中で愛されるディズニー作品「リロ＆スティッチ」のキャラクターたちをモチーフにしたカプセルトイ「リロ＆スティッチ コスチュームフィギュアコレクションDX」が登場します。タカラトミーアーツから発売されるこのシリーズは全4種で、1回400円で楽しめます。発売時期は1月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "220bd4c9",
+      "2853e3bb",
+      "97006638",
+      "f31a748e"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0128803862.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/-dx-4c6e785f.webp"
+  },
+  {
+    "id": "-dx-3f66990e",
+    "name": "バック・トゥ・ザ・フューチャー -ムービーアイテムコレクションDX-",
+    "brand": "バック・トゥ・ザ・フューチャー",
+    "brandSlug": "backtothefuture",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#99e5d9",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909375_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909375_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909375",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "映画『バック・トゥ・ザ・フューチャー』シリーズを彩ったアイテムが、リアルなミニチュアコレクションになりました。スケールトイとして楽しめるのはもちろん、劇中同様に光ったり、動かせたりするギミックが搭載されているものもあり、ファンに贈る究極のコレクションアイテムとなっています。サイズは約8.2cm。ラインナップは「バック・トゥ・ザ・フューチャー ヒルバレーの模型」「バック・トゥ・ザ・フューチャー タイム・サーキット」「バック・トゥ・ザ・フューチャー PART2 ホバーボード」「バック・トゥ・ザ・フューチャー ナンバープレート」「バック・トゥ・ザ・フューチャーPART3 タイムマシン模型」の全5種。",
+    "size": "約8.2cm",
+    "description": "タイムトラベルを描いた人気映画「バック・トゥ・ザ・フューチャー」のアイテムをモチーフにしたカプセルトイが登場します。タカラトミーアーツから発売される「バック・トゥ・ザ・フューチャー -ムービーアイテムコレクションDX-」は全5種のラインナップで、1回500円のガチャガチャとして展開されます。発売時期は1月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [],
+    "thumb": "https://gachaimg.com/thumb/-dx-3f66990e.webp"
+  },
+  {
+    "id": "gacha-14ec9818",
+    "name": "ブルーイ ブルーイ＆フレンドマスコット",
+    "brand": "ブルーイ",
+    "brandSlug": "bluey",
+    "price": 400,
+    "types": 6,
+    "releaseWeek": "1月",
+    "color": "#e5c899",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909559_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909559_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909559",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "世界180カ国以上で愛されている大人気アニメ『ブルーイ』のマスコットです。「ブルーイ」をはじめ、妹の「ビンゴ」、いとこの「マフィン」と「ソックス」、学校のおともだちの「ココ」と「ラスティ」がマスコットになりました。サイズは高さ約4.2cm。ラインナップは「ブルーイ」「ビンゴ」「マフィン」「ソックス」「ココ」「ラスティ」の全6種。",
+    "lineup": [
+      "ブルーイ",
+      "ビンゴ",
+      "マフィン",
+      "ソックス",
+      "ココ",
+      "ラスティ"
+    ],
+    "description": "人気アニメ「ブルーイ」のカプセルトイとして、タカラトミーアーツから「ブルーイ ブルーイ＆フレンドマスコット」が登場します。価格は1回400円で、全6種のラインナップとなっています。発売時期は1月を予定しています。",
+    "rakutenThumbChecked": true,
+    "rakutenThumbCheckedAt": "2027-01-01",
+    "rakutenThumbCands": [
+      "7c009104"
+    ],
+    "rakutenThumb": "https://thumbnail.image.rakuten.co.jp/@0_mall/hobbyzakka-cha3/cabinet/09006683/11830761/imgrc0128579122.jpg?_ex=400x400",
+    "thumb": "https://gachaimg.com/thumb/gacha-14ec9818.webp"
+  },
+  {
+    "id": "gacha-765f263d",
+    "name": "新テニスの王子様 ラブいコ めじるしガチャマスコット",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909801_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y909801_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y909801",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "気持ちをぎゅっと抱きしめている姿が愛らしい、タカラトミーアーツオリジナルデフォルメシリーズ「ラブいコ」に、アニメ『新テニスの王子様』が仲間入り。シリコンリングとカニカン付きで、ペットボトルや傘、カバンなどの持ち物につければ、自分用の\"めじるし\"としても使えます。本体サイズは約3.5cm。ラインナップは「越前リョーマ」「手塚国光」「跡部景吾」「仁王雅治」「白石蔵ノ介」の全5種。",
+    "size": "約3.5cm",
+    "lineup": [
+      "越前リョーマ",
+      "手塚国光",
+      "跡部景吾",
+      "仁王雅治",
+      "白石蔵ノ介"
+    ],
+    "thumb": "https://gachaimg.com/thumb/gacha-765f263d.webp"
+  },
+  {
+    "id": "gacha-408b4f55",
+    "name": "でふぉフィグ！ ハイキュー!!  烏野高校 制服 キーホルダー",
+    "brand": "ハイキュー",
+    "brandSlug": "haikyu",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#d5e599",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910524_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910524_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910524",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "タカラトミーアーツオリジナルのデフォルメシリーズ「でふぉフィグ!」に、アニメ「ハイキュー!!」が登場。制服を身にまとった烏野高校のメンバーがセレクトされており、単体で楽しむのはもちろん、集めることで、より世界観が広がるアイテムとなっています。ボールチェーン付き。本体サイズは約3.8〜4.4cm。ラインナップは「日向 翔陽」「影山 飛雄」「月島 蛍」「山口 忠」の全4種。",
+    "size": "約3.8〜4.4cm",
+    "lineup": [
+      "日向 翔陽",
+      "影山 飛雄",
+      "月島 蛍",
+      "山口 忠"
+    ],
+    "description": "排球を題材にした人気スポーツ漫画「ハイキュー!!」から、烏野高校 制服をモチーフにしたカプセルトイが登場します。商品名は「でふぉフィグ！ ハイキュー!!  烏野高校 制服 キーホルダー」で、全4種のラインナップとなっています。価格は1回400円で、発売は1月を予定しています。メーカーはタカラトミーアーツです。",
+    "thumb": "https://gachaimg.com/thumb/gacha-408b4f55.webp"
+  },
+  {
+    "id": "gacha-292a1f65",
+    "name": "つながリングチャーム 呪術廻戦 コガネ",
+    "brand": "呪術廻戦",
+    "brandSlug": "jujutsu",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#7986CB",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910531_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910531_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910531",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "アニメ『呪術廻戦』で活躍する\"コガネ\"が、上下につなげられるリングチャームになりました。尻尾の先にカニカンでつなげることのできるこだわり仕様で、集めれば集めるほど世界観が広がります。傘やペットボトルにつければ、自分用のマーカーとしても使えます。本体サイズは高さ約4〜4.5cm。ラインナップは「コガネ（虎杖 悠仁）」「コガネ（伏黒 恵）」「コガネ（乙骨 憂太）」「コガネ（日車 寛見）」「コガネ（石流 龍）」の全5種。",
+    "lineup": [
+      "コガネ（虎杖 悠仁）",
+      "コガネ（伏黒 恵）",
+      "コガネ（乙骨 憂太）",
+      "コガネ（日車 寛見）",
+      "コガネ（石流 龍）"
+    ],
+    "description": "リング同士をつなげて自分だけの並びを楽しめるチャームシリーズに、人気コミックを原作とする呪術廻戦からコガネが登場します。カプセルトイとして展開される「つながリングチャーム 呪術廻戦 コガネ」は全5種で、価格は1回300円です。発売は1月を予定しています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-292a1f65.webp"
+  },
+  {
+    "id": "fig-part4-34d10dd3",
+    "name": "肩ズンFig. 初音ミク　Part4",
+    "brand": "初音ミク",
+    "brandSlug": "miku",
+    "price": 500,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#4DD0E1",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y910715_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y910715_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y910715",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "隣の人の肩に頭を\"ズン\"ともたれてうとうとする姿が印象的な「肩ズンFig.」シリーズに、「初音ミク」の第4弾が登場。北海道を応援するキャラクター「雪ミク」と、「KAITO」「MEIKO」「巡音ルカ」が和装でフィギュア化されています。サイズは約5cm。ラインナップは「雪ミク」「KAITO」「MEIKO」「巡音ルカ」の全4種。",
+    "size": "約5cm",
+    "lineup": [
+      "雪ミク",
+      "KAITO",
+      "MEIKO",
+      "巡音ルカ"
+    ],
+    "description": "世界的に人気のボーカロイドキャラクター、初音ミクがキャラクターが肩に寄りかかる姿で立体化された「肩ズンFig.」シリーズから、新作となるカプセルトイが登場します。全4種がラインナップされ、1回500円で販売されます。発売は1月で、メーカーはタカラトミーアーツです。",
+    "thumb": "https://gachaimg.com/thumb/fig-part4-34d10dd3.webp"
+  },
+  {
+    "id": "gacha-305c39a9",
+    "name": "ファンシー民芸",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 300,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911019_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911019_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911019",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "レトロかわいい日本の郷土玩具や民芸品が、ロリータ風ファッションに身を包んだキュートなマスコット。ヘッドドレスの「木彫りの熊」やフリフリキュートな「赤べこ」など、ふしぎなギャップに目が離せなくなります。サイズは約2〜4.2cm。ラインナップは「たぬき」「犬張子」「木彫りの熊」「赤べこ」「招き猫」の全5種。",
+    "size": "約2〜4.2cm",
+    "lineup": [
+      "たぬき",
+      "犬張子",
+      "木彫りの熊",
+      "赤べこ",
+      "招き猫"
+    ],
+    "thumb": "https://gachaimg.com/thumb/gacha-305c39a9.webp"
+  },
+  {
+    "id": "ittywintit--7ff86454",
+    "name": "ITTY-WINTIT めじるしガチャマスコット",
+    "brand": "その他",
+    "brandSlug": "other",
+    "price": 400,
+    "types": 7,
+    "releaseWeek": "1月",
+    "color": "#e5b499",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911095_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911095_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911095",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "なんでも小さくてかわいい世界『ITTY-WINTIT』の住人「Wintit」が、「めじるしガチャマスコット」になりました。色とりどりのハート形は、ツヤツヤなクリア塗装で表現されています。シリコンリングとカニカン付きで、傘やペットボトルなどにつければ自分用のマーカーとしても使えます。本体サイズは約2.9〜4.3cm。ラインナップは「ウィンティット」「バッディット」「ブラティット」「ストロール」「プリティット」「ヤミー」「ボンボン」の全7種。",
+    "size": "約2.9〜4.3cm",
+    "lineup": [
+      "ウィンティット",
+      "バッディット",
+      "ブラティット",
+      "ストロール",
+      "プリティット",
+      "ヤミー",
+      "ボンボン"
+    ],
+    "thumb": "https://gachaimg.com/thumb/ittywintit--7ff86454.webp"
+  },
+  {
+    "id": "ug--427a0545",
+    "name": "スタジオUG　にしむらゆうじ めじるしガチャマスコット",
+    "brand": "にしむらゆうじ",
+    "brandSlug": "nishimurayuji",
+    "price": 300,
+    "types": 8,
+    "releaseWeek": "1月",
+    "color": "#99e5d2",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y911910_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y911910_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y911910",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "スタジオUGのキャラクターたちが、クリア成形＆クリア塗装の「めじるしガチャマスコット」になりました。印象的なセリフが入ったプレート付きで、傘やペットボトルなどにつければ自分用のマーカーとしても使えます。サイズは約4.3cm。ラインナップは「ごきげんぱんだ だいじにする」「ごきげんぱんだ てってれー!!」「こねずみ おこらないで」「こねずみ さそってくれるのをまっている」「ラブラビット 私の事大好きかよっ」「ラブラビット よしっ 君と付き合う」「わるめのねこ わっしょいわっしょい」「わるめのねこ とてもわるい」の全8種。",
+    "size": "約4.3cm",
+    "description": "イラストレーター・にしむらゆうじの世界観をラバー製のチャームにした、タカラトミーアーツのカプセルトイです。バッグやポーチの持ち手に取り付けて自分の目印にできる仕掛けが特徴のシリーズで、全8種がラインナップされています。価格は1回300円で、1月発売予定です。",
+    "thumb": "https://gachaimg.com/thumb/ug--427a0545.webp"
+  },
+  {
+    "id": "gacha-16e36955",
+    "name": "おさるのジョージ フェイス型シリコンケース3",
+    "brand": "おさるのジョージ",
+    "brandSlug": "george",
+    "price": 400,
+    "types": 4,
+    "releaseWeek": "1月",
+    "color": "#99afe5",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912009_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912009_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912009",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "ジョージのかわいい表情がそのまま立体的なポーチになった、フェイス型ケースの第3弾。シリコン素材のやわらかな手触りで、小銭やアクセサリー、リップ、イヤフォンなど、小物を持ち運ぶのに便利なサイズです。サイズは横幅約6.5cm。ラインナップは「ジョージA」「ジョージB」「ジョージC」「ジョージD」の全4種。",
+    "lineup": [
+      "ジョージA",
+      "ジョージB",
+      "ジョージC",
+      "ジョージD"
+    ],
+    "description": "テレビアニメでもおなじみの人気キャラクター、おさるのジョージをモチーフにしたカプセルトイ「おさるのジョージ フェイス型シリコンケース3」がタカラトミーアーツより登場します。全4種がラインナップされ、価格は1回400円、1月発売予定です。",
+    "thumb": "https://gachaimg.com/thumb/gacha-16e36955.webp"
+  },
+  {
+    "id": "gacha-6d75cef5",
+    "name": "ぐ～チョコランタン もふもふポーシェット",
+    "brand": "ぐ〜チョコランタン",
+    "brandSlug": "guchocolantan",
+    "price": 500,
+    "types": 5,
+    "releaseWeek": "1月",
+    "color": "#99e5a2",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y912689_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y912689_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y912689",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "2000～2009年までEテレ「おかあさんといっしょ」で人気を博した『ぐ～チョコランタン』が、ガチャで人気の「もふもふポーシェット」シリーズに登場。もこもこ生地と顔部分の刺繍が特徴で、両側のタグに紐をつけるとポーチからポシェットに早変わりします。本体サイズは約9&times;11.5cm。ラインナップは「スプー」「アネム」「ズズ」「ジャコビ」「ガタラット」の全5種。",
+    "lineup": [
+      "スプー",
+      "アネム",
+      "ズズ",
+      "ジャコビ",
+      "ガタラット"
+    ],
+    "description": "タカラトミーアーツより、人気キャラクターのぐ〜チョコランタンをモチーフにしたカプセルトイ「ぐ～チョコランタン もふもふポーシェット」が登場します。価格は1回500円で、全5種の中からランダムに1つ手に入るガチャガチャとして展開されます。発売時期は1月を予定しています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-6d75cef5.webp"
+  },
+  {
+    "id": "gacha-0c363343",
+    "name": "ディズニーキャラクター 猫ちゃんいっぱいコレクション",
+    "brand": "ディズニー",
+    "brandSlug": "disney",
+    "price": 400,
+    "types": 6,
+    "releaseWeek": "1月",
+    "color": "#CE93D8",
+    "hot": false,
+    "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y913495_b.jpg",
+    "images": [
+      "https://www.takaratomy-arts.co.jp/upfiles/products/Y913495_b.jpg"
+    ],
+    "affiliateUrl": "#",
+    "sourceUrl": "https://www.takaratomy-arts.co.jp/items/item.html?n=Y913495",
+    "source": "タカラトミーアーツ公式",
+    "collectedAt": "2027-01-01T00:04:55.242Z",
+    "officialDescription": "ディズニー映画に登場するかわいい猫たちを、リアルな造形でフィギュア化。「チェシャ猫（A）」はつやつやのクリア仕様で、「ルシファー（B）」の布部分はふわふわのフロッキー仕様になっています。サイズは約5.5cm。ラインナップは「チェシャ猫（A）」「チェシャ猫（B）」「ディズニー マリー（A）」「ディズニー マリー（B）」「ルシファー（A）」「ルシファー（B）」の全6種。",
+    "size": "約5.5cm",
+    "lineup": [
+      "チェシャ猫（A）",
+      "チェシャ猫（B）",
+      "ディズニー マリー（A）",
+      "ディズニー マリー（B）",
+      "ルシファー（A）",
+      "ルシファー（B）"
+    ],
+    "description": "世界中で愛されるディズニーのキャラクターたちをモチーフにしたカプセルトイが、タカラトミーアーツより登場します。「ディズニーキャラクター 猫ちゃんいっぱいコレクション」は全6種がラインナップされ、1回400円で楽しめます。発売時期は1月を予定しています。",
+    "thumb": "https://gachaimg.com/thumb/gacha-0c363343.webp"
+  },
+  {
     "id": "skzoo--23736395",
     "name": "SKZOO ミニチュアパッケージチャーム",
     "brand": "SKZOO",
@@ -2812,10 +3699,20 @@
     "releaseWeek": "2月 下旬",
     "color": "#99e5cc",
     "hot": false,
-    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_main2.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_1.jpg",
     "images": [
-      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_main2.jpg",
-      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4582770095005/kurobas_nemurase2_page2_900.jpg"
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_1.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000263403_12.jpg"
     ],
     "affiliateUrl": "#",
     "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4582770095005000",
@@ -2831,7 +3728,9 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095005.html",
     "preorderDeadline": "2026-09-23",
-    "description": "バスケットボール漫画として人気の「黒子のバスケ」を題材にしたカプセルトイ「黒子のバスケ ねむらせ隊2」がバンダイより登場します。全5種のラインナップで、1回400円で楽しめます。発売は2月下旬を予定しており、店頭のガチャガチャコーナーでの展開が待たれる商品です。"
+    "description": "バスケットボール漫画として人気の「黒子のバスケ」を題材にしたカプセルトイ「黒子のバスケ ねむらせ隊2」がバンダイより登場します。全5種のラインナップで、1回400円で楽しめます。発売は2月下旬を予定しており、店頭のガチャガチャコーナーでの展開が待たれる商品です。",
+    "officialDescription": "「ねむらせ隊」第2弾はひよこデザインの寝袋に包まれた青峰、紫原、赤司のほかに、テツヤ2号デザインの寝袋に包まれた黒子が登場。2弾はレアとして「赤司征十郎（エンペラーアイver.）」をラインナップ。",
+    "ageRating": "15才以上"
   },
   {
     "id": "-13--3b1676cf",
@@ -3776,7 +4675,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770131499.html",
     "preorderDeadline": "2026-10-26",
-    "description": "格闘漫画「刃牙」シリーズのカプセルトイとして、「刃牙 すわらせ隊ッッ!!弐」がバンダイより登場します。1回500円で全4種がラインナップされており、2月下旬の発売が予定されています。"
+    "description": "格闘漫画「刃牙」シリーズのカプセルトイとして、バンダイより「刃牙 すわらせ隊ッッ!!弐」が登場します。価格は1回500円で、全4種の展開です。発売時期は2月下旬が予定されています。"
   },
   {
     "id": "gacha-5d8fd110",
@@ -3911,10 +4810,20 @@
     "releaseWeek": "2月 下旬",
     "color": "#9de599",
     "hot": false,
-    "img": "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118186362/riize_tsumande_deluxe_main.jpg",
+    "img": "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_2.jpg",
     "images": [
-      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118186362/riize_tsumande_deluxe_main.jpg",
-      "https://parks2.bandainamco-am.co.jp/client_info/BNAM_LBC_EC/itemimage/PRE_4570118186362/riize_tsumande_deluxe_page.jpg"
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_2.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_3.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_4.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_5.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_6.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_7.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_8.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_9.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_10.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_11.jpg",
+      "https://bandai-a.akamaihd.net/bc/img/model/b/1000258025_12.jpg"
     ],
     "affiliateUrl": "#",
     "sourceUrl": "https://gashapon.jp/products/detail.php?jan_code=4570118186362000",
@@ -4604,7 +5513,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582769744600.html",
     "preorderDeadline": "2026-11-24",
-    "description": "法廷バトルアドベンチャーゲームとして人気の「逆転裁判」から、カプセルトイ「逆転裁判 サウンドロップ」が登場します。バンダイより全5種のラインナップで、1回500円で楽しめます。発売時期は3月下旬を予定しています。"
+    "description": "人気法廷バトル作品「逆転裁判」をテーマにしたカプセルトイが登場します。バンダイより発売される「逆転裁判 サウンドロップ」は全5種のラインナップで、1回500円で楽しめます。発売時期は3月下旬を予定しています。"
   },
   {
     "id": "-blue-archive-02-0524d9f8",
@@ -5505,7 +6414,7 @@
     "sourceUrl": "https://www.peanuts-club.co.jp/2026/11/10/13353/",
     "source": "ピーナッツクラブ公式",
     "collectedAt": "2026-12-17T00:09:51.477Z",
-    "description": "ピーナッツクラブより、ほのぼののアクリルマーカーチャームがカプセルトイで登場しています。価格は1回300円で、現在発売中です。"
+    "description": "ピーナッツクラブより、ほのぼのをモチーフにしたカプセルトイが登場しました。商品名はほのぼの アクリルマーカーチャームで、1回300円で楽しめます。価格は1回分の金額として設定されており、現在発売中です。"
   },
   {
     "id": "gacha-4fca6ce8",
@@ -6170,7 +7079,7 @@
     ],
     "preorderUrl": "https://parks2.bandainamco-am.co.jp/category/GASHAPON_PREORDER/PRE_4582770095180.html",
     "preorderDeadline": "2026-12-23",
-    "description": "バンダイから登場するカプセルトイ「よつばと！ まちぼうけ ～よつばの場合～」です。「まちぼうけ」シリーズの商品として展開され、全5種がラインナップされます。価格は1回400円で、4月下旬の発売が予定されています。"
+    "description": "バンダイから展開されている「まちぼうけ」シリーズのカプセルトイに、「よつばと！ まちぼうけ ～よつばの場合～」が登場します。全5種のラインナップで、価格は1回400円です。発売時期は4月下旬を予定しており、ガチャガチャとして店頭に並ぶ予定です。"
   },
   {
     "id": "dual-face-kamen-rider-vol2-00c0adfe",
@@ -14706,7 +15615,7 @@
     "brandSlug": "disney",
     "price": 400,
     "types": 4,
-    "releaseWeek": "発売中",
+    "releaseWeek": "1月",
     "color": "#CE93D8",
     "hot": false,
     "img": "https://www.takaratomy-arts.co.jp/upfiles/products/Y909344_b.jpg",
@@ -15083,7 +15992,7 @@
     "collectedAt": "2026-11-26T09:11:54.148Z",
     "officialDescription": "「ゆめみるまなざし」がコンセプトのぬいぐるみシリーズ「ゆめぬい」に、TVアニメ「薫る花は凛と咲く」のキャラクターが登場！",
     "thumb": "https://gachaimg.com/thumb/tv--688f7669.webp",
-    "description": "恋愛を描く学園漫画「薫る花は凛と咲く」のゆめぬいが、カプセルトイとして登場しました。ブシロードクリエイティブより展開される本商品は全6種で、1回500円で楽しめます。現在発売中です。"
+    "description": "青春恋愛漫画を原作とするTVアニメ「薫る花は凛と咲く」のゆめぬいが、ブシロードクリエイティブよりカプセルトイとして登場しました。全6種のラインナップで、価格は1回500円です。現在発売中で、ガチャガチャ専門店や量販店の設置機で購入できます。"
   },
   {
     "id": "putitto--6b4ed956",
