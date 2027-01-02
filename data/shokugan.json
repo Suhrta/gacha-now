@@ -648,7 +648,7 @@
     "priceTaxIn": 398,
     "enrichedAt": 1797374788765,
     "description": "和菓子でキャラクターを表現する「食べマス」シリーズから、お馴染みの「スヌーピー」が帰ってきました。今回はスヌーピーとチャーリー・ブラウンの2個セットで登場する食玩です。スヌーピーはミルクティー味の餡、チャーリー・ブラウンはキャラメル味の餡を包んでおり、見た目も味も楽しめる一品に仕上がっています。価格は369円、発売はバンダイのキャンディ事業部より2026年10月20日を予定しており、店頭にて販売されます。",
-    "cleanImageCheckedAt": "2026-12-25",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": []
   },
   {
@@ -664,7 +664,7 @@
     "priceTaxIn": 398,
     "enrichedAt": 1797374790003,
     "description": "人気キャラクターを和菓子で表現する食玩シリーズ「食べマス」に、スヌーピーが帰ってきます。今回は「スヌーピー＆ウッドストック 2026」として、スヌーピーがミルク味の餡、ウッドストックがカスタード味の餡という組み合わせの2個セットで登場します。価格は369円で、販売はバンダイのキャンディ事業部が手がけ、店頭にて取り扱われます。発売日は2026年10月20日が予定されています。",
-    "cleanImageCheckedAt": "2026-12-25",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": []
   },
   {
@@ -909,7 +909,7 @@
     "priceTaxIn": 171,
     "enrichedAt": 1798589470761,
     "description": "バンダイのキャンディ事業部から、ちいかわをモチーフにしたスナック菓子の食玩「ちいかわ プリズンポテト 濃厚サワクリ味」が登場します。酸味と甘みを効かせた濃厚なサワークリーム味に仕上げられており、一度食べ始めると止まらなくなるクセになる味わいが特徴です。価格は158円で、店頭にて販売されます。発売は2026年11月2日を予定しています。",
-    "cleanImageCheckedAt": "2026-12-25",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": [],
     "cleanImageMisses": 2
   },
@@ -1109,7 +1109,7 @@
     "priceTaxIn": 214,
     "enrichedAt": 1798589472015,
     "description": "Netflixシリーズ「ストレンジャー・シングス 未知の世界」とコラボした食玩が登場します。ブラックペッパー味のポテトスティック菓子に、作品のキャラクターやモチーフをデザインしたステッカーが付属する一品です。価格は198円で、2026年11月5日からバンダイ（キャンディ事業部）より店頭で販売されます。",
-    "cleanImageCheckedAt": "2026-12-25",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": []
   },
   {
@@ -1147,9 +1147,9 @@
     "collectedAt": "2026-11-02T02:16:42.023Z",
     "price": 540,
     "priceTaxIn": 594,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01754.jpg?_ex=400x400",
-    "rakutenCount": 4,
-    "enrichedAt": 1796256497092,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/akism-shop/cabinet/image42/00646542.jpg?_ex=400x400",
+    "rakutenCount": 3,
+    "enrichedAt": 1798848576516,
     "description": "『仮面ライダーマイス』をテーマにした食玩「SGライダーエグズ02」が登場します。別売りの変身ベルト「DXマイスドライバー」にセットすると音声が鳴り、エグズが割れて中から絵柄が現れる仕組みで、ライドエグズは絵柄が2つ、シードエグズは絵柄が1つ現れます。価格は540円で、2026年11月9日よりバンダイ（キャンディ事業部）から店頭で発売されます。",
     "cleanImageCheckedAt": "2026-11-16",
     "cleanImageCands": [
@@ -1172,14 +1172,17 @@
     "collectedAt": "2026-11-02T02:16:42.023Z",
     "price": 238,
     "priceTaxIn": 257,
-    "enrichedAt": 1796256498444,
+    "enrichedAt": 1798848580410,
     "description": "バンダイのキャンディ事業部から登場する食玩「ちいかわ キャラパキ charapaki my rich～あまおう苺～」は、あまおう苺の甘酸っぱさを生かしたパフ入りチョコレートとホワイトチョコレートを組み合わせた一品です。ちいかわたちの表情を活かした顔デザインに加え、全身を描いたデザインも用意されており、見た目の違いも楽しめます。価格は238円で、2026年11月9日に発売予定です。",
     "cleanImageCheckedAt": "2026-12-22",
     "cleanImageCands": [
       "7377b813",
       "e238e594"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/dagashi11/oks-931741-1105-.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/dagashi11/oks-931741-1105-.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/dagashi11/oks-931741-1105-.jpg?_ex=400x400",
+    "rakutenCount": 2,
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PG0/ZY2/KD7/KOE/b06788ba6d89d6e3215d2f93da9cc203.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117926846261",
@@ -1392,7 +1395,7 @@
     "collectedAt": "2026-11-02T02:16:42.023Z",
     "price": 180,
     "priceTaxIn": 194,
-    "enrichedAt": 1796256502456,
+    "enrichedAt": 1798848584281,
     "description": "たまごっち30周年を記念した食玩「祝!30しゅ～ねん!のぞいて発見!! たまごっちグミ」がバンダイより登場します。パッケージには液晶画面を模した透明窓があり、中に詰められたグミの形を外から確認できるつくりになっています。グミはたまごっちのキャラクターとアイコン部分が分かれた形になっており、分けて楽しめます。価格は180円で、2026年11月16日より店頭で発売予定です。",
     "cleanImageCheckedAt": "2026-11-16",
     "cleanImageCands": [
@@ -1401,8 +1404,8 @@
       "eb17e4c7"
     ],
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/market-place-osaka/cabinet/imgrc0163805452.jpg?_ex=400x400",
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/cardcrew/cabinet/14106271/14116004/4570117932762.jpg?_ex=400x400",
-    "rakutenCount": 9,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/market-place-osaka/cabinet/imgrc0163805452.jpg?_ex=400x400",
+    "rakutenCount": 11,
     "catalogImage": "https://r.r10s.jp/g/gran_img/im/PG0/ZY2/D65/CO3/a0420aa9c1378d19c6f05d129564f498.jpg?_ex=400x400",
     "rakutenBoxCount": 3
   },
@@ -1417,7 +1420,7 @@
     "collectedAt": "2026-11-02T02:16:42.023Z",
     "price": 400,
     "priceTaxIn": 440,
-    "enrichedAt": 1796256506431,
+    "enrichedAt": 1798848588150,
     "description": "三角や四角のパーツを組み合わせて、アンパンマンたちのくるまを作れる食玩が「アンパンマン くみたて☆がったいパズルカー」です。パーツ同士の形を合わせていく組み立て遊びが楽しめるほか、シリーズの他のパーツと組み替えて自分だけの車に仕上げることもできます。アンパンマン、ばいきんまん、ドキンちゃん、コキンちゃんの顔をモチーフにした全4種で展開され、価格は400円です。バンダイのキャンディ事業部から、2026年11月16日に発売されます。",
     "cleanImageCheckedAt": "2026-11-23",
     "cleanImageCands": [
@@ -1430,7 +1433,7 @@
     ],
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060201/bs-5lh9001abj-001.jpg?_ex=400x400",
     "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/auc-toysanta/cabinet/060201/bs-5lh9001abj-001.jpg?_ex=400x400",
-    "rakutenCount": 9,
+    "rakutenCount": 11,
     "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFX/WWU/AOS/Z8Q/c370424dc049bee5992a025fdd4e920f.jpg?_ex=400x400"
   },
   {
@@ -1585,14 +1588,17 @@
     "collectedAt": "2026-11-02T02:16:42.023Z",
     "price": 70,
     "priceTaxIn": 76,
-    "enrichedAt": 1796256507754,
+    "enrichedAt": 1798848592043,
     "description": "バンダイのキャンディ事業部が手がける人気シリーズ「魚ギョッと釣りグミ」から、難易度MAXシリーズの第3弾となる食玩「魚ギョッと釣りグミ レベルMAX 絶氷領域ver.」が登場します。ドクロマークで示された激ムズポイントに挑み、見事釣り上げられるかを試す遊び心ある内容で、集中力や運試しを楽しめる一品です。価格は70円で、2026年11月23日より店頭で販売が始まります。",
     "cleanImageCheckedAt": "2026-12-22",
     "cleanImageCands": [
       "98ff3ca7",
       "f69c14ae"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plaza/cabinet/dagashi11/oks-935855-1105.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plaza/cabinet/dagashi11/oks-935855-1105.jpg?_ex=400x400",
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/festival-plus/cabinet/dagashi11/oks-935855-1105.jpg?_ex=400x400",
+    "rakutenCount": 2,
+    "catalogImage": "https://r.r10s.jp/g/gran_img/im/PG1/2WM/YLC/UA4/3411d53731ce4d51d826abaca915eb4c.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117934506000",
@@ -1815,13 +1821,11 @@
     "collectedAt": "2026-11-02T02:16:42.024Z",
     "price": 210,
     "priceTaxIn": 227,
-    "enrichedAt": 1796256511719,
+    "enrichedAt": 1798848593573,
     "description": "サンリオのキャラクターたちが小粒のグミになった食玩が、バンダイのキャンディ事業部から登場します。「サンリオキャラクターズ ぷぎゅみ」は25種類のキャラクターがラインナップされ、りんご味、グレープ味、ソーダ味、マスカット味の4種のグミを楽しめます。シークレットキャラクターが含まれていることもあり、開けるまで何が出るか分からない楽しみも用意されています。価格は210円で、2026年11月30日に店頭で発売される予定です。",
     "cleanImageCheckedAt": "2026-12-28",
     "cleanImageCands": [],
-    "cleanImageMisses": 2,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aoi-depart/cabinet/330zak7/330zak788m.jpg?_ex=400x400",
-    "rakutenCount": 3
+    "cleanImageMisses": 2
   },
   {
     "id": "shokugan-4570117935671000",
@@ -2113,7 +2117,7 @@
     "priceTaxIn": 250,
     "enrichedAt": 1798330413922,
     "description": "丸い今川焼き生地にちいかわたちの顔が焼き印で表現された食玩で、中にはチョコレート味のクリームがたっぷりと入っています。焼き印の絵柄は全9種類あり、さらにちいかわのシールも全9種の中からランダムで1枚付いてきます。価格は232円で、2026年12月1日より発売されます。",
-    "cleanImageCheckedAt": "2026-12-25",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": []
   },
   {
@@ -2900,10 +2904,10 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 360,
     "priceTaxIn": 396,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01392.jpg?_ex=400x400",
-    "rakutenCount": 9,
-    "rakutenBoxCount": 8,
-    "enrichedAt": 1796256515675,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005436/imgrc0119993177.jpg?_ex=400x400",
+    "rakutenCount": 17,
+    "rakutenBoxCount": 13,
+    "enrichedAt": 1798848597431,
     "cleanImageCheckedAt": "2026-11-01",
     "cleanImageCands": [
       "3a12c4bd",
@@ -2927,11 +2931,12 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 6360,
     "priceTaxIn": 6996,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/176000/yt175381.jpg?_ex=400x400",
-    "rakutenCount": 5,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/171/goods-04795989.jpg?_ex=400x400",
+    "rakutenCount": 14,
     "catalogImage": "https://r.r10s.jp/g/gran_img/im/PFX/75H/DHJ/7G4/0017c784424c52f3c82e5e726cbae612.jpg?_ex=400x400",
-    "enrichedAt": 1796256519628,
-    "description": "1974年放映のロボットアニメ「グレートマジンガー」が、プラモデル仕様の食玩シリーズSMPに登場します。ブレーンコンドルの合体演出「ファイヤーオン」を手元で再現できるつくりとなっており、大型飛行ユニット「スクランブルダッシュ」も組み込まれています。各部が可動する設計で、劇中のシーンを自分の手で組み立てながら楽しめる一品です。価格は6360円で、バンダイのキャンディ事業部より2026年12月に店頭販売される予定です。"
+    "enrichedAt": 1798848601324,
+    "description": "1974年放映のロボットアニメ「グレートマジンガー」が、プラモデル仕様の食玩シリーズSMPに登場します。ブレーンコンドルの合体演出「ファイヤーオン」を手元で再現できるつくりとなっており、大型飛行ユニット「スクランブルダッシュ」も組み込まれています。各部が可動する設計で、劇中のシーンを自分の手で組み立てながら楽しめる一品です。価格は6360円で、バンダイのキャンディ事業部より2026年12月に店頭販売される予定です。",
+    "rakutenBoxCount": 3
   },
   {
     "id": "shokugan-4570117932953000",
@@ -2944,9 +2949,9 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 160,
     "priceTaxIn": 176,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/meiaistore/cabinet/4/20261019_0047.jpg?_ex=400x400",
-    "rakutenCount": 6,
-    "enrichedAt": 1796256523596,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/meiaistore/cabinet/10378808/imgrc0112775051.jpg?_ex=400x400",
+    "rakutenCount": 9,
+    "enrichedAt": 1798848605221,
     "cleanImageCheckedAt": "2026-11-22",
     "cleanImageCands": [
       "099bbe80",
@@ -2955,7 +2960,7 @@
     ],
     "description": "機動戦士ガンダムSEEDシリーズを題材にした食玩が登場します。各作品に登場する印象的な場面や機体をモチーフにしたメタリックプラカードが1枚付属し、描き下ろしイラストを用いた新規デザインも用意されています。価格は160円で、販売元はバンダイ キャンディ事業部です。店頭での取り扱いとなり、発売は2026年12月を予定しています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/14246648/imgrc0136261555.jpg?_ex=400x400",
-    "rakutenBoxCount": 4
+    "rakutenBoxCount": 6
   },
   {
     "id": "shokugan-4570117935251000",
@@ -2968,7 +2973,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 250,
     "priceTaxIn": 275,
-    "enrichedAt": 1796256527574,
+    "enrichedAt": 1798848609089,
     "cleanImageCheckedAt": "2026-11-22",
     "cleanImageCands": [
       "66ea6d4b",
@@ -2976,8 +2981,9 @@
     ],
     "description": "1996年に発売されたポケモンキッズを、当時の造形やパッケージデザインそのままに再現した記念アイテムが登場します。彩色済みのソフビ人形に加えてカードも封入された食玩で、バンダイのキャンディ事業部からの発売です。価格は250円で、店頭にて取り扱われます。発売時期は2026年12月を予定しており、往年のファンにも懐かしい一品となっています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/14246648/imgrc0136261551.jpg?_ex=400x400",
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01488.jpg?_ex=400x400",
-    "rakutenCount": 2
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13481677/imgrc0116820057.jpg?_ex=400x400",
+    "rakutenCount": 8,
+    "rakutenBoxCount": 5
   },
   {
     "id": "shokugan-4570117936951000",
@@ -2997,9 +3003,9 @@
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/niki/cabinet/ftp19/4570117936951.jpg?_ex=400x400",
     "price": 200,
     "priceTaxIn": 220,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01490.jpg?_ex=400x400",
-    "rakutenCount": 2,
-    "enrichedAt": 1796256531535,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/meiaistore/cabinet/10941206/59.jpg?_ex=400x400",
+    "rakutenCount": 3,
+    "enrichedAt": 1798848612969,
     "description": "競走馬をモチーフにしたプラカードが楽しめる食玩シリーズの第5弾として、「サラブレッドホースコレクション ツインウエハース第5R」がバンダイより登場します。全種にホロ加工が施されているのが特徴で、レア仕様にはジョッキーのサインが金色の箔押しで再現されています。バニラクリーム味のウエハースが付属し、お菓子と一緒にコレクションを楽しめる一品です。価格は200円で、店頭にて2026年12月に発売される予定です。"
   },
   {
@@ -3013,10 +3019,10 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 350,
     "priceTaxIn": 385,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01462.jpg?_ex=400x400",
-    "rakutenCount": 5,
-    "rakutenBoxCount": 4,
-    "enrichedAt": 1796256535500,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13481677/4570117932212.jpg?_ex=400x400",
+    "rakutenCount": 10,
+    "rakutenBoxCount": 7,
+    "enrichedAt": 1798848616842,
     "description": "サンエックスユニバースのキャラクターたちをモチーフにした食玩で、リラックマやまめゴマ、たれぱんだ、アフロ犬など人気キャラクターがラバークリップになって勢ぞろいします。クリップは全14種と種類が豊富で、同梱されるオレンジ味のグミもキャラクターの形を模した仕上がりです。価格は350円、発売は2026年12月で、店頭にて販売されるバンダイ・キャンディ事業部の商品です。",
     "cleanImageCheckedAt": "2026-11-01",
     "cleanImageCands": [
@@ -3026,7 +3032,8 @@
       "761228af",
       "d496ba0c"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/188000/yt186257.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/digitamin/cabinet/188000/yt186257.jpg?_ex=400x400",
+    "catalogImage": "https://r.r10s.jp/g/gran_img/ko/PFZ/WPS/ORQ/WCC/8176cfe95ce2773ea770d22c0fbee41c.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117928765000",
@@ -3039,16 +3046,16 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256539474,
+    "enrichedAt": 1798848620747,
     "description": "組立済みの可動ユニットを使って手軽にアクションポーズが楽しめる、ガンダムシリーズの食玩「MOBILITY JOINT GUNDAM VOL．13」が登場します。『機動戦士ガンダム 逆襲のシャア ベルトーチカ・チルドレン』に登場する「Hi-ガンダム」をモチーフにしたプラ製モデルで、専用パーツとシールを組み合わせて完成させる仕様です。価格は680円で、2026年12月よりバンダイ（キャンディ事業部）から店頭にて発売される予定です。",
     "cleanImageCheckedAt": "2026-11-22",
     "cleanImageCands": [
       "9bf3b0bd"
     ],
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/14246648/imgrc0136261519.jpg?_ex=400x400",
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/niki/cabinet/ftp19/4570117928765.jpg?_ex=400x400",
-    "rakutenCount": 3,
-    "rakutenBoxCount": 3
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005436/imgrc0120003358.jpg?_ex=400x400",
+    "rakutenCount": 12,
+    "rakutenBoxCount": 7
   },
   {
     "id": "shokugan-4570117926938000",
@@ -3061,7 +3068,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 350,
     "priceTaxIn": 385,
-    "enrichedAt": 1796256543463,
+    "enrichedAt": 1798848624630,
     "description": "バンダイのキャンディ事業部から、人気キャラクター「たまごっち」をモチーフにした食玩「たまごっち チョコボックス ボックスフィギュアコレクション」が登場します。二段構成のボックスになっており、下段にはチョコがけビスケットが入っているのが特徴です。上段には、たまごっちたちのデザインを施したパッケージ風の豪華なボックスに、フィギュアチャームが収められています。価格は350円で、2026年12月より店頭にて発売される予定です。",
     "cleanImageCheckedAt": "2026-11-22",
     "cleanImageCands": [
@@ -3070,9 +3077,9 @@
       "4e17846d"
     ],
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/suns-online-store/cabinet/11785485/14246648/imgrc0136261322.jpg?_ex=400x400",
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01398.jpg?_ex=400x400",
-    "rakutenCount": 4,
-    "rakutenBoxCount": 4
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005436/imgrc0120005042.jpg?_ex=400x400",
+    "rakutenCount": 20,
+    "rakutenBoxCount": 20
   },
   {
     "id": "shokugan-4570117928352000",
@@ -3085,9 +3092,9 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 360,
     "priceTaxIn": 396,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01429.jpg?_ex=400x400",
-    "rakutenCount": 5,
-    "enrichedAt": 1796256547446,
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/corico/cabinet/09518438/000000000000.jpg?_ex=400x400",
+    "rakutenCount": 8,
+    "enrichedAt": 1798848628544,
     "cleanImageCheckedAt": "2026-12-22",
     "cleanImageCands": [
       "1bbbdadc",
@@ -3097,7 +3104,8 @@
       "e05a868c"
     ],
     "description": "丸くとろけるチョコのような見た目がかわいい「サンリオキャラクターズ もちマロチョコチャーム&チョコマシュマロ」が登場します。チョコマシュマロのぽってりした質感を再現したチャームは、キャラクターごとに色味が異なり、バッグやポーチに付けて楽しめます。お菓子とチャームがセットになった食玩で、価格は360円。発売はバンダイ キャンディ事業部より2026年12月、店頭での取り扱いが予定されています。",
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/14046353/4570117928352a.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/14046353/4570117928352a.jpg?_ex=400x400",
+    "rakutenBoxCount": 5
   },
   {
     "id": "shokugan-1000256579",
@@ -3110,7 +3118,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 5000,
     "priceTaxIn": 5500,
-    "enrichedAt": 1796256547446,
+    "enrichedAt": 1798848629847,
     "description": "バンダイのキャンディ事業部が手がける食玩「ポケモンスケールワールド」シリーズに、ミアレシティのメガカイリューが登場します。人とポケモンが並び立つ世界観を小さなサイズで表現することをテーマにしたフィギュアシリーズの一つで、お菓子とともにフィギュアが入った構成でお届けします。価格は5000円で、店頭には並ばずプレミアムバンダイなど通販限定での取り扱いとなります。発送時期は2026年12月を予定しています。",
     "cleanImageCheckedAt": "2026-12-29",
     "cleanImageCands": []
@@ -3126,7 +3134,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 4000,
     "priceTaxIn": 4400,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848631141,
     "description": "バンダイのキャンディ事業部が手がける食玩「ポケモンスケールワールド」シリーズより、ホウエン地方のラグラージが再受注という形で登場します。人とポケモンがともに暮らす世界を立体で表現することをテーマにしたシリーズの一品で、お菓子とフィギュアがセットになった商品です。価格は4000円で、店頭販売は行われずプレミアムバンダイなどの通販サイトでの取り扱いとなります。発送は2026年12月を予定しており、気になる方は通販サイトでの受付状況を確認しておくとよいでしょう。",
     "cleanImageCheckedAt": "2026-12-29",
     "cleanImageCands": []
@@ -3142,7 +3150,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 4000,
     "priceTaxIn": 4400,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848632456,
     "description": "人とポケモンが共存する世界を約20分の1スケールで表現するフィギュアシリーズ「ポケモンスケールワールド」より、ホウエン地方のジュカインが再受注という形で登場する食玩です。お菓子と一緒にフィギュアが入っており、バンダイのキャンディ事業部が手がけています。価格は4000円で、プレミアムバンダイなどの通販サイトでのみ取り扱われ、店頭には並びません。発送時期は2026年12月を予定しています。",
     "cleanImageCheckedAt": "2026-12-29",
     "cleanImageCands": []
@@ -3158,11 +3166,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848633771,
     "description": "バンダイのキャンディ事業部が手がける食玩「ポケモンスケールワールド」シリーズより、ホウエン地方のユウキ(ORASver.)が定番単品として登場します。人とポケモンが同じ世界に暮らす様子を約20分の1スケールで表現することをコンセプトにしたフィギュアシリーズで、今回はその一体のみを単品で手に入れられる販売方式となっています。価格は680円で、プレミアムバンダイなどの通販サイトでのみ取り扱われ、店頭には並びません。発送は2026年12月を予定しています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858306.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
-    "rakutenNameCount": 1
+    "rakutenNameCount": 2
   },
   {
     "id": "shokugan-1000256464",
@@ -3175,11 +3183,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848635083,
     "description": "人とポケモンが並び立つ世界観を約20分の1スケールで表現するフィギュアシリーズ「ポケモンスケールワールド」より、ホウエン地方のハルカ(ORASver.)が単品販売ラインに登場します。本商品はバンダイのキャンディ事業部が手がける食玩で、お菓子と一緒にフィギュアが楽しめる仕様です。価格は680円で、2026年12月の発送を予定しています。店頭には並ばず、プレミアムバンダイなど通販サイトでの取り扱いとなりますので、購入を希望される方は申込方法をあらかじめ確認しておくと安心です。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858305.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
-    "rakutenNameCount": 1
+    "rakutenNameCount": 2
   },
   {
     "id": "shokugan-1000256463",
@@ -3192,11 +3200,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848636384,
     "description": "バンダイが手がける食玩シリーズ「ポケモンスケールワールド」から、ホウエン地方のバシャーモが単品で登場します。人とポケモンがともに暮らす世界観を、実際の縮尺感を意識した立体フィギュアで表現しているシリーズの一つで、お菓子が付属する形での販売です。店頭には並ばず、プレミアムバンダイなどの通信販売限定で取り扱われます。価格は680円で、発送は2026年12月を予定しています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858304.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
-    "rakutenNameCount": 1
+    "rakutenNameCount": 2
   },
   {
     "id": "shokugan-1000256462",
@@ -3209,11 +3217,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848637715,
     "description": "バンダイのキャンディ事業部が手がける食玩「ポケモンスケールワールド」シリーズより、ホウエン地方のミズゴロウ＆ヌマクロー＆エネコが定番単品として登場します。人とポケモンが同じ空間に暮らす様子を小さな立体物で表現してきたシリーズの一つで、お菓子とフィギュアがセットになった商品です。価格は680円で、プレミアムバンダイなど通販限定での取り扱いとなり、店頭では購入できません。発送は2026年12月を予定しています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858303.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
-    "rakutenNameCount": 1
+    "rakutenNameCount": 2
   },
   {
     "id": "shokugan-1000256461",
@@ -3226,7 +3234,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848639013,
     "description": "バンダイのキャンディ事業部が手がける食玩「ポケモンスケールワールド」シリーズより、ホウエン地方のアチャモ＆ワカシャモ＆ポチエナが単品販売のラインナップとして登場します。人とポケモンがともに暮らす世界を小さな立体物で表現することをコンセプトにしたシリーズで、価格は680円です。店頭での取り扱いはなく、プレミアムバンダイなど通販限定の商品となっており、発送は2026年12月を予定しています。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858302.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
@@ -3243,11 +3251,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 680,
     "priceTaxIn": 748,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848640316,
     "description": "バンダイのキャンディ事業部が手がける食玩シリーズ「ポケモンスケールワールド」から、ホウエン地方のキモリ＆ジュプトルが単品商品として登場します。人とポケモンがともに暮らす世界を小さな立体物で表現することをコンセプトにしたシリーズの一つで、価格は680円です。店頭での取り扱いはなく、プレミアムバンダイなどの通信販売限定での提供となります。発送は2026年12月を予定しており、発売までにはまだ時間がありますので、今後の情報更新にもご注目ください。",
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/362/goods-04858301.jpg?_ex=400x400",
     "cleanImageCheckedAt": "2026-12-22",
-    "rakutenNameCount": 1
+    "rakutenNameCount": 2
   },
   {
     "id": "shokugan-1000253312",
@@ -3260,7 +3268,7 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 4200,
     "priceTaxIn": 4620,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848641627,
     "description": "『百獣戦隊ガオレンジャー』25周年を記念した食玩シリーズ「SMP[SHOKUGAN MODELING PROJECT] パワーアニマルシリーズ エクストラ」より、ガオピーコック＆ガオコブラが登場します。本編に登場しながら立体化されていなかったパワーアニマルを、史上初めて形にした一品です。価格は4200円で、プレミアムバンダイ等の通販限定での取り扱いとなり、店頭では購入できません。発送は2026年12月を予定しています。",
     "cleanImageCheckedAt": "2026-12-29",
     "cleanImageCands": []
@@ -3276,13 +3284,14 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 5000,
     "priceTaxIn": 5500,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848642943,
     "description": "2000年放送の「仮面ライダークウガ」に登場するグロンギにスポットを当てた食玩セットが、内容を一部リニューアルして帰ってきます。セットに含まれるのはグゼパ（ゲゲルの腕輪）と、グロンギ怪人たちの紋章をデザインしたステッカーの2点です。価格は5000円で、プレミアムバンダイ限定の通販商品として店頭には並びません。発送は2026年12月を予定しており、バンダイのキャンディ事業部が手がけています。",
     "cleanImageCheckedAt": "2026-12-29",
     "cleanImageCands": [
       "11a20587"
     ],
-    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/bii-dama/cabinet/image0041/52012391_1.jpg?_ex=400x400"
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/bii-dama/cabinet/image0041/52012391_1.jpg?_ex=400x400",
+    "rakutenNameCount": 1
   },
   {
     "id": "shokugan-1000250981",
@@ -3295,10 +3304,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 4900,
     "priceTaxIn": 5390,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848644253,
     "description": "『超宇宙刑事ギャバン インフィニティ』に登場する「アークギャバリオン GC-R」と「ギャバリオンセイバー(ダークver.)」「ギャバリオンドリル(ダークver.)」が、バンダイのキャンディ事業部から食玩として立体化されます。アークギャバリオンGC-Rは造形のために新規金型を起こしており、3つのモードに対応しているのが特徴です。価格は4900円で、プレミアムバンダイなど通販限定の取り扱いとなり、店頭には並びません。発送は2026年12月を予定しています。",
     "cleanImageCheckedAt": "2026-12-29",
-    "cleanImageCands": []
+    "cleanImageCands": [],
+    "rakutenNameCount": 1
   },
   {
     "id": "shokugan-1000246726",
@@ -3311,10 +3321,11 @@
     "collectedAt": "2026-11-01T00:08:32.924Z",
     "price": 9000,
     "priceTaxIn": 9900,
-    "enrichedAt": 1796256547447,
+    "enrichedAt": 1798848645547,
     "description": "SMPシリーズにグレートマジンガーが登場する食玩「SMP グレートマジンガー ファイヤーオン！セット」です。プレミアムバンダイ限定で販売される商品で、店頭での取り扱いはありません。ブレーンコンドルによる「ファイヤーオン」の名場面を再現できるほか、大型飛行ユニットのスクランブルダッシュも付属し、各部を動かして劇中のシーンを楽しめる構成になっています。価格は9000円で、2026年12月の発送が予定されています。",
     "cleanImageCheckedAt": "2026-12-29",
-    "cleanImageCands": []
+    "cleanImageCands": [],
+    "rakutenNameCount": 1
   },
   {
     "id": "shokugan-4570117934612000",
@@ -3381,10 +3392,10 @@
     "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/baton-store/cabinet/ir-m-shopimages/ir-m-shopimages60/stoy-13307-0.jpg?_ex=400x400",
     "price": 500,
     "priceTaxIn": 550,
-    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/14330456/r2321_01396.jpg?_ex=400x400",
-    "rakutenCount": 6,
-    "rakutenBoxCount": 5,
-    "enrichedAt": 1796256553510
+    "shopImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/exicoast02/cabinet/11960931/12005436/imgrc0114390020.jpg?_ex=400x400",
+    "rakutenCount": 5,
+    "rakutenBoxCount": 4,
+    "enrichedAt": 1798848649411
   },
   {
     "id": "shokugan-4570117927836000",
@@ -3398,7 +3409,7 @@
     "price": 180,
     "priceTaxIn": 194,
     "enrichedAt": 1798243870954,
-    "cleanImageCheckedAt": "2026-12-26",
+    "cleanImageCheckedAt": "2027-01-02",
     "cleanImageCands": []
   },
   {
@@ -4058,7 +4069,7 @@
     "description": "ガオウルフ、ガオハンマーヘッド、ガオリゲーターの3体が合体し、ガオハンターへと変形する食玩「SMP[SHOKUGAN MODELING PROJECT] 百獣合体 ガオハンター」が再販されます。ガオハンターイビルとガオハンタージャスティス、どちらの形状も再現できる仕様です。別売りのパーツとの組み合わせも楽しめます。販売はプレミアムバンダイなどの通販限定で、店頭には並びません。発送は2027年1月を予定しています。",
     "price": 6950,
     "priceTaxIn": 7645,
-    "enrichedAt": 1796256555387,
+    "enrichedAt": 1798848650706,
     "cleanImageCheckedAt": "2026-12-30",
     "cleanImageCands": []
   },
@@ -4420,7 +4431,17 @@
     "releaseYm": "2027-02",
     "releaseDay": null,
     "releaseKind": "sale",
-    "collectedAt": "2027-01-01T00:11:45.295Z"
+    "collectedAt": "2027-01-01T00:11:45.295Z",
+    "cleanImageCheckedAt": "2027-01-02",
+    "cleanImageCands": [
+      "0962d4ef",
+      "11d38be9",
+      "133c3a49",
+      "6b8e7dcd",
+      "816dc423",
+      "e6c32fa1"
+    ],
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/baton-store/cabinet/ir-m-shopimages/ir-m-shopimages62/stoy-13685-0.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117929434000",
@@ -4430,7 +4451,13 @@
     "releaseYm": "2027-02",
     "releaseDay": null,
     "releaseKind": "sale",
-    "collectedAt": "2027-01-01T00:11:45.295Z"
+    "collectedAt": "2027-01-01T00:11:45.295Z",
+    "cleanImageCheckedAt": "2027-01-02",
+    "cleanImageCands": [
+      "bf6ab829",
+      "f64bcc47"
+    ],
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/aromacoffee/cabinet/13481677/4570117929434a.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-4570117932427000",
@@ -4440,7 +4467,17 @@
     "releaseYm": "2027-02",
     "releaseDay": null,
     "releaseKind": "sale",
-    "collectedAt": "2027-01-01T00:11:45.295Z"
+    "collectedAt": "2027-01-01T00:11:45.295Z",
+    "cleanImageCheckedAt": "2027-01-02",
+    "cleanImageCands": [
+      "26a52052",
+      "5dee6e6d",
+      "7ded7556",
+      "c0a8052f",
+      "ce33b3ff",
+      "e8d38c04"
+    ],
+    "cleanImage": "https://thumbnail.image.rakuten.co.jp/@0_mall/amiami/cabinet/images/2026/342/goods-04858319.jpg?_ex=400x400"
   },
   {
     "id": "shokugan-1000253317",
@@ -4450,7 +4487,9 @@
     "releaseYm": "2027-02",
     "releaseDay": null,
     "releaseKind": "ship",
-    "collectedAt": "2027-01-01T00:11:45.295Z"
+    "collectedAt": "2027-01-01T00:11:45.295Z",
+    "cleanImageCheckedAt": "2027-01-02",
+    "cleanImageCands": []
   },
   {
     "id": "shokugan-1000253316",
@@ -4460,6 +4499,8 @@
     "releaseYm": "2027-02",
     "releaseDay": null,
     "releaseKind": "ship",
-    "collectedAt": "2027-01-01T00:11:45.295Z"
+    "collectedAt": "2027-01-01T00:11:45.295Z",
+    "cleanImageCheckedAt": "2027-01-02",
+    "cleanImageCands": []
   }
 ]
